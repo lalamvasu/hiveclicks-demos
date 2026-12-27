@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Horizon — Coastal Luxury Boutique Hotel &amp; Private Villas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-main">Grand Horizon</span>
+      <span class="brand-sub">Coastal Sanctuary &amp; Villas</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active">Sanctuary</a>
+      <a href="suites.html">Suites &amp; Villas</a>
+      <a href="dining.html">Dining</a>
+      <a href="wellness.html">Thermal Spa</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="reserve.html" class="btn btn-teal">Book Direct</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-resort" style="background-image: url('images/resort-hero.webp');">
+  <div class="container hero-center">
+    <span class="eyebrow" style="color:#f4c6a8;">Forbes Five-Star &bull; Two Michelin Keys &bull; Mediterranean Coast</span>
+    <h1>Where Limestone Cliffs Meet Endless Horizon.</h1>
+    <p>An intimate 28-suite coastal retreat perched above turquoise waters—featuring private heated plunge pools, cliffside wood-fired gastronomy, and an ancient-inspired thermal spa.</p>
+    <div class="hero-actions">
+      <a href="suites.html" class="btn btn-terra">Explore Suites &amp; Villas</a>
+      <a href="wellness.html" class="btn btn-outline-light">Discover Thermal Spa</a>
+    </div>
+  </div>
+</section>
+
+<!-- Floating Direct Booking Bar -->
+<div class="container booking-bar-wrap">
+  <form class="booking-bar" action="reserve.html" method="get">
+    <div class="bb-field">
+      <label for="h-in">Check-In</label>
+      <input id="h-in" name="checkin" type="date" value="2027-05-14">
+    </div>
+    <div class="bb-field">
+      <label for="h-out">Check-Out</label>
+      <input id="h-out" name="checkout" type="date" value="2027-05-18">
+    </div>
+    <div class="bb-field">
+      <label for="h-suite">Preferred Residence</label>
+      <select id="h-suite" name="suite">
+        <option value="aegean-pool-villa">Aegean Pool Villa ($1,280/nt)</option>
+        <option value="cliffside-terrace-suite">Cliffside Terrace Suite ($840/nt)</option>
+        <option value="grand-penthouse-residence">Grand Penthouse ($2,450/nt)</option>
+      </select>
+    </div>
+    <div class="bb-field">
+      <label for="h-guests">Guests</label>
+      <select id="h-guests" name="guests">
+        <option value="2">2 Adults</option>
+        <option value="3">3 Adults</option>
+        <option value="4">4 Guests (Family)</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-teal" style="height:44px;">Check Rates &rarr;</button>
+  </form>
+</div>
+
+<!-- Accolades Strip -->
+<section class="awards-bar">
+  <div class="container awards-flex">
+    <div class="award-item"><span class="award-name">Forbes Travel Guide</span><span class="award-sub">Five-Star Sanctuary 2026</span></div>
+    <div class="award-item"><span class="award-name">Michelin Hotel Guide</span><span class="award-sub">Two Michelin Keys</span></div>
+    <div class="award-item"><span class="award-name">Condé Nast Traveler</span><span class="award-sub">Gold List Top Coastal Resort</span></div>
+    <div class="award-item"><span class="award-name">Direct Booking Promise</span><span class="award-sub">Best Rate + Free Transfer</span></div>
+  </div>
+</section>
+
+<!-- Signature Suites & Villas (Alternating Editorial Rows) -->
+<section class="section">
+  <div class="container">
+    <div class="section-head-row">
+      <div class="section-head">
+        <span class="eyebrow">Private Accommodations</span>
+        <h2>28 Sun-Drenched Suites &amp; Cliffside Pool Villas</h2>
+        <p>Every residence faces the open sea with hand-troweled travertine, Italian Frette linens, and uninterrupted sunset views.</p>
+      </div>
+      <a href="suites.html" class="btn btn-outline">View All Suites &rarr;</a>
+    </div>
+
+    <div class="suite-row">
+      <div class="suite-media">
+        <img src="images/suite-villa.webp" alt="Aegean Horizon Pool Villa">
+        <span class="suite-rate-pill">From $1,280 / night</span>
+      </div>
+      <div class="suite-body">
+        <span class="eyebrow">Signature Pool Villa</span>
+        <h3>Aegean Horizon Pool Villa</h3>
+        <p>Carved into warm coastal limestone with a 28-foot cantilevered infinity plunge pool, private sunset terrace, and 24-hour villa host service.</p>
+        <div class="suite-specs">
+          <span class="spec-chip">1,450 sq ft</span>
+          <span class="spec-chip">Private Heated Pool</span>
+          <span class="spec-chip">Up to 3 Guests</span>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="suite-detail.html?id=aegean-pool-villa" class="btn btn-teal">Explore Suite &amp; Floorplan &rarr;</a>
+          <a href="reserve.html?suite=aegean-pool-villa" class="btn btn-outline">Reserve</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="suite-row reverse">
+      <div class="suite-media">
+        <img src="images/resort-hero.webp" alt="Cliffside Sunset Terrace Suite">
+        <span class="suite-rate-pill">From $840 / night</span>
+      </div>
+      <div class="suite-body">
+        <span class="eyebrow">Oceanfront Suite</span>
+        <h3>Cliffside Sunset Terrace Suite</h3>
+        <p>Airy organic luxury with a 310-square-foot shaded pergola terrace, freestanding limestone soaking tub, and private steps to the main horizon pool.</p>
+        <div class="suite-specs">
+          <span class="spec-chip">920 sq ft</span>
+          <span class="spec-chip">Panoramic Sea View</span>
+          <span class="spec-chip">Breakfast Included</span>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="suite-detail.html?id=cliffside-terrace-suite" class="btn btn-teal">Explore Suite &amp; Floorplan &rarr;</a>
+          <a href="reserve.html?suite=cliffside-terrace-suite" class="btn btn-outline">Reserve</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Culinary & Thermal Spa Visual Split -->
+<section class="section section-linen">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">The Coastal Ritual</span>
+      <h2>Sea-to-Table Gastronomy &amp; Thermal Restoration</h2>
+      <p>Two defining sanctuaries on property—crafted around local fishermen, estate olive oil, and mineral-rich seawater hydrotherapy.</p>
+    </div>
+    <div class="grid-2" style="align-items:stretch;">
+      <article class="card">
+        <div class="card-media" style="height:290px;"><img src="images/resort-dining.webp" alt="Olea Cliffside Restaurant"></div>
+        <div class="card-body">
+          <span class="eyebrow" style="margin-bottom:6px;">Cliffside Dining &bull; Sunset Terrace</span>
+          <h3>Olea Wood-Fired Coastal Kitchen</h3>
+          <p>Line-caught sea bass roasted over olive wood, handmade saffron pasta, and 450 volcanic island vintages served under candlelit limestone arches.</p>
+          <div class="card-foot">
+            <span>Open Daily &bull; 6:00 PM – 11:00 PM</span>
+            <a href="dining.html" style="color:var(--terra);">Explore Menus &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media" style="height:290px;"><img src="images/resort-spa.webp" alt="Thalassa Thermal Spa"></div>
+        <div class="card-body">
+          <span class="eyebrow" style="margin-bottom:6px;">Thalassotherapy &bull; Wellness Sanctuary</span>
+          <h3>Thalassa Limestone Thermal Spa</h3>
+          <p>Heated mineral seawater vitality pools, sea-salt hammam chambers, and botanical body rituals complimentary for all in-house suite guests.</p>
+          <div class="card-foot">
+            <span>Thermal Circuit &bull; 8:00 AM – 9:00 PM</span>
+            <a href="wellness.html" style="color:var(--terra);">View Spa Rituals &rarr;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Direct Booking Perks Banner -->
+<section class="section section-teal">
+  <div class="container grid-2">
+    <div>
+      <span class="eyebrow" style="color:#f4c6a8;">Book Direct Privileges</span>
+      <h2 style="font-size:2.6rem; margin-bottom:16px;">Exclusive Benefits When You Reserve Directly</h2>
+      <p style="color:rgba(255,255,255,0.82); margin-bottom:28px;">Skip third-party booking commissions. Every direct reservation includes our Best Rate Guarantee plus curated hospitality perks worth over $450 per stay.</p>
+      <a href="reserve.html" class="btn btn-terra">Calculate Your Stay Rate &rarr;</a>
+    </div>
+    <div class="grid-2" style="gap:18px;">
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:22px;">
+        <h3 style="font-size:1.2rem; color:#f4c6a8; margin-bottom:6px;">Private Chauffeur</h3>
+        <p style="font-size:0.86rem; color:rgba(255,255,255,0.78);">Complimentary round-trip Mercedes-Maybach transfer on stays of 3+ nights.</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:22px;">
+        <h3 style="font-size:1.2rem; color:#f4c6a8; margin-bottom:6px;">Daily Breakfast</h3>
+        <p style="font-size:0.86rem; color:rgba(255,255,255,0.78);">A la carte Mediterranean breakfast served on your private terrace or Olea deck.</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:22px;">
+        <h3 style="font-size:1.2rem; color:#f4c6a8; margin-bottom:6px;">$150 Spa Credit</h3>
+        <p style="font-size:0.86rem; color:rgba(255,255,255,0.78);">Applied toward any Thalassa thermal massage or sunset yacht aperitif.</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:22px;">
+        <h3 style="font-size:1.2rem; color:#f4c6a8; margin-bottom:6px;">Late 2 PM Checkout</h3>
+        <p style="font-size:0.86rem; color:rgba(255,255,255,0.78);">Guaranteed unhurried final morning by the infinity pool upon availability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;">
+          <span class="brand-main" style="color:#fff;">Grand Horizon</span>
+          <span class="brand-sub" style="color:#f4c6a8;">Coastal Sanctuary &amp; Villas</span>
+        </div>
+        <p style="max-width:320px;">An intimate five-star limestone cliffside boutique hotel, private villa enclave, and thalassotherapy spa overlooking the Mediterranean.</p>
+      </div>
+      <div>
+        <h4>Accommodations</h4>
+        <ul>
+          <li><a href="suite-detail.html?id=aegean-pool-villa">Aegean Pool Villa</a></li>
+          <li><a href="suite-detail.html?id=cliffside-terrace-suite">Cliffside Terrace Suite</a></li>
+          <li><a href="suite-detail.html?id=grand-penthouse-residence">Grand Penthouse</a></li>
+          <li><a href="suites.html">Compare All Suites</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resort Life</h4>
+        <ul>
+          <li><a href="dining.html">Olea Cliffside Dining</a></li>
+          <li><a href="wellness.html">Thalassa Thermal Spa</a></li>
+          <li><a href="experiences.html">Yacht &amp; Coastal Excursions</a></li>
+          <li><a href="reserve.html">Direct Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Concierge Desk</h4>
+        <ul>
+          <li>Via Panoramica 42, Amalfi Coast</li>
+          <li>+39 089 555 0194</li>
+          <li>concierge@grandhorizonresort.com</li>
+          <li>Helipad Coordinates: 40°38'N 14°36'E</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Grand Horizon Sanctuary &amp; Villas. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
