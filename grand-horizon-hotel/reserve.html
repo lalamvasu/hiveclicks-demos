@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direct Reservations — Grand Horizon Boutique Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-main">Grand Horizon</span><span class="brand-sub">Coastal Sanctuary &amp; Villas</span></a>
+    <nav class="nav">
+      <a href="index.html">Sanctuary</a>
+      <a href="suites.html">Suites &amp; Villas</a>
+      <a href="dining.html">Dining</a>
+      <a href="wellness.html">Thermal Spa</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="reserve.html" class="btn btn-teal">Book Direct</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/resort-hero.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Sanctuary</a> <span>/</span> <span>Direct Reservations</span></div>
+    <h1>Reserve Your Coastal Sanctuary</h1>
+    <p>Book directly for our Best Rate Guarantee, complimentary daily Mediterranean breakfast, thermal spa access, and private airport transfer on stays of 3+ nights.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div style="background:#fff; border:1px solid var(--border); border-radius:16px; padding:38px;">
+      <span class="eyebrow">Direct Reservation Desk</span>
+      <h2 style="font-size:1.95rem; color:var(--teal); margin-bottom:20px;">Stay Preferences &amp; Guest Details</h2>
+      <form id="gh-form">
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="r-suite">Select Residence</label>
+            <select id="r-suite" class="form-control">
+              <option value="aegean-pool-villa">Aegean Horizon Pool Villa ($1,280/nt)</option>
+              <option value="cliffside-terrace-suite">Cliffside Sunset Terrace Suite ($840/nt)</option>
+              <option value="grand-penthouse-residence">The Grand Horizon Penthouse ($2,450/nt)</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="r-nights">Length of Stay</label>
+            <select id="r-nights" class="form-control">
+              <option value="2">2 Nights</option>
+              <option value="3" selected>3 Nights (+ Free Transfer)</option>
+              <option value="4">4 Nights (+ Free Transfer)</option>
+              <option value="5">5 Nights (+ $150 Spa Credit)</option>
+              <option value="7">7 Nights (Extended Retreat)</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="r-name">Primary Guest Name *</label>
+            <input id="r-name" type="text" class="form-control" placeholder="e.g., Sophia Laurent" required>
+          </div>
+          <div>
+            <label class="form-label" for="r-email">Email Address *</label>
+            <input id="r-email" type="email" class="form-control" placeholder="sophia@example.com" required>
+          </div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="r-addon">Optional Curated Add-On</label>
+            <select id="r-addon" class="form-control">
+              <option value="0">None (Standard Direct Perks Included)</option>
+              <option value="540">Couples Sunset Hammam Ceremony (+$540)</option>
+              <option value="1150">Half-Day Private Riva Yacht Charter (+$1,150)</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="r-guests">Guests</label>
+            <select id="r-guests" class="form-control">
+              <option>2 Adults</option>
+              <option>3 Adults</option>
+              <option>4 Guests</option>
+            </select>
+          </div>
+        </div>
+        <label class="form-label" for="r-notes">Special Occasion, Dietary Notes or Flight Arrival</label>
+        <textarea id="r-notes" rows="3" class="form-control" placeholder="Anniversary celebration, pillow preferences, private transfer flight number..."></textarea>
+
+        <button type="submit" class="btn btn-terra" style="width:100%;">Confirm Direct Reservation Request &rarr;</button>
+      </form>
+
+      <div id="gh-confirm" style="display:none; margin-top:20px; padding:22px; background:var(--linen); border-radius:12px; border-left:4px solid var(--terra);">
+        <strong style="display:block; font-family:'Fraunces',serif; font-size:1.25rem; color:var(--teal); margin-bottom:6px;">Reservation Request Logged</strong>
+        <p style="font-size:0.9rem; color:var(--muted);">Our Amalfi Concierge Desk has received your direct booking request and will confirm your suite assignment and complimentary private transfer itinerary within 2 hours.</p>
+      </div>
+    </div>
+
+    <aside class="sticky-card">
+      <span class="eyebrow">Live Stay Summary</span>
+      <h3 id="sum-suite" style="font-size:1.45rem; color:var(--teal); margin-bottom:14px;">Aegean Horizon Pool Villa</h3>
+      <div style="display:flex; flex-direction:column; gap:10px; font-size:0.9rem; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:16px;">
+        <div style="display:flex; justify-content:space-between;"><span>Accommodation</span><strong id="sum-room">$3,840</strong></div>
+        <div style="display:flex; justify-content:space-between;"><span>Curated Add-On</span><strong id="sum-addon">$0</strong></div>
+        <div style="display:flex; justify-content:space-between;"><span>Daily Breakfast &amp; Spa</span><strong style="color:var(--terra);">Complimentary</strong></div>
+        <div style="display:flex; justify-content:space-between;"><span>Private Airport Transfer</span><strong id="sum-xfer" style="color:var(--terra);">Included (3+ nts)</strong></div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:20px;">
+        <span style="font-weight:700; color:var(--teal);">Estimated Total</span>
+        <span id="sum-total" style="font-family:'Fraunces',serif; font-size:2rem; font-weight:600; color:var(--teal);">$3,840</span>
+      </div>
+      <ul class="check-list" style="margin:0 0 16px;">
+        <li>No deposit charged until 14 days prior</li>
+        <li>Best Direct Rate Guarantee</li>
+        <li>Priority sunset suite upgrade</li>
+      </ul>
+      <div style="font-size:0.82rem; color:var(--muted); padding-top:14px; border-top:1px solid var(--border);">
+        Prefer to speak with a specialist?<br>
+        <strong style="color:var(--teal);">+39 089 555 0194</strong> &bull; 24/7 Reservations Desk
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- Direct Booking vs Third-Party Sites Comparison -->
+<section class="section section-linen">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why Reserve Direct</span>
+      <h2>Direct Sanctuary Privileges vs. Booking Portals</h2>
+      <p>Every reservation confirmed directly through Grand Horizon includes over $450 in complimentary hospitality benefits.</p>
+    </div>
+    <div style="background:#fff; border:1px solid var(--border); border-radius:16px; overflow:hidden;">
+      <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
+        <thead>
+          <tr style="background:var(--teal); color:#fff; text-align:left;">
+            <th style="padding:16px 22px;">Guest Benefit</th>
+            <th style="padding:16px 22px;">Grand Horizon Direct</th>
+            <th style="padding:16px 22px;">Third-Party Sites</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:15px 22px; font-weight:600;">Daily A La Carte Mediterranean Breakfast</td>
+            <td style="padding:15px 22px; color:var(--teal); font-weight:700;">Complimentary (In-Villa or Olea)</td>
+            <td style="padding:15px 22px; color:var(--muted);">$65 / guest per day</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:15px 22px; font-weight:600;">Private Mercedes-Maybach Airport Transfer</td>
+            <td style="padding:15px 22px; color:var(--teal); font-weight:700;">Complimentary (3+ Nights)</td>
+            <td style="padding:15px 22px; color:var(--muted);">$290 each way</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border);">
+            <td style="padding:15px 22px; font-weight:600;">Thalassa Thermal Spa Credit</td>
+            <td style="padding:15px 22px; color:var(--teal); font-weight:700;">$150 Credit + Free Circuit</td>
+            <td style="padding:15px 22px; color:var(--muted);">Not Included</td>
+          </tr>
+          <tr>
+            <td style="padding:15px 22px; font-weight:600;">Flexible Date Changes &amp; Late 2 PM Checkout</td>
+            <td style="padding:15px 22px; color:var(--teal); font-weight:700;">Included (Up to 14 Days Prior)</td>
+            <td style="padding:15px 22px; color:var(--muted);">Strict Prepayment</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Private Arrival & Transfer Logistics + Policies -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Seamless Arrival</span>
+      <h2>Private Transfers &amp; Resort Policies</h2>
+    </div>
+    <div class="grid-3" style="margin-bottom:44px;">
+      <div style="background:#fff; border:1px solid var(--border); border-radius:14px; padding:26px;">
+        <span class="eyebrow" style="margin-bottom:6px;">55 Minutes &bull; Private Chauffeur</span>
+        <h3 style="font-size:1.3rem; color:var(--teal); margin-bottom:8px;">Naples Airport (NAP)</h3>
+        <p style="font-size:0.88rem; color:var(--muted);">Meet-and-greet at arrivals with chilled towels and Wi-Fi equipped Mercedes-Maybach sedan along the scenic coastal road.</p>
+      </div>
+      <div style="background:#fff; border:1px solid var(--border); border-radius:14px; padding:26px;">
+        <span class="eyebrow" style="margin-bottom:6px;">35 Minutes &bull; Sea Arrival</span>
+        <h3 style="font-size:1.3rem; color:var(--teal); margin-bottom:8px;">Private Marina Yacht Dock</h3>
+        <p style="font-size:0.88rem; color:var(--muted);">Arrive directly at our private limestone cove pier from Capri, Positano, or Sorrento aboard our 42-foot Riva tender.</p>
+      </div>
+      <div style="background:#fff; border:1px solid var(--border); border-radius:14px; padding:26px;">
+        <span class="eyebrow" style="margin-bottom:6px;">18 Minutes &bull; Air Transfer</span>
+        <h3 style="font-size:1.3rem; color:var(--teal); margin-bottom:8px;">Cliffside Private Helipad</h3>
+        <p style="font-size:0.88rem; color:var(--muted);">Direct twin-engine helicopter transfers from Rome (FCO) or Naples to our private ridge helipad (40°38'N 14°36'E).</p>
+      </div>
+    </div>
+
+    <div class="grid-3" style="background:var(--linen); border-radius:14px; padding:28px;">
+      <div>
+        <strong style="display:block; color:var(--teal); margin-bottom:4px;">Check-In &amp; Check-Out</strong>
+        <span style="font-size:0.88rem; color:var(--muted);">Check-in from 3:00 PM &bull; Guaranteed late check-out until 2:00 PM for direct guests.</span>
+      </div>
+      <div>
+        <strong style="display:block; color:var(--teal); margin-bottom:4px;">Cancellation &amp; Deposit</strong>
+        <span style="font-size:0.88rem; color:var(--muted);">Free cancellation or date modification up to 14 days before arrival. No upfront deposit today.</span>
+      </div>
+      <div>
+        <strong style="display:block; color:var(--teal); margin-bottom:4px;">Families &amp; Small Pets</strong>
+        <span style="font-size:0.88rem; color:var(--muted);">Children welcome in Cliffside Villas &amp; Penthouse. Small dogs (under 15 lbs) welcome by prior notice.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;">
+          <span class="brand-main" style="color:#fff;">Grand Horizon</span>
+          <span class="brand-sub" style="color:#f4c6a8;">Coastal Sanctuary &amp; Villas</span>
+        </div>
+        <p style="max-width:320px;">An intimate five-star limestone cliffside boutique hotel, private villa enclave, and thalassotherapy spa overlooking the Mediterranean.</p>
+      </div>
+      <div>
+        <h4>Accommodations</h4>
+        <ul>
+          <li><a href="suite-detail.html?id=aegean-pool-villa">Aegean Pool Villa</a></li>
+          <li><a href="suite-detail.html?id=cliffside-terrace-suite">Cliffside Terrace Suite</a></li>
+          <li><a href="suite-detail.html?id=grand-penthouse-residence">Grand Penthouse</a></li>
+          <li><a href="suites.html">Compare All Suites</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resort Life</h4>
+        <ul>
+          <li><a href="dining.html">Olea Cliffside Dining</a></li>
+          <li><a href="wellness.html">Thalassa Thermal Spa</a></li>
+          <li><a href="experiences.html">Yacht &amp; Coastal Excursions</a></li>
+          <li><a href="reserve.html">Direct Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Concierge Desk</h4>
+        <ul>
+          <li>Via Panoramica 42, Amalfi Coast</li>
+          <li>+39 089 555 0194</li>
+          <li>concierge@grandhorizonresort.com</li>
+          <li>Helipad Coordinates: 40°38'N 14°36'E</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Grand Horizon Sanctuary &amp; Villas. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  const selS = document.getElementById('r-suite');
+  const selN = document.getElementById('r-nights');
+  const selA = document.getElementById('r-addon');
+  const pSuite = new URLSearchParams(window.location.search).get('suite');
+  if (pSuite && GH_SUITES[pSuite]) selS.value = pSuite;
+
+  function updateSummary() {
+    const s = GH_SUITES[selS.value] || GH_SUITES['aegean-pool-villa'];
+    const n = parseInt(selN.value, 10);
+    const a = parseInt(selA.value, 10);
+    const room = s.rate * n;
+    document.getElementById('sum-suite').textContent = s.name;
+    document.getElementById('sum-room').textContent = '$' + room.toLocaleString();
+    document.getElementById('sum-addon').textContent = '$' + a.toLocaleString();
+    document.getElementById('sum-xfer').textContent = n >= 3 ? 'Included (3+ nts)' : 'Optional ($290)';
+    document.getElementById('sum-total').textContent = '$' + (room + a).toLocaleString();
+  }
+  [selS, selN, selA].forEach(el => el.addEventListener('change', updateSummary));
+  updateSummary();
+
+  document.getElementById('gh-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('gh-confirm').style.display = 'block';
+  });
+</script>
+</body>
+</html>
