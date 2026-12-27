@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platform &amp; Integrations — NovaCloud AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">N</span> NovaCloud <span style="color:var(--accent);">AI</span></a>
+      <nav class="nav">
+        <a href="platform.html" class="active">Platform</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="security.html">Security</a>
+        <a href="contact.html">Book Demo</a>
+      </nav>
+      <div class="header-actions"><a href="contact.html" class="btn btn-primary btn-sm">Start Free Trial</a></div>
+    </div>
+  </header>
+
+  <section class="hero-bg-grid" style="padding:84px 0 64px;text-align:center;">
+    <div class="container">
+      <span class="eyebrow">PLATFORM ARCHITECTURE</span>
+      <h1 style="font-size:clamp(2.4rem,4.6vw,3.8rem);max-width:820px;margin:0 auto 18px;">One Unified Fabric for Events, <span class="grad-text">AI Agents</span> &amp; Observability.</h1>
+      <p style="color:var(--muted);max-width:640px;margin:0 auto;">Built from the ground up for reliability — durable execution, automatic state checkpoints, and zero-config tracing on every API call.</p>
+    </div>
+  </section>
+
+  <!-- Deep Alternating Architecture Showcases -->
+  <section class="section">
+    <div class="container" style="display:flex;flex-direction:column;gap:76px;">
+      <div class="grid-2">
+        <div>
+          <span class="eyebrow">01 • DURABLE EXECUTION</span>
+          <h2 style="font-size:2.3rem;margin-bottom:14px;">Never Lose State Mid-Pipeline Again.</h2>
+          <p style="color:var(--muted);margin-bottom:20px;">Every step inside a NovaCloud workflow is checkpointed atomically. If a downstream third-party API times out, NovaCloud resumes from the exact failing step with exponential backoff.</p>
+          <ul class="check-list">
+            <li>Idempotency keys enforced automatically on every webhook</li>
+            <li>One-click time-travel replay from production payloads</li>
+            <li>Branch preview environments synced to GitHub Pull Requests</li>
+          </ul>
+        </div>
+        <div class="bento-card">
+          <div class="mono" style="font-size:0.75rem;color:var(--accent);margin-bottom:10px;">EXECUTION TRACE • ID #wf_9841a</div>
+          <div class="log-table mono">
+            <div class="log-row"><span>1. Receive Stripe Event</span><span>4ms</span><span class="status-ok">CACHED</span></div>
+            <div class="log-row"><span>2. Query Postgres Account</span><span>11ms</span><span class="status-ok">CACHED</span></div>
+            <div class="log-row"><span>3. AI Risk Classification</span><span>82ms</span><span class="status-ok">VERIFIED</span></div>
+            <div class="log-row"><span>4. Dispatch Slack + CRM</span><span>19ms</span><span class="status-ok">DELIVERED</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="bento-card">
+          <pre class="code-box" style="margin:0;">// Automatic multi-model failover + cost cap
+const result = await ctx.ai.generate({
+  policy: "low-latency-verified",
+  maxCostUsd: 0.01,
+  redactPII: ["email", "ssn", "credit_card"],
+  prompt: event.payload
+});</pre>
+        </div>
+        <div>
+          <span class="eyebrow">02 • AI GOVERNANCE</span>
+          <h2 style="font-size:2.3rem;margin-bottom:14px;">Enterprise Guardrails Built Into Every Prompt.</h2>
+          <p style="color:var(--muted);margin-bottom:20px;">Stop hardcoding API keys and hoping prompts behave. Enforce schema validation, PII redaction, and per-tenant spend limits centrally.</p>
+          <ul class="check-list">
+            <li>Automatic JSON schema enforcement with self-healing retries</li>
+            <li>Real-time token and cost attribution by customer tenant</li>
+            <li>Zero data retention across all supported foundation models</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable 12-Connector Integrations Ecosystem -->
+  <section id="integrations" class="section">
+    <div class="container">
+      <div class="section-head center" style="margin-bottom:30px;">
+        <span class="eyebrow">200+ NATIVE INTEGRATIONS</span>
+        <h2>Connect Your Entire Stack in Seconds.</h2>
+        <p>Managed OAuth tokens, typed webhooks, and rate-limit smoothing out of the box.</p>
+      </div>
+      <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:32px;" id="intFilters">
+        <button class="w-tab active" data-cat="All">All Connectors</button>
+        <button class="w-tab" data-cat="Data">Data &amp; Cloud</button>
+        <button class="w-tab" data-cat="CRM">CRM &amp; Payments</button>
+        <button class="w-tab" data-cat="Dev">DevOps &amp; Comms</button>
+      </div>
+      <div class="grid-4" id="intGrid"></div>
+    </div>
+  </section>
+
+  <!-- Technical Specs Table -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TECHNICAL SPECIFICATIONS</span>
+        <h2>Engineered for High-Throughput Production Loads.</h2>
+      </div>
+      <div class="bento-card" style="padding:8px 20px;overflow-x:auto;">
+        <table class="comp-table">
+          <thead><tr><th>Capability</th><th>Starter</th><th>Growth</th><th>Enterprise</th></tr></thead>
+          <tbody>
+            <tr><td>Max Concurrent Workers</td><td class="mono">25</td><td class="mono">250</td><td class="mono">Unlimited</td></tr>
+            <tr><td>Global Edge Regions</td><td class="mono">6 Regions</td><td class="mono">20 Regions</td><td class="mono">34 + Private VPC</td></tr>
+            <tr><td>Webhook Throughput</td><td class="mono">100 req/s</td><td class="mono">2,500 req/s</td><td class="mono">50,000+ req/s</td></tr>
+            <tr><td>Payload Size Limit</td><td class="mono">10 MB</td><td class="mono">50 MB</td><td class="mono">250 MB</td></tr>
+            <tr><td>Deterministic Replay</td><td>7 Days</td><td>90 Days</td><td>365 Days</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:14px;"><span class="brand-mark">N</span> NovaCloud <span style="color:var(--accent);">AI</span></a>
+          <p style="color:var(--muted);font-size:0.86rem;">Autonomous workflow orchestration &amp; zero-retention AI infrastructure for modern software teams.</p>
+        </div>
+        <div><h4>Product</h4><ul><li><a href="platform.html">Platform</a></li><li><a href="platform.html#integrations">Integrations</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="security.html#changelog">Changelog</a></li></ul></div>
+        <div><h4>Solutions</h4><ul><li><a href="solutions.html">Engineering</a></li><li><a href="solutions.html">RevOps</a></li><li><a href="solutions.html">Case Studies</a></li><li><a href="solutions.html#roi">ROI Calculator</a></li></ul></div>
+        <div><h4>Trust</h4><ul><li><a href="security.html">Security Overview</a></li><li><a href="security.html">SOC 2 Type II</a></li><li><a href="security.html">99.99% Uptime</a></li><li><a href="security.html">Private VPC</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="contact.html">Book Demo</a></li><li><a href="contact.html">Global Support</a></li><li><a href="contact.html">Start Trial</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NovaCloud AI WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Pages &bull; 4 One-Click Brand Palettes &bull; WordPress 6.4–6.7 FSE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    const CONNECTORS = [
+      { n:'Stripe', c:'CRM', d:'Webhooks, invoices & churn triggers' },
+      { n:'Salesforce', c:'CRM', d:'Bi-directional leads & opp sync' },
+      { n:'HubSpot', c:'CRM', d:'Real-time contact enrichment' },
+      { n:'PostgreSQL', c:'Data', d:'Pooled read/write & CDC streams' },
+      { n:'Snowflake', c:'Data', d:'Warehouse sync & AI SQL queries' },
+      { n:'AWS S3 / KMS', c:'Data', d:'Encrypted artifact & key storage' },
+      { n:'GitHub', c:'Dev', d:'PR checks, releases & CI triggers' },
+      { n:'Slack', c:'Dev', d:'Interactive approval buttons & alerts' },
+      { n:'Linear', c:'Dev', d:'Auto-triage bugs & sprint sync' },
+      { n:'Datadog', c:'Dev', d:'OpenTelemetry traces & anomaly hooks' },
+      { n:'Zendesk', c:'CRM', d:'AI ticket routing & draft replies' },
+      { n:'BigQuery', c:'Data', d:'Streaming analytics & cohort exports' }
+    ];
+    function drawInt(cat) {
+      const list = cat === 'All' ? CONNECTORS : CONNECTORS.filter(x => x.c === cat);
+      document.getElementById('intGrid').innerHTML = list.map(x => `<div class="bento-card" style="padding:20px;"><div class="mono" style="color:var(--accent);font-size:0.72rem;margin-bottom:6px;">${x.c.toUpperCase()}</div><h3 style="font-size:1.1rem;margin-bottom:6px;">${x.n}</h3><p style="font-size:0.84rem;">${x.d}</p></div>`).join('');
+    }
+    drawInt('All');
+    document.querySelectorAll('#intFilters .w-tab').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#intFilters .w-tab').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); drawInt(b.dataset.cat);
+    });
+  </script>
+</body>
+</html>
