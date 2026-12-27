@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transparent Pricing — BrightPulse Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-dot">B</span>BrightPulse</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Client Wins</a>
+      <a href="pricing.html" class="active">Pricing</a>
+      <a href="audit.html" class="btn btn-cobalt">Free Growth Audit</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/agency-studio.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Pricing</span></div>
+    <h1>Simple, Transparent Retainer Pricing</h1>
+    <p>No percentage-of-ad-spend tax and no 12-month lock-in traps. Pick the sprint tier that matches your revenue stage.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div style="display:flex; justify-content:center; gap:10px; margin-bottom:40px;">
+      <button class="filter-btn active" id="p-mo">Monthly Retainer</button>
+      <button class="filter-btn" id="p-qt">Quarterly Commit (Save 12%)</button>
+    </div>
+
+    <div class="grid-3">
+      <div style="background:#fff; border:1px solid var(--border); border-radius:18px; padding:32px; display:flex; flex-direction:column;">
+        <span class="eyebrow">Single Channel</span>
+        <h3 style="font-size:1.5rem; margin-bottom:8px;">Launch Sprint</h3>
+        <div style="font-size:2.3rem; font-weight:800; color:var(--ink); margin-bottom:14px;"><span class="pv" data-mo="$2,800" data-qt="$2,460">$2,800</span><span style="font-size:0.86rem; font-weight:500; color:var(--slate);"> / mo</span></div>
+        <ul class="check-list" style="margin-bottom:24px;">
+          <li>Choice of SEO/GEO or Paid Acquisition</li>
+          <li>Server-side GA4 &amp; Looker Dashboard</li>
+          <li>Bi-weekly senior strategist calls</li>
+          <li>Direct Slack channel access</li>
+        </ul>
+        <a href="audit.html" class="btn btn-outline" style="margin-top:auto;">Start Launch Sprint</a>
+      </div>
+
+      <div style="background:var(--ink); color:#fff; border-radius:18px; padding:32px; display:flex; flex-direction:column; box-shadow:0 24px 48px rgba(15,23,42,0.18);">
+        <span class="eyebrow" style="color:#93c5fd;">Most Popular &bull; Multi-Channel</span>
+        <h3 style="font-size:1.5rem; margin-bottom:8px;">Scale Engine</h3>
+        <div style="font-size:2.3rem; font-weight:800; color:#6ee7b7; margin-bottom:14px;"><span class="pv" data-mo="$5,500" data-qt="$4,840">$5,500</span><span style="font-size:0.86rem; font-weight:500; color:rgba(255,255,255,0.7);"> / mo</span></div>
+        <ul class="check-list" style="margin-bottom:24px;">
+          <li style="color:#fff;">Technical SEO + Paid Search &amp; Meta Ads</li>
+          <li style="color:#fff;">8 fresh ad creatives + 2 CRO tests / mo</li>
+          <li style="color:#fff;">Dedicated Growth Lead + Media Buyer</li>
+          <li style="color:#fff;">Weekly executive pipeline review</li>
+        </ul>
+        <a href="audit.html" class="btn btn-cobalt" style="margin-top:auto;">Start Scale Engine &rarr;</a>
+      </div>
+
+      <div style="background:#fff; border:1px solid var(--border); border-radius:18px; padding:32px; display:flex; flex-direction:column;">
+        <span class="eyebrow">Full-Funnel Partner</span>
+        <h3 style="font-size:1.5rem; margin-bottom:8px;">Enterprise Pod</h3>
+        <div style="font-size:2.3rem; font-weight:800; color:var(--ink); margin-bottom:14px;"><span class="pv" data-mo="$9,800" data-qt="$8,620">$9,800</span><span style="font-size:0.86rem; font-weight:500; color:var(--slate);"> / mo</span></div>
+        <ul class="check-list" style="margin-bottom:24px;">
+          <li>All 4 Channels: SEO, Paid, CRO &amp; Email</li>
+          <li>Custom landing page design &amp; dev</li>
+          <li>Multi-region &amp; enterprise CRM sync</li>
+          <li>Dedicated 4-person senior pod</li>
+        </ul>
+        <a href="audit.html" class="btn btn-outline" style="margin-top:auto;">Book Pod Discovery</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Interactive ROAS Estimator -->
+<section class="section section-ice">
+  <div class="container grid-2" style="align-items:center;">
+    <div>
+      <span class="eyebrow">Interactive Revenue Projector</span>
+      <h2 style="font-size:2.1rem; margin-bottom:12px;">Estimate Your 90-Day Paid &amp; CRO Lift</h2>
+      <p style="color:var(--slate); margin-bottom:20px;">Adjust your current monthly ad spend to preview projected monthly attributed revenue at our 4.2x–4.8x target blended ROAS.</p>
+      <label class="form-label" for="roas-spend">Monthly Ad Spend: <strong id="spend-lbl" style="color:var(--cobalt);">$20,000</strong></label>
+      <input id="roas-spend" type="range" min="5000" max="100000" step="5000" value="20000" style="width:100%; accent-color:var(--cobalt);">
+    </div>
+    <div style="background:#fff; border:1px solid var(--border); border-radius:18px; padding:34px; text-align:center;">
+      <span class="eyebrow">Projected Monthly Attributed Revenue</span>
+      <div id="roas-out" style="font-family:'Plus Jakarta Sans',sans-serif; font-size:2.9rem; font-weight:800; color:var(--cobalt); margin-bottom:8px;">$92,000 / mo</div>
+      <p style="font-size:0.86rem; color:var(--slate); margin-bottom:20px;">Based on 4.6x target blended ROAS after server-side CAPI &amp; landing page CRO sprint.</p>
+      <a href="audit.html" class="btn btn-cobalt">Validate With Free Audit &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="brand" style="color:#fff; margin-bottom:12px;"><span class="brand-dot">B</span>BrightPulse</div><p style="max-width:310px;">Modern light-mode SEO, Paid Media, and CRO performance agency helping ambitious brands scale profitable revenue.</p></div>
+      <div><h4>Services</h4><ul><li><a href="service-detail.html?id=seo-ai-search">Technical SEO &amp; GEO</a></li><li><a href="service-detail.html?id=paid-acquisition">Paid Search &amp; Social</a></li><li><a href="service-detail.html?id=cro-funnels">CRO &amp; Landing Pages</a></li><li><a href="service-detail.html?id=lifecycle-retention">Email &amp; Retention</a></li></ul></div>
+      <div><h4>Agency</h4><ul><li><a href="work.html">Client Case Studies</a></li><li><a href="pricing.html">Transparent Pricing</a></li><li><a href="services.html">All Playbooks</a></li><li><a href="audit.html">Free Growth Audit</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>548 Market St, Suite 610</li><li>San Francisco, CA 94104</li><li>+1 (415) 555-0192</li><li>hello@brightpulse.co</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div>&copy; 2026 BrightPulse Growth Agency. All Rights Reserved.</div><div>WordPress Block Theme by HiveClicks Press</div></div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  const m = document.getElementById('p-mo'), q = document.getElementById('p-qt');
+  m.onclick = () => { m.classList.add('active'); q.classList.remove('active'); document.querySelectorAll('.pv').forEach(el => el.textContent = el.dataset.mo); };
+  q.onclick = () => { q.classList.add('active'); m.classList.remove('active'); document.querySelectorAll('.pv').forEach(el => el.textContent = el.dataset.qt); };
+  const rng = document.getElementById('roas-spend');
+  rng.addEventListener('input', () => {
+    const v = parseInt(rng.value, 10);
+    document.getElementById('spend-lbl').textContent = '$' + v.toLocaleString();
+    document.getElementById('roas-out').textContent = '$' + Math.round(v * 4.6).toLocaleString() + ' / mo';
+  });
+</script>
+</body>
+</html>
