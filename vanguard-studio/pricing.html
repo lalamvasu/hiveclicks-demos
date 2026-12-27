@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retainer Pricing &amp; ROI Projector — Vanguard Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">VANGUARD<span>.</span></a>
+      <nav class="nav">
+        <a href="work.html">Case Studies</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html" class="active">Retainers</a>
+        <a href="audit.html" class="btn btn-dark">Free Growth Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow">TRANSPARENT AGENCY RETAINERS</span>
+      <h1>Retainers &amp; ROI Projector</h1>
+      <p>Month-to-month performance partnerships after a 60-day sprint. You keep 100% ownership of all ad accounts, creatives, and data.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-3">
+      <div class="box" style="display:flex;flex-direction:column;">
+        <span class="eyebrow">SINGLE CHANNEL</span>
+        <h3>Growth Sprint</h3>
+        <div class="display" style="font-size:2.6rem;margin:12px 0;">$3,500 <span style="font-size:0.9rem;color:var(--muted);font-weight:500;">/mo</span></div>
+        <ul class="check-list" style="flex:1;">
+          <li>Google Ads OR Meta Ads management</li>
+          <li>8 fresh ad creatives / month</li>
+          <li>1 custom CRO landing page / quarter</li>
+          <li>Live Looker Studio dashboard + Slack</li>
+        </ul>
+        <a href="audit.html" class="btn btn-outline" style="width:100%;">Start With Free Audit</a>
+      </div>
+
+      <div class="box-dark" style="display:flex;flex-direction:column;border:2px solid var(--accent);">
+        <span class="eyebrow">MOST POPULAR • FULL FUNNEL</span>
+        <h3>Full-Funnel Scale Pod</h3>
+        <div class="display" style="font-size:2.6rem;margin:12px 0;color:var(--accent);">$6,500 <span style="font-size:0.9rem;color:rgba(255,255,255,0.65);font-weight:500;">/mo</span></div>
+        <ul class="check-list" style="flex:1;">
+          <li>Google + Meta + LinkedIn Ads</li>
+          <li>20 fresh static &amp; video creatives / month</li>
+          <li>Technical SEO + 2 CRO landing pages / mo</li>
+          <li>AI CRM speed-to-lead automation</li>
+        </ul>
+        <a href="audit.html" class="btn btn-accent" style="width:100%;">Book Scale Strategy Call &rarr;</a>
+      </div>
+
+      <div class="box" style="display:flex;flex-direction:column;">
+        <span class="eyebrow">HIGH-SPEND BRANDS</span>
+        <h3>Dedicated Enterprise Pod</h3>
+        <div class="display" style="font-size:2.6rem;margin:12px 0;">$12,000 <span style="font-size:0.9rem;color:var(--muted);font-weight:500;">/mo</span></div>
+        <ul class="check-list" style="flex:1;">
+          <li>Up to $500k/mo multi-region ad spend</li>
+          <li>Dedicated Creative Director + Media Lead</li>
+          <li>Custom data warehouse &amp; MMM attribution</li>
+          <li>Weekly executive board reporting</li>
+        </ul>
+        <a href="audit.html" class="btn btn-dark" style="width:100%;">Request Enterprise Pod</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Ad Spend & ROAS Projector -->
+  <section class="section section-stone">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow">INTERACTIVE GROWTH CALCULATOR</span>
+        <h2 style="font-size:2.4rem;margin-bottom:14px;">Project Your Paid Media Revenue</h2>
+        <p style="color:var(--muted);margin-bottom:26px;">Slide your monthly ad budget and target ROAS to see your projected pipeline contribution.</p>
+        <div style="margin-bottom:20px;">
+          <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><strong>Monthly Ad Spend</strong><strong id="spVal" style="color:var(--accent);">$25,000 / mo</strong></div>
+          <input id="spSlider" type="range" min="5000" max="200000" step="5000" value="25000" style="width:100%;accent-color:var(--accent);">
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><strong>Target Blended ROAS</strong><strong id="roasVal" style="color:var(--accent);">4.5x</strong></div>
+          <input id="roasSlider" type="range" min="2" max="8" step="0.5" value="4.5" style="width:100%;accent-color:var(--accent);">
+        </div>
+      </div>
+      <div class="box-dark" style="text-align:center;padding:42px;">
+        <span class="eyebrow">PROJECTED ANNUAL ATTRIBUTED REVENUE</span>
+        <div class="display" id="projAnnual" style="font-size:3.4rem;color:#fff;margin:8px 0;">$1,350,000</div>
+        <p style="color:rgba(255,255,255,0.72);margin-bottom:24px;"><strong id="projMonthly" style="color:var(--accent);">$112,500 / month</strong> gross attributed revenue</p>
+        <a href="audit.html" class="btn btn-accent" style="width:100%;">Validate These Numbers in a Free Audit &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="brand" style="color:#fff;margin-bottom:12px;">VANGUARD<span>.</span></div><p>Senior performance marketing, CRO design, and AI revenue automation for ambitious brands.</p></div>
+        <div><h4>Services</h4><ul><li><a href="service-detail.html?id=paid-media">Paid Media Scaling</a></li><li><a href="service-detail.html?id=seo">Technical SEO</a></li><li><a href="service-detail.html?id=cro">CRO &amp; Web Design</a></li><li><a href="service-detail.html?id=ai-ops">AI &amp; CRM Ops</a></li></ul></div>
+        <div><h4>Agency</h4><ul><li><a href="work.html">Case Studies</a></li><li><a href="services.html">All Services</a></li><li><a href="pricing.html">Retainer Pricing</a></li><li><a href="audit.html">Free Audit</a></li></ul></div>
+        <div><h4>New Business</h4><ul><li>growth@vanguardstudio.example</li><li>+1 (212) 555-0149</li><li>Response in &lt; 4 hrs</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vanguard Studio WordPress Theme by HiveClicks Press.</span>
+        <span>7 Full Agency Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    function calcP() {
+      const s = +document.getElementById('spSlider').value;
+      const r = +document.getElementById('roasSlider').value;
+      document.getElementById('spVal').textContent = '$' + s.toLocaleString() + ' / mo';
+      document.getElementById('roasVal').textContent = r.toFixed(1) + 'x';
+      const mo = Math.round(s * r);
+      document.getElementById('projMonthly').textContent = '$' + mo.toLocaleString() + ' / month';
+      document.getElementById('projAnnual').textContent = '$' + (mo * 12).toLocaleString();
+    }
+    document.getElementById('spSlider').oninput = calcP;
+    document.getElementById('roasSlider').oninput = calcP;
+    calcP();
+  </script>
+</body>
+</html>
