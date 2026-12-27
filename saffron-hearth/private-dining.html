@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Dining &amp; Events — Saffron &amp; Hearth</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="nav-group"><a href="menus.html">Menus</a><a href="private-dining.html" class="active">Private Dining</a><a href="story.html">Our Story</a></nav>
+      <a href="index.html" class="brand-center">SAFFRON <span>&amp;</span> HEARTH</a>
+      <nav class="nav-group right"><a href="cellar.html">Wine Cellar</a><a href="reserve.html" class="btn btn-copper">Reserve a Table</a></nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow">BESPOKE EVENTS &amp; CELEBRATIONS</span>
+      <h1>Private <span class="italic">Dining</span></h1>
+      <p>Tailored tasting menus, dedicated sommelier curation, and architectural private spaces for 10 to 68 guests.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="room-card">
+          <img src="images/hero-hearth.webp" alt="Glass Cellar">
+          <div class="room-body">
+            <span class="eyebrow eyebrow-dark">UP TO 14 GUESTS</span>
+            <h3 style="font-size:1.75rem;margin-bottom:8px;">The Glass Wine Cellar</h3>
+            <p style="color:var(--muted);font-size:0.9rem;">Surrounded by 480 rare vintages with custom printed menus and private sommelier service.</p>
+            <div class="room-meta"><span>Seated: 14</span><span>Min: $2,800</span></div>
+          </div>
+        </div>
+        <div class="room-card">
+          <img src="images/courtyard-dining.webp" alt="Limestone Courtyard">
+          <div class="room-body">
+            <span class="eyebrow eyebrow-dark">UP TO 48 GUESTS</span>
+            <h3 style="font-size:1.75rem;margin-bottom:8px;">The Limestone Courtyard</h3>
+            <p style="color:var(--muted);font-size:0.9rem;">Heated olive-tree courtyard with brass lanterns ideal for rehearsal dinners and executive galas.</p>
+            <div class="room-meta"><span>Seated: 48</span><span>Min: $7,500</span></div>
+          </div>
+        </div>
+        <div class="room-card">
+          <img src="images/pastry-craft.webp" alt="Full Buyout">
+          <div class="room-body">
+            <span class="eyebrow eyebrow-dark">UP TO 68 GUESTS</span>
+            <h3 style="font-size:1.75rem;margin-bottom:8px;">Full Restaurant Buyout</h3>
+            <p style="color:var(--muted);font-size:0.9rem;">Exclusive evening access to the main dining room, copper wine bar, and open hearth kitchen.</p>
+            <div class="room-meta"><span>Seated: 68</span><span>Min: $14,000</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-parchment">
+    <div class="container" style="max-width:760px;">
+      <div class="center-head">
+        <span class="eyebrow eyebrow-dark">EVENT INQUIRY</span>
+        <h2>Plan Your <span class="italic">Private Evening</span></h2>
+        <p>Our Private Dining Director responds within 24 hours with sample menus and room availability.</p>
+      </div>
+      <form class="menu-board" onsubmit="event.preventDefault();document.getElementById('evOk').style.display='block';this.reset();">
+        <div class="grid-2" style="gap:14px;">
+          <input class="form-control" placeholder="Full Name *" required>
+          <input class="form-control" type="email" placeholder="Email Address *" required>
+        </div>
+        <div class="grid-2" style="gap:14px;">
+          <select class="form-control"><option>The Glass Wine Cellar (up to 14)</option><option>The Limestone Courtyard (up to 48)</option><option>Full Restaurant Buyout (up to 68)</option></select>
+          <input class="form-control" type="date" required>
+        </div>
+        <textarea class="form-control" rows="4" placeholder="Tell us about your celebration, estimated guest count, and wine pairing preferences..."></textarea>
+        <button type="submit" class="btn btn-dark" style="width:100%;">Submit Private Event Inquiry</button>
+        <p id="evOk" style="display:none;margin-top:14px;color:var(--copper-deep);font-weight:600;text-align:center;">Thank you! Our Private Dining Director will contact you within 24 hours.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-center" style="text-align:left;font-size:1.45rem;margin-bottom:12px;">SAFFRON <span>&amp;</span> HEARTH</div>
+          <p>Intimate wood-fired seasonal gastronomy, naturally leavened bakery, and 480-label Old World wine cellar.</p>
+        </div>
+        <div><h4>Dining</h4><ul><li><a href="menus.html">Seasonal Menus</a></li><li><a href="cellar.html">Wine Cellar</a></li><li><a href="private-dining.html">Private Dining</a></li><li><a href="story.html">Our Story &amp; Farms</a></li></ul></div>
+        <div><h4>Hours</h4><ul><li>Tue – Thu: 5:30 PM – 10:00 PM</li><li>Fri – Sat: 5:00 PM – 11:00 PM</li><li>Sunday: 5:00 PM – 9:30 PM</li><li>Monday: Closed</li></ul></div>
+        <div><h4>Location</h4><ul><li>418 Mercer Courtyard</li><li>San Francisco, CA 94111</li><li>(415) 555-0192</li><li>concierge@saffronhearth.example</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Saffron &amp; Hearth WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Culinary Pages &bull; 4 One-Click Brand Palettes &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
