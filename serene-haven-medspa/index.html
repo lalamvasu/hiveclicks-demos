@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serene Haven — Medical Aesthetics, Laser &amp; Cellular Longevity Sanctuary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">S</span>
+      <span class="brand-text">
+        <span class="brand-main">Serene Haven</span>
+        <span class="brand-sub">MedSpa &amp; Longevity</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active">Sanctuary</a>
+      <a href="treatments.html">Treatments</a>
+      <a href="specialists.html">Specialists</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="book.html" class="btn btn-forest">Book Consult</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-spa" style="background-image: url('images/spa-hero.webp');">
+  <div class="container hero-in">
+    <span class="eyebrow" style="color:#e8cbbd;">Physician-Led Aesthetics &bull; Regenerative Longevity</span>
+    <h1>Clinical Precision. Botanical Calm. Radiant Longevity.</h1>
+    <p>Where board-certified dermatologists, FDA-cleared cellular lasers, and physician-formulated NAD+ longevity protocols meet five-star spa serenity.</p>
+    <div class="hero-actions">
+      <a href="book.html" class="btn btn-clay">Book Skin &amp; Longevity Consult</a>
+      <a href="treatments.html" class="btn btn-outline-light">Explore Protocols</a>
+    </div>
+  </div>
+</section>
+
+<!-- Interactive Treatment Finder Bar -->
+<div class="container finder-wrap">
+  <form class="finder-bar" action="treatment-detail.html" method="get">
+    <div class="fb-field">
+      <label for="f-id">Primary Aesthetic or Longevity Goal</label>
+      <select id="f-id" name="id">
+        <option value="regenerative-laser">Sun Damage, Pores &amp; Collagen Glow (Moxi + BBL)</option>
+        <option value="precision-injectables">Natural Facial Balancing &amp; Biostimulators</option>
+        <option value="nad-longevity-iv">Cellular Energy, NAD+ IV &amp; Biomarkers</option>
+        <option value="sculpt-contouring">Non-Surgical Jawline &amp; Neck Lift (Sofwave)</option>
+      </select>
+    </div>
+    <div class="fb-field">
+      <label for="f-dt">Preferred Downtime Window</label>
+      <select id="f-dt">
+        <option>Zero Social Downtime</option>
+        <option>24–48 Hours Mild Glow</option>
+        <option>Full Transformation Plan</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-forest" style="height:46px;">View Protocol &rarr;</button>
+  </form>
+</div>
+
+<!-- Clinical Trust Bar -->
+<section style="padding:28px 0; border-bottom:1px solid var(--border);">
+  <div class="container grid-4">
+    <div><strong style="display:block; font-family:'Lora',serif; font-size:1.5rem; color:var(--forest);">14,000+</strong><span style="font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted);">Clinical Protocols Completed</span></div>
+    <div><strong style="display:block; font-family:'Lora',serif; font-size:1.5rem; color:var(--forest);">100% MD/NP</strong><span style="font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted);">Physician-Led Medical Board</span></div>
+    <div><strong style="display:block; font-family:'Lora',serif; font-size:1.5rem; color:var(--forest);">FDA-Cleared</strong><span style="font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted);">Moxi, BBL HEROic &amp; Sofwave</span></div>
+    <div><strong style="display:block; font-family:'Lora',serif; font-size:1.5rem; color:var(--forest);">4.98 / 5.0</strong><span style="font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted);">Verified Patient Reviews</span></div>
+  </div>
+</section>
+
+<!-- Core Protocols (Alternating Visual Editorial Rows) -->
+<section class="section">
+  <div class="container">
+    <div class="section-head-row">
+      <div class="section-head">
+        <span class="eyebrow">Signature Clinical Pillars</span>
+        <h2>Evidence-Based Aesthetics With Zero Overdone Results</h2>
+        <p>Select any protocol below to inspect its clinical science, step-by-step session timeline, and transparent pricing.</p>
+      </div>
+      <a href="treatments.html" class="btn btn-outline">All Protocols &rarr;</a>
+    </div>
+
+    <article class="protocol-row">
+      <div class="pr-media">
+        <span class="pr-pill">Regenerative Skin</span>
+        <img src="images/spa-facial.webp" alt="Moxi + BBL Cellular Laser">
+      </div>
+      <div class="pr-body">
+        <h3>Moxi + BBL HEROic Cellular Laser</h3>
+        <p>Dual-wavelength phototherapy and non-ablative resurfacing that erases UV pigment, tightens pores, and reactivates youthful collagen gene expression.</p>
+        <div class="chips">
+          <span class="chip">60 Min</span>
+          <span class="chip">From $650</span>
+          <span class="chip">Exosome Recovery Included</span>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="treatment-detail.html?id=regenerative-laser" class="btn btn-forest">Explore Protocol &rarr;</a>
+          <a href="book.html?treatment=regenerative-laser" class="btn btn-outline">Book Visit</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="protocol-row reverse">
+      <div class="pr-media">
+        <span class="pr-pill">IV &amp; Cellular Longevity</span>
+        <img src="images/spa-botanical.webp" alt="NAD+ Cellular Restoration">
+      </div>
+      <div class="pr-body">
+        <h3>NAD+ Cellular Restoration &amp; Biomarkers</h3>
+        <p>Physician-compounded NAD+, glutathione, and 65-biomarker blood analytics delivered in our sunlit zero-gravity botanical lounge.</p>
+        <div class="chips">
+          <span class="chip">90 Min</span>
+          <span class="chip">From $480</span>
+          <span class="chip">Zero Downtime</span>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="treatment-detail.html?id=nad-longevity-iv" class="btn btn-forest">Explore Protocol &rarr;</a>
+          <a href="book.html?treatment=nad-longevity-iv" class="btn btn-outline">Book Visit</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Medical Specialists (Real CC0 Portraits + Dedicated Full Profile Links) -->
+<section class="section section-sage">
+  <div class="container">
+    <div class="section-head-row">
+      <div class="section-head">
+        <span class="eyebrow">Board-Certified Team</span>
+        <h2>Meet Our Physicians &amp; Master Injectors</h2>
+        <p>Click any specialist below to view their complete medical credentials, fellowships, and clinical philosophy.</p>
+      </div>
+      <a href="specialists.html" class="btn btn-outline">All Specialists &rarr;</a>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-media portrait-media"><img src="images/md-director.webp" alt="Dr. Henrik Lindholm, MD"></div>
+        <div class="card-body">
+          <span class="eyebrow" style="margin-bottom:4px;">Medical Director &bull; Longevity</span>
+          <h3>Dr. Henrik Lindholm, MD</h3>
+          <p>Johns Hopkins-trained physician leading 65-biomarker longevity diagnostics, NAD+ cellular restoration, and hormone balance.</p>
+          <div class="card-meta"><span>Johns Hopkins MD</span><span>19 Yrs Exp</span></div>
+          <a href="specialist-profile.html?id=dr-lindholm" class="btn btn-forest" style="width:100%;">Full Specialist Profile &rarr;</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media portrait-media"><img src="images/doc-female.webp" alt="Dr. Nadia Sterling, MD"></div>
+        <div class="card-body">
+          <span class="eyebrow" style="margin-bottom:4px;">Chief Cosmetic Dermatologist</span>
+          <h3>Dr. Nadia Sterling, MD, FAAD</h3>
+          <p>Stanford-trained dermatologist and national laser director specializing in Moxi/BBL phototherapy and Sofwave non-surgical lifting.</p>
+          <div class="card-meta"><span>Stanford MD &bull; FAAD</span><span>14 Yrs Exp</span></div>
+          <a href="specialist-profile.html?id=dr-sterling" class="btn btn-forest" style="width:100%;">Full Specialist Profile &rarr;</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media portrait-media"><img src="images/np-female.webp" alt="Elena Vance, NP-C"></div>
+        <div class="card-body">
+          <span class="eyebrow" style="margin-bottom:4px;">Master Aesthetic Injector</span>
+          <h3>Elena Vance, MSN, NP-C</h3>
+          <p>Columbia-educated Nurse Practitioner celebrated for ultrasound-guided biostimulators and undetectable full-face harmony.</p>
+          <div class="card-meta"><span>Columbia MSN &bull; CANS</span><span>11 Yrs Exp</span></div>
+          <a href="specialist-profile.html?id=elena-vance" class="btn btn-forest" style="width:100%;">Full Specialist Profile &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Membership CTA Banner -->
+<section class="section section-forest">
+  <div class="container grid-2" style="align-items:center;">
+    <div>
+      <span class="eyebrow" style="color:#e8cbbd;">The Longevity Club</span>
+      <h2 style="font-size:2.6rem; color:#fff; margin-bottom:14px;">Consistent Glow, Effortless Savings All Year.</h2>
+      <p style="color:rgba(255,255,255,0.8); margin-bottom:26px;">Members receive monthly clinical facials or IV infusions, 15% off all lasers and injectables, and complimentary quarterly VISIA 3D skin scans starting at $195/month.</p>
+      <a href="memberships.html" class="btn btn-clay">Compare Membership Tiers &rarr;</a>
+    </div>
+    <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.16); border-radius:18px; padding:32px;">
+      <span class="eyebrow" style="color:#e8cbbd;">Complimentary First-Visit Perk</span>
+      <h3 style="font-size:1.6rem; color:#fff; margin-bottom:10px;">VISIA 3D Spectral Skin Scan ($150 Value)</h3>
+      <p style="font-size:0.92rem; color:rgba(255,255,255,0.78); margin-bottom:20px;">Included complimentary with every new-patient aesthetic or longevity consultation so your custom roadmap is backed by objective dermal data.</p>
+      <a href="book.html" class="btn btn-outline-light">Claim Complimentary Scan &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-main" style="color:#fff; margin-bottom:10px;">Serene Haven</div>
+        <p style="max-width:320px;">Physician-led medical aesthetics, regenerative laser dermatology, and cellular longevity sanctuary.</p>
+      </div>
+      <div>
+        <h4>Protocols</h4>
+        <ul>
+          <li><a href="treatment-detail.html?id=regenerative-laser">Moxi + BBL Laser</a></li>
+          <li><a href="treatment-detail.html?id=precision-injectables">Facial Balancing</a></li>
+          <li><a href="treatment-detail.html?id=nad-longevity-iv">NAD+ Longevity IV</a></li>
+          <li><a href="treatment-detail.html?id=sculpt-contouring">Sofwave Lift</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sanctuary</h4>
+        <ul>
+          <li><a href="specialists.html">Medical Board</a></li>
+          <li><a href="memberships.html">Longevity Memberships</a></li>
+          <li><a href="treatments.html">All Treatments</a></li>
+          <li><a href="book.html">Book Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Clinic</h4>
+        <ul>
+          <li>240 S Beverly Dr, Suite 400</li>
+          <li>Beverly Hills, CA 90212</li>
+          <li>(310) 555-0148</li>
+          <li>concierge@serenehavenmed.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Serene Haven MedSpa &amp; Longevity. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
