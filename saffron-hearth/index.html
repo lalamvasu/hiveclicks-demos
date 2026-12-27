@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saffron &amp; Hearth — Wood-Fired Fine Dining &amp; Wine Cellar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-ribbon">Tuesday – Sunday • Dinner Service 5:30 PM – 10:30 PM <span>&bull;</span> 418 Mercer Courtyard, Napa &amp; San Francisco <span>&bull;</span> (415) 555-0192</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="nav-group">
+        <a href="menus.html">Menus</a>
+        <a href="private-dining.html">Private Dining</a>
+        <a href="story.html">Our Story</a>
+      </nav>
+      <a href="index.html" class="brand-center">SAFFRON <span>&amp;</span> HEARTH</a>
+      <nav class="nav-group right">
+        <a href="cellar.html">Wine Cellar</a>
+        <a href="reserve.html" class="btn btn-copper">Reserve a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-dining" style="background-image:url('images/hero-hearth.webp')">
+    <div class="container hero-inner">
+      <span class="eyebrow">WOOD-FIRED SEASONAL GASTRONOMY &bull; CELLAR PAIRINGS</span>
+      <h1>An Intimate Celebration of <span class="italic">Fire, Harvest &amp; Wine.</span></h1>
+      <p>Forty-two seats gathered around a glowing white-oak hearth, pairing heirloom coastal harvests with 480 rare Old World vintages.</p>
+
+      <form class="reserve-bar" onsubmit="event.preventDefault(); window.location.href='reserve.html';">
+        <select><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Private Room</option></select>
+        <input type="date" value="2026-12-27">
+        <select><option>7:00 PM Seating</option><option>5:45 PM Seating</option><option>8:15 PM Seating</option><option>9:00 PM Late</option></select>
+        <button type="submit" class="btn btn-copper">Find a Table</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Culinary Accolades -->
+  <section class="press-strip">
+    <div class="container press-grid">
+      <div class="press-item"><strong>Michelin Guide</strong><span>Recommended 2026</span></div>
+      <div class="press-item"><strong>Wine Spectator</strong><span>Best of Award of Excellence</span></div>
+      <div class="press-item"><strong>James Beard</strong><span>Best Chef Semifinalist</span></div>
+      <div class="press-item"><strong>4.95 / 5.0</strong><span>Diner's Choice Rating</span></div>
+    </div>
+  </section>
+
+  <!-- Interactive Tabbed Fine Dining Menu -->
+  <section class="section">
+    <div class="container">
+      <div class="center-head">
+        <span class="eyebrow eyebrow-dark">AUTUMN &bull; WINTER HARVEST</span>
+        <h2>From the <span class="italic">Wood-Fired</span> Kitchen</h2>
+        <p>Menus evolve weekly with our coastal fisheries and organic Sonoma partner farms.</p>
+      </div>
+
+      <div class="menu-tabs" id="homeMenuTabs">
+        <button class="m-tab active" data-tab="tasting">7-Course Tasting ($165)</button>
+        <button class="m-tab" data-tab="alacarte">Dinner À La Carte</button>
+        <button class="m-tab" data-tab="wine">Sommelier Pairings</button>
+      </div>
+
+      <div class="menu-board" id="homeMenuBoard"></div>
+
+      <div style="text-align:center;margin-top:34px;">
+        <a href="menus.html" class="btn btn-dark">Explore Complete Menus &amp; Dietary Filters &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Hearth Philosophy Editorial Split -->
+  <section class="section section-parchment">
+    <div class="container split">
+      <div class="frame-photo"><img src="images/pastry-craft.webp" alt="Artisan hearth craft"></div>
+      <div>
+        <span class="eyebrow eyebrow-dark">CHEF MATTEO ROSSI</span>
+        <h2 style="font-size:clamp(2.2rem,3.6vw,3.2rem);margin-bottom:16px;">Cooked Slowly Over <span class="italic">Seasoned White Oak.</span></h2>
+        <p style="color:var(--muted);margin-bottom:18px;">"We never hide an ingredient behind unnecessary theater. Live embers, cultured butter, hand-harvested saffron, and patience allow every farm-direct dish to speak clearly."</p>
+        <p style="color:var(--muted);margin-bottom:28px;">Every evening begins with naturally leavened sourdough pulled warm from the hearth alongside cultured sea-salt butter and estate olive oil.</p>
+        <a href="story.html" class="btn btn-dark">Read Our Culinary Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Private Dining & Courtyard Showcase -->
+  <section class="section">
+    <div class="container">
+      <div class="center-head">
+        <span class="eyebrow eyebrow-dark">PRIVATE GATHERINGS</span>
+        <h2>Host an Unforgettable <span class="italic">Evening</span></h2>
+        <p>From 14-guest sommelier cellar dinners to candlelit limestone courtyard celebrations.</p>
+      </div>
+      <div class="grid-2">
+        <div class="room-card">
+          <img src="images/hero-hearth.webp" alt="The Glass Cellar">
+          <div class="room-body">
+            <span class="eyebrow eyebrow-dark">INTIMATE CELLAR DINING</span>
+            <h3 style="font-size:1.85rem;margin-bottom:8px;">The Glass Wine Cellar</h3>
+            <p style="color:var(--muted);font-size:0.92rem;">Enclosed in floor-to-ceiling temperature-controlled oak racking with a dedicated sommelier and bespoke 5-course hearth tasting.</p>
+            <div class="room-meta"><span>Up to 14 Guests Seated</span><span>From $2,800 Minimum</span></div>
+          </div>
+        </div>
+        <div class="room-card">
+          <img src="images/courtyard-dining.webp" alt="The Limestone Courtyard">
+          <div class="room-body">
+            <span class="eyebrow eyebrow-dark">CANDLELIT GARDEN PAVILION</span>
+            <h3 style="font-size:1.85rem;margin-bottom:8px;">The Limestone Courtyard</h3>
+            <p style="color:var(--muted);font-size:0.92rem;">Heated olive-tree courtyard framed by brass lanterns for rehearsal dinners, milestone celebrations, and executive receptions.</p>
+            <div class="room-meta"><span>Up to 48 Guests Seated</span><span>Full Buyout Available</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:34px;">
+        <a href="private-dining.html" class="btn btn-copper">Inquire About Private Events</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours & Reservation CTA -->
+  <section class="section section-dark" style="text-align:center;">
+    <div class="container">
+      <span class="eyebrow">JOIN US THIS EVENING</span>
+      <h2 style="font-size:clamp(2.4rem,4.2vw,3.6rem);margin-bottom:14px;">Reserve Your <span class="italic">Table</span></h2>
+      <p style="max-width:560px;margin:0 auto 28px;color:rgba(255,255,255,0.75);">Reservations release 30 days in advance at 10:00 AM. Walk-in seating is welcomed nightly at our 10-seat copper wine bar.</p>
+      <a href="reserve.html" class="btn btn-copper">Book Online Now</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-center" style="text-align:left;font-size:1.45rem;margin-bottom:12px;">SAFFRON <span>&amp;</span> HEARTH</div>
+          <p>Intimate wood-fired seasonal gastronomy, naturally leavened bakery, and 480-label Old World wine cellar.</p>
+        </div>
+        <div><h4>Dining</h4><ul><li><a href="menus.html">Seasonal Menus</a></li><li><a href="cellar.html">Wine Cellar</a></li><li><a href="private-dining.html">Private Dining</a></li><li><a href="story.html">Our Story &amp; Farms</a></li></ul></div>
+        <div><h4>Hours</h4><ul><li>Tue – Thu: 5:30 PM – 10:00 PM</li><li>Fri – Sat: 5:00 PM – 11:00 PM</li><li>Sunday: 5:00 PM – 9:30 PM</li><li>Monday: Closed</li></ul></div>
+        <div><h4>Location</h4><ul><li>418 Mercer Courtyard</li><li>San Francisco, CA 94111</li><li>(415) 555-0192</li><li>concierge@saffronhearth.example</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Saffron &amp; Hearth WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Culinary Pages &bull; 4 One-Click Brand Palettes &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    const HOME_MENUS = {
+      tasting: [
+        { n:'Ember-Roasted Sourdough', p:'Course I', img:'images/pastry-craft.webp', d:'36-hour naturally leavened country loaf, smoked sea salt, cultured butter' },
+        { n:'Hokkaido Scallop & Saffron Brodo', p:'Course II', img:'images/hero-hearth.webp', d:'Hand-harvested saffron dashi, charred Meyer lemon, sea fennel' },
+        { n:'Acquerello Black Truffle Risotto', p:'Course III', img:'images/courtyard-dining.webp', d:'36-month Parmigiano Reggiano, roasted bone marrow glaze' },
+        { n:'White-Oak Seared Black Cod', p:'Course IV', img:'images/hero-hearth.webp', d:'Fennel pollen, braised leeks, champagne beurre blanc' },
+        { n:'45-Day Dry-Aged Ribeye Cap', p:'Course V', img:'images/courtyard-dining.webp', d:'Charred maitake mushroom, black garlic jus, crispy sunchoke' },
+        { n:'Smoked Honey & Roasted Fig Tart', p:'Course VI', img:'images/pastry-craft.webp', d:'Brown butter pastry, creme fraiche gelato, hearth mignardises' }
+      ],
+      alacarte: [
+        { n:'Hearth-Fired Octopus', p:'$28', img:'images/hero-hearth.webp', d:'Smoked paprika oil, crispy capers, chickpea puree, preserved lemon' },
+        { n:'Burrata & Roasted Persimmon', p:'$24', img:'images/courtyard-dining.webp', d:'Toasted pistachio, aged Saba, wild arugula' },
+        { n:'Dungeness Crab Tagliolini', p:'$38', img:'images/pastry-craft.webp', d:'Saffron butter, Calabrian chili, toasted sourdough crumbs' },
+        { n:'Dry-Aged Prime Ribeye (32oz)', p:'$148', img:'images/hero-hearth.webp', d:'Seared over white oak embers for two, bone marrow, rosemary jus' },
+        { n:'Pasture-Raised Duck Breast', p:'$46', img:'images/courtyard-dining.webp', d:'Spiced quince glaze, braised radicchio, parsnip puree' },
+        { n:'Valrhona Chocolate Souffle', p:'$22', img:'images/pastry-craft.webp', d:'Espresso anglaise, flaky Maldon sea salt (baked to order)' }
+      ],
+      wine: [
+        { n:'Classic Old World Pairing', p:'$95', img:'images/hero-hearth.webp', d:'6 curated pours from Burgundy, Piedmont, Loire Valley & Wachau' },
+        { n:'Reserve Cellar Collector Pairing', p:'$175', img:'images/courtyard-dining.webp', d:'Premier Cru Chablis, aged Barolo Riserva & vintage Champagne' },
+        { n:'Zero-Proof Botanical Pairing', p:'$65', img:'images/pastry-craft.webp', d:'House-fermented verjus, smoked oolong infusions & orchard shrubs' },
+        { n:'Krug Grande Cuvee (Glass)', p:'$58', img:'images/hero-hearth.webp', d:'Reims, Champagne — toasted brioche, candied citrus' },
+        { n:'Gaja Barbaresco 2019 (Bottle)', p:'$390', img:'images/courtyard-dining.webp', d:'Piedmont, Italy — dried rose, wild cherry, fine tannin' },
+        { n:'Smoked Saffron Negroni', p:'$22', img:'images/pastry-craft.webp', d:'Botanical gin, saffron-infused vermouth, white oak smoke' }
+      ]
+    };
+    function renderHomeMenu(k) {
+      document.getElementById('homeMenuBoard').innerHTML = '<div class="menu-two-col">' + HOME_MENUS[k].map(x => `<div class="dish-row"><img class="dish-thumb" src="${x.img}" alt="${x.n}"><div><div class="dish-top"><span class="dish-name">${x.n}</span><span class="dish-price">${x.p}</span></div><div class="dish-desc">${x.d}</div></div></div>`).join('') + '</div>';
+    }
+    renderHomeMenu('tasting');
+    document.querySelectorAll('#homeMenuTabs .m-tab').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#homeMenuTabs .m-tab').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); renderHomeMenu(b.dataset.tab);
+    });
+  </script>
+</body>
+</html>
