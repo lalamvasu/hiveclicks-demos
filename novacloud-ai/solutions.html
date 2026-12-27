@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solutions &amp; Case Studies — NovaCloud AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">N</span> NovaCloud <span style="color:var(--accent);">AI</span></a>
+      <nav class="nav">
+        <a href="platform.html">Platform</a>
+        <a href="solutions.html" class="active">Solutions</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="security.html">Security</a>
+        <a href="contact.html">Book Demo</a>
+      </nav>
+      <div class="header-actions"><a href="contact.html" class="btn btn-primary btn-sm">Start Free Trial</a></div>
+    </div>
+  </header>
+
+  <section class="hero-bg-grid" style="padding:84px 0 60px;text-align:center;">
+    <div class="container">
+      <span class="eyebrow">SOLUTIONS BY TEAM</span>
+      <h1 style="font-size:clamp(2.4rem,4.6vw,3.8rem);max-width:820px;margin:0 auto 18px;">Proven Playbooks for <span class="grad-text">Every Department.</span></h1>
+      <p style="color:var(--muted);max-width:620px;margin:0 auto;">See how high-growth SaaS, fintech, and enterprise teams replace manual ops with measurable automation.</p>
+    </div>
+  </section>
+
+  <!-- 3 Deep Customer Case Study Breakdowns -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CUSTOMER CASE STUDIES</span>
+        <h2>Real Production Results, Verified by Customers.</h2>
+      </div>
+      <div class="grid-3">
+        <div class="bento-card" style="display:flex;flex-direction:column;">
+          <span class="eyebrow">FINTECH • 240 EMPLOYEES</span>
+          <h3>Veloce Pay Automated 94% of KYC Triage</h3>
+          <p style="margin:12px 0 18px;"><strong>Challenge:</strong> Compliance analysts spent 600+ hours monthly manually cross-checking merchant onboarding documents across 5 tools.<br><br><strong>Solution:</strong> Deployed NovaCloud's zero-retention AI verifier inside AWS VPC with automated Slack escalations.</p>
+          <div style="margin-top:auto;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;" class="mono">
+            <span><strong style="color:var(--accent);">94%</strong> Auto-Cleared</span>
+            <span><strong style="color:var(--success);">$210k</strong> Saved/Yr</span>
+          </div>
+        </div>
+        <div class="bento-card" style="display:flex;flex-direction:column;">
+          <span class="eyebrow">DEVTOOLS • 110 EMPLOYEES</span>
+          <h3>Stratos.io Cut Incident MTTR by 68%</h3>
+          <p style="margin:12px 0 18px;"><strong>Challenge:</strong> On-call engineers lost 30+ minutes per alert correlating Datadog traces, GitHub deploys, and Postgres locks.<br><br><strong>Solution:</strong> Built an autonomous incident copilot that posts root-cause summaries in Slack within 18 seconds.</p>
+          <div style="margin-top:auto;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;" class="mono">
+            <span><strong style="color:var(--accent);">-68%</strong> MTTR</span>
+            <span><strong style="color:var(--success);">18s</strong> Diagnosis</span>
+          </div>
+        </div>
+        <div class="bento-card" style="display:flex;flex-direction:column;">
+          <span class="eyebrow">B2B SAAS • 400 EMPLOYEES</span>
+          <h3>Helios AI Scaled Pipeline Velocity 3.4x</h3>
+          <p style="margin:12px 0 18px;"><strong>Challenge:</strong> Inbound enterprise leads waited 6 hours for manual SDR enrichment and territory routing.<br><br><strong>Solution:</strong> Connected HubSpot, Clearbit, and Salesforce through NovaCloud for 40ms instant routing and tailored briefs.</p>
+          <div style="margin-top:auto;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;" class="mono">
+            <span><strong style="color:var(--accent);">3.4x</strong> Conversion</span>
+            <span><strong style="color:var(--success);">40ms</strong> Lead Route</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive ROI Savings Calculator -->
+  <section id="roi" class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="eyebrow">INTERACTIVE ROI CALCULATOR</span>
+          <h2 style="font-size:2.4rem;margin-bottom:14px;">Estimate Your Annual Engineering &amp; Ops Savings.</h2>
+          <p style="color:var(--muted);margin-bottom:28px;">Adjust the sliders to calculate how many hours and dollars your team reclaims by consolidating workflows on NovaCloud AI.</p>
+          <div style="margin-bottom:22px;">
+            <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span>Team Members Running Workflows</span><strong class="mono" id="teamVal" style="color:var(--accent);">15 people</strong></div>
+            <input id="teamSlider" type="range" min="3" max="100" value="15" style="width:100%;accent-color:var(--accent);">
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span>Manual Ops Hours Saved / Person / Week</span><strong class="mono" id="hrsVal" style="color:var(--accent);">4 hrs</strong></div>
+            <input id="hrsSlider" type="range" min="1" max="15" value="4" style="width:100%;accent-color:var(--accent);">
+          </div>
+        </div>
+        <div class="bento-card" style="background:linear-gradient(180deg,rgba(99,102,241,0.12),rgba(6,182,212,0.05));border-color:rgba(6,182,212,0.45);text-align:center;padding:40px;">
+          <span class="eyebrow">ESTIMATED ANNUAL IMPACT</span>
+          <div class="display" id="roiDollars" style="font-size:3.6rem;color:#fff;margin:8px 0;">$234,000</div>
+          <p style="color:var(--muted);margin-bottom:24px;"><strong id="roiHours" style="color:var(--success);">3,120 hours</strong> reclaimed per year (at $75/hr blended cost)</p>
+          <a href="contact.html" class="btn btn-primary" style="width:100%;">Get Your Custom Architecture Review &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:14px;"><span class="brand-mark">N</span> NovaCloud <span style="color:var(--accent);">AI</span></a>
+          <p style="color:var(--muted);font-size:0.86rem;">Autonomous workflow orchestration &amp; zero-retention AI infrastructure for modern software teams.</p>
+        </div>
+        <div><h4>Product</h4><ul><li><a href="platform.html">Platform</a></li><li><a href="platform.html#integrations">Integrations</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="security.html#changelog">Changelog</a></li></ul></div>
+        <div><h4>Solutions</h4><ul><li><a href="solutions.html">Engineering</a></li><li><a href="solutions.html">RevOps</a></li><li><a href="solutions.html">Case Studies</a></li><li><a href="solutions.html#roi">ROI Calculator</a></li></ul></div>
+        <div><h4>Trust</h4><ul><li><a href="security.html">Security Overview</a></li><li><a href="security.html">SOC 2 Type II</a></li><li><a href="security.html">99.99% Uptime</a></li><li><a href="security.html">Private VPC</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="contact.html">Book Demo</a></li><li><a href="contact.html">Global Support</a></li><li><a href="contact.html">Start Trial</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NovaCloud AI WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Pages &bull; 4 One-Click Brand Palettes &bull; WordPress 6.4–6.7 FSE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    function calcROI() {
+      const t = +document.getElementById('teamSlider').value;
+      const h = +document.getElementById('hrsSlider').value;
+      document.getElementById('teamVal').textContent = t + ' people';
+      document.getElementById('hrsVal').textContent = h + ' hrs';
+      const hrs = t * h * 52;
+      document.getElementById('roiHours').textContent = hrs.toLocaleString() + ' hours';
+      document.getElementById('roiDollars').textContent = '$' + (hrs * 75).toLocaleString();
+    }
+    document.getElementById('teamSlider').oninput = calcROI;
+    document.getElementById('hrsSlider').oninput = calcROI;
+    calcROI();
+  </script>
+</body>
+</html>
