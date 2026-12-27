@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Profile — Lumiere Dental &amp; Aesthetics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> Lumiere Dental</a>
+      <nav class="nav">
+        <a href="treatments.html">Treatments</a>
+        <a href="doctors.html" class="active">Doctors</a>
+        <a href="technology.html">Technology</a>
+        <a href="patients.html">Insurance &amp; Fees</a>
+        <a href="book.html" class="btn btn-primary">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner" style="padding:46px 0 42px;">
+    <div class="container">
+      <a href="doctors.html" style="color:var(--accent);font-size:0.82rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;display:inline-block;margin-bottom:14px;">&larr; Back to All Specialists</a>
+      <span class="eyebrow" id="docBadge" style="color:var(--accent);">BOARD-CERTIFIED SPECIALIST</span>
+      <h1 id="docName" style="margin-bottom:6px;">Dr. Camille Laurent, DDS</h1>
+      <p id="docTitle" style="margin:0;">Founder &amp; Master Cosmetic Dentist</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:52px;">
+    <div class="container" style="display:grid;grid-template-columns:1.55fr 1fr;gap:44px;align-items:start;">
+      <div>
+        <div class="photo-card" style="margin-bottom:32px;">
+          <img id="docImg" src="images/dr-laurent.webp" alt="Doctor Portrait" style="height:440px;object-position:top;">
+        </div>
+
+        <span class="eyebrow">CLINICAL BIOGRAPHY &amp; PHILOSOPHY</span>
+        <h2 style="font-size:2rem;margin-bottom:14px;">About <span id="docShort">Dr. Laurent</span></h2>
+        <p id="docBio1" style="color:var(--muted);margin-bottom:14px;font-size:1.02rem;"></p>
+        <p id="docBio2" style="color:var(--muted);margin-bottom:32px;font-size:1.02rem;"></p>
+
+        <span class="eyebrow">EDUCATION &amp; BOARD CERTIFICATIONS</span>
+        <h3 style="font-size:1.45rem;margin-bottom:16px;">Academic &amp; Clinical Credentials</h3>
+        <div id="docEdu" style="display:flex;flex-direction:column;gap:12px;margin-bottom:34px;"></div>
+
+        <span class="eyebrow">SPECIALTIES &amp; PROCEDURES</span>
+        <h3 style="font-size:1.45rem;margin-bottom:14px;">Clinical Focus Areas</h3>
+        <div id="docSpecs" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px;"></div>
+
+        <span class="eyebrow">PATIENT FEEDBACK</span>
+        <h3 style="font-size:1.45rem;margin-bottom:14px;">Verified Reviews for <span id="docShort2">Dr. Laurent</span></h3>
+        <div id="docReview" class="step-card"></div>
+      </div>
+
+      <!-- Sticky Direct Booking & Availability Sidebar -->
+      <aside class="step-card" style="background:var(--ink);color:#fff;padding:30px;position:sticky;top:96px;">
+        <span class="eyebrow" style="color:var(--accent);">DIRECT DOCTOR PROFILE</span>
+        <div id="docQuickFacts" style="margin-bottom:22px;"></div>
+
+        <h3 style="font-size:1.35rem;margin-bottom:6px;">Book With <span id="docShort3">Dr. Laurent</span></h3>
+        <p style="font-size:0.86rem;color:rgba(255,255,255,0.72);margin-bottom:18px;">Accepting new cosmetic &amp; restorative patients. Direct confirmation within 2 hours.</p>
+
+        <form onsubmit="event.preventDefault();document.getElementById('docBkOk').style.display='block';this.reset();">
+          <input class="form-control" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#fff;" placeholder="Patient Full Name *" required>
+          <input class="form-control" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#fff;" type="tel" placeholder="Mobile Phone *" required>
+          <input class="form-control" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#fff;" type="date" required>
+          <select class="form-control" style="background:#1c2533;border-color:rgba(255,255,255,0.18);color:#fff;">
+            <option>Visit: 3D Smile Consultation</option>
+            <option>Visit: Second Opinion / Case Review</option>
+            <option>Visit: Follow-Up Appointment</option>
+          </select>
+          <button type="submit" class="btn btn-accent" style="width:100%;">Request Appointment</button>
+          <p id="docBkOk" style="display:none;margin-top:12px;color:var(--accent);font-size:0.86rem;font-weight:600;text-align:center;">Appointment request sent directly to the doctor's coordinator!</p>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color:#fff;margin-bottom:12px;"><span class="brand-dot"></span> Lumiere Dental</div>
+          <p>Precision cosmetic dentistry, ceramic implantology, and clear orthodontics in a calm clinical sanctuary.</p>
+        </div>
+        <div><h4>Treatments</h4><ul><li><a href="treatments.html">Porcelain Veneers</a></li><li><a href="treatments.html">3D Clear Aligners</a></li><li><a href="treatments.html">Ceramic Implants</a></li><li><a href="treatments.html">Laser Whitening</a></li></ul></div>
+        <div><h4>Practice</h4><ul><li><a href="doctors.html">Our Doctors</a></li><li><a href="technology.html">3D Technology</a></li><li><a href="patients.html">Insurance &amp; Financing</a></li><li><a href="book.html">Book Appointment</a></li></ul></div>
+        <div><h4>Clinic Desk</h4><ul><li>436 N Bedford Dr, Suite 300</li><li>Beverly Hills, CA 90210</li><li>(310) 555-0184</li><li>care@lumieredental.example</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumiere Dental WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Clinical Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    const DOCTORS = {
+      laurent: {
+        name: 'Dr. Camille Laurent, DDS',
+        short: 'Dr. Laurent',
+        badge: 'FOUNDER • AACD ACCREDITED COSMETIC DENTIST',
+        title: 'Master Cosmetic Dentist & Digital Smile Architect — 20 Years Experience',
+        img: 'images/dr-laurent.webp',
+        bio1: 'Dr. Camille Laurent founded Lumiere Dental to merge minimally invasive biomimetic dentistry with fine-art porcelain aesthetics. Over the past 20 years, she has personally designed more than 4,800 bespoke smiles for executives, physicians, and creative professionals.',
+        bio2: 'Known for her calm, unhurried chairside manner, Dr. Laurent pioneered our 3D Digital Trial Smile protocol so patients can preview and approve their exact smile geometry before any enamel is touched.',
+        edu: [
+          ['Doctor of Dental Surgery (DDS)', 'UCLA School of Dentistry — Graduated with Honors'],
+          ['Accredited Fellow (FAACD)', 'American Academy of Cosmetic Dentistry'],
+          ['Advanced Biomimetic Residency', 'Kois Center, Seattle — Mentor Distinction'],
+          ['Hospital Affiliation', 'Cedars-Sinai Affiliated Cosmetic Consultant']
+        ],
+        specs: ['Ultra-Thin Porcelain Veneers', '3D Digital Smile Design', 'Full-Mouth Rehabilitation', 'Zero-Prep Ceramic Bonding', 'Enamel-Safe Laser Whitening'],
+        facts: [['Experience', '20 Years'], ['Clinic Location', 'Beverly Hills Flagship'], ['Languages', 'English, French'], ['Availability', 'Mon, Tue, Thu, Fri'], ['Rating', '4.99 ★ (640+ Reviews)']],
+        review: '"Dr. Laurent listened to every single concern I had and showed me my 3D smile mock-up before we started. The veneers look 100% natural — best medical experience of my life." — Claire M., Beverly Hills'
+      },
+      mercer: {
+        name: 'Dr. Julian Mercer, DMD',
+        short: 'Dr. Mercer',
+        badge: 'BOARD-CERTIFIED PROSTHODONTIST & IMPLANTOLOGIST',
+        title: 'Director of Ceramic Implantology & Surgical Reconstruction — 16 Years Experience',
+        img: 'images/dr-mercer.webp',
+        bio1: 'Dr. Julian Mercer is a Harvard-trained, board-certified prosthodontist specializing in 100% metal-free zirconia ceramic dental implants and computer-guided 3D surgical restoration.',
+        bio2: 'By combining ultra-low-dose CBCT tomography with minimally invasive micro-surgery and gentle sedation, Dr. Mercer delivers predictable, pain-free restorations with rapid 24–48 hour recovery.',
+        edu: [
+          ['Doctor of Dental Medicine (DMD)', 'Harvard School of Dental Medicine'],
+          ['Specialty Certificate in Prosthodontics', 'University of Pennsylvania'],
+          ['Diplomate, Implant Dentistry', 'American Board of Oral Implantology'],
+          ['Published Author', '18 Peer-Reviewed Papers on Ceramic Implants']
+        ],
+        specs: ['Zirconia Ceramic Implants', '3D CBCT Guided Surgery', 'Full-Arch Restoration', 'Bone Regeneration', 'IV Sedation Dentistry'],
+        facts: [['Experience', '16 Years'], ['Clinic Location', 'Beverly Hills & Santa Monica'], ['Languages', 'English, Spanish'], ['Availability', 'Mon – Fri'], ['Rating', '4.98 ★ (410+ Reviews)']],
+        review: '"I put off getting an implant for 5 years out of fear. Dr. Mercer explained every 3D scan calmly and the procedure was completely painless." — Priya S., West Hollywood'
+      },
+      nair: {
+        name: 'Dr. Priya Nair, DDS, MS',
+        short: 'Dr. Nair',
+        badge: 'DIAMOND CLEAR ALIGNER & AIRWAY ORTHODONTIST',
+        title: 'Director of 3D Clear Orthodontics & Facial Harmony — 14 Years Experience',
+        img: 'images/dr-nair.webp',
+        bio1: 'Dr. Priya Nair leads our digital orthodontics division, specializing in discreet 3D clear aligner therapy and airway-focused bite alignment for busy adults and teens.',
+        bio2: 'Her digital remote-monitoring protocol cuts in-office checkups by 50% while achieving faster, more stable tooth movement with zero metal brackets.',
+        edu: [
+          ['Master of Science in Orthodontics (MS)', 'UCSF School of Dentistry'],
+          ['Doctor of Dental Surgery (DDS)', 'University of Michigan — Top 5%'],
+          ['Board Certified Orthodontist', 'American Board of Orthodontics (ABO)'],
+          ['Top 1% Provider', 'Diamond Clear Aligner Clinical Faculty']
+        ],
+        specs: ['3D Clear Aligner Therapy', 'Adult Discreet Orthodontics', 'Airway & Bite Alignment', 'Teen Digital Aligners', 'Post-Ortho Retention'],
+        facts: [['Experience', '14 Years'], ['Clinic Location', 'Santa Monica & Beverly Hills'], ['Languages', 'English, Hindi, Tamil'], ['Availability', 'Tue – Sat'], ['Rating', '4.99 ★ (370+ Reviews)']],
+        review: '"Dr. Nair made clear aligners effortless with virtual check-ins. My bite feels incredible and we finished 2 months early!" — David R., Santa Monica'
+      }
+    };
+
+    const id = new URLSearchParams(location.search).get('id');
+    const doc = DOCTORS[id] || DOCTORS.laurent;
+    document.title = doc.name + ' — Lumiere Dental';
+    document.getElementById('docBadge').textContent = doc.badge;
+    document.getElementById('docName').textContent = doc.name;
+    document.getElementById('docTitle').textContent = doc.title;
+    document.getElementById('docShort').textContent = doc.short;
+    document.getElementById('docShort2').textContent = doc.short;
+    document.getElementById('docShort3').textContent = doc.short;
+    document.getElementById('docImg').src = doc.img;
+    document.getElementById('docBio1').textContent = doc.bio1;
+    document.getElementById('docBio2').textContent = doc.bio2;
+    document.getElementById('docEdu').innerHTML = doc.edu.map(([d, s]) => `<div class="step-card" style="padding:16px 20px;"><strong>${d}</strong><div style="font-size:0.86rem;color:var(--muted);">${s}</div></div>`).join('');
+    document.getElementById('docSpecs').innerHTML = doc.specs.map(s => `<span style="background:rgba(44,110,99,0.1);color:var(--clinical);padding:7px 14px;border-radius:999px;font-size:0.82rem;font-weight:700;">${s}</span>`).join('');
+    document.getElementById('docReview').innerHTML = `<div style="color:var(--accent);font-weight:700;margin-bottom:6px;">★★★★★ Verified Patient Review</div><p style="color:var(--muted);font-size:0.94rem;">${doc.review}</p>`;
+    document.getElementById('docQuickFacts').innerHTML = doc.facts.map(([k, v]) => `<div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,0.1);font-size:0.88rem;"><span style="color:rgba(255,255,255,0.68);">${k}</span><strong>${v}</strong></div>`).join('');
+  </script>
+</body>
+</html>
