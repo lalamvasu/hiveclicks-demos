@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Treatments &amp; Protocols — Serene Haven MedSpa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">S</span><span class="brand-text"><span class="brand-main">Serene Haven</span><span class="brand-sub">MedSpa &amp; Longevity</span></span></a>
+    <nav class="nav">
+      <a href="index.html">Sanctuary</a>
+      <a href="treatments.html" class="active">Treatments</a>
+      <a href="specialists.html">Specialists</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="book.html" class="btn btn-forest">Book Consult</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/spa-facial.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Sanctuary</a> <span>/</span> <span>Treatments</span></div>
+    <h1>Clinical Aesthetics &amp; Longevity Menu</h1>
+    <p>Filter our physician-designed protocols below. Every treatment opens a dedicated protocol page with clinical science, recovery timeline, and transparent fees.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar" id="tr-filters">
+      <button class="filter-btn active" data-cat="all">All Protocols (4)</button>
+      <button class="filter-btn" data-cat="skin">Regenerative Skin</button>
+      <button class="filter-btn" data-cat="injectables">Precision Injectables</button>
+      <button class="filter-btn" data-cat="longevity">IV &amp; Longevity</button>
+      <button class="filter-btn" data-cat="body">Non-Surgical Lift</button>
+    </div>
+
+    <div id="tr-list">
+      <article class="protocol-row" data-cat="skin">
+        <div class="pr-media"><span class="pr-pill">Regenerative Skin</span><img src="images/spa-facial.webp" alt="Moxi + BBL Laser"></div>
+        <div class="pr-body">
+          <h3>Moxi + BBL HEROic Cellular Laser</h3>
+          <p>Dual-wavelength phototherapy and fractionated resurfacing clearing sun pigment, refining pores, and stimulating deep collagen remodeling.</p>
+          <div class="chips"><span class="chip">60 Min</span><span class="chip">24–48h Glow</span><span class="chip">From $650</span></div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="treatment-detail.html?id=regenerative-laser" class="btn btn-forest">Explore Protocol &rarr;</a>
+            <a href="book.html?treatment=regenerative-laser" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="protocol-row reverse" data-cat="injectables">
+        <div class="pr-media"><span class="pr-pill">Precision Injectables</span><img src="images/spa-hero.webp" alt="Facial Balancing"></div>
+        <div class="pr-body">
+          <h3>Micro-Dose Biostimulators &amp; Facial Balancing</h3>
+          <p>Ultrasound-guided collagen biostimulators and micro-droplet neuromodulators tailored to your natural bone structure for undetectable harmony.</p>
+          <div class="chips"><span class="chip">45 Min</span><span class="chip">Minimal Downtime</span><span class="chip">From $890</span></div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="treatment-detail.html?id=precision-injectables" class="btn btn-forest">Explore Protocol &rarr;</a>
+            <a href="book.html?treatment=precision-injectables" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="protocol-row" data-cat="longevity">
+        <div class="pr-media"><span class="pr-pill">IV &amp; Cellular Longevity</span><img src="images/spa-botanical.webp" alt="NAD+ Longevity IV"></div>
+        <div class="pr-body">
+          <h3>NAD+ Cellular Restoration &amp; Biomarker IV</h3>
+          <p>High-bioavailability NAD+, master antioxidant glutathione, and methylated B-complex customized from your 65-biomarker blood panel.</p>
+          <div class="chips"><span class="chip">90 Min</span><span class="chip">Zero Downtime</span><span class="chip">From $480</span></div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="treatment-detail.html?id=nad-longevity-iv" class="btn btn-forest">Explore Protocol &rarr;</a>
+            <a href="book.html?treatment=nad-longevity-iv" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="protocol-row reverse" data-cat="body">
+        <div class="pr-media"><span class="pr-pill">Non-Surgical Lift</span><img src="images/spa-hero.webp" alt="Sofwave Ultrasound Lift"></div>
+        <div class="pr-body">
+          <h3>Sofwave Ultrasound Lift &amp; RF Sculpting</h3>
+          <p>FDA-cleared synchronous ultrasound targeting mid-dermal elastin to visibly lift the brow, jawline, and neck in a single zero-downtime session.</p>
+          <div class="chips"><span class="chip">60 Min</span><span class="chip">Zero Downtime</span><span class="chip">From $1,450</span></div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="treatment-detail.html?id=sculpt-contouring" class="btn btn-forest">Explore Protocol &rarr;</a>
+            <a href="book.html?treatment=sculpt-contouring" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-main" style="color:#fff; margin-bottom:10px;">Serene Haven</div>
+        <p style="max-width:320px;">Physician-led medical aesthetics, regenerative laser dermatology, and cellular longevity sanctuary.</p>
+      </div>
+      <div>
+        <h4>Protocols</h4>
+        <ul>
+          <li><a href="treatment-detail.html?id=regenerative-laser">Moxi + BBL Laser</a></li>
+          <li><a href="treatment-detail.html?id=precision-injectables">Facial Balancing</a></li>
+          <li><a href="treatment-detail.html?id=nad-longevity-iv">NAD+ Longevity IV</a></li>
+          <li><a href="treatment-detail.html?id=sculpt-contouring">Sofwave Lift</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sanctuary</h4>
+        <ul>
+          <li><a href="specialists.html">Medical Board</a></li>
+          <li><a href="memberships.html">Longevity Memberships</a></li>
+          <li><a href="treatments.html">All Treatments</a></li>
+          <li><a href="book.html">Book Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Clinic</h4>
+        <ul>
+          <li>240 S Beverly Dr, Suite 400</li>
+          <li>Beverly Hills, CA 90212</li>
+          <li>(310) 555-0148</li>
+          <li>concierge@serenehavenmed.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Serene Haven MedSpa &amp; Longevity. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  document.querySelectorAll('#tr-filters .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#tr-filters .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      document.querySelectorAll('#tr-list .protocol-row').forEach(el => {
+        el.style.display = (cat === 'all' || el.dataset.cat === cat) ? 'grid' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
