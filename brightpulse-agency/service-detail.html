@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Playbook — BrightPulse Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-dot">B</span>BrightPulse</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="work.html">Client Wins</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="audit.html" class="btn btn-cobalt">Free Growth Audit</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" id="sd-hero" style="background-image: url('images/agency-analytics.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="services.html">Services</a> <span>/</span> <span id="sd-crumb">Playbook</span></div>
+    <span class="eyebrow" id="sd-tag" style="color:#93c5fd;">Growth Channel</span>
+    <h1 id="sd-title">Technical SEO &amp; AI Search Visibility</h1>
+    <p id="sd-sum"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div>
+      <div style="border-radius:16px; overflow:hidden; margin-bottom:28px; border:1px solid var(--border);">
+        <img id="sd-img" src="images/agency-analytics.webp" alt="Service Playbook" style="width:100%; height:360px; object-fit:cover;">
+      </div>
+      <span class="eyebrow">What’s Included Every Month</span>
+      <h2 style="font-size:1.85rem; margin-bottom:10px;">Core Deliverables</h2>
+      <ul class="check-list" id="sd-deliv" style="margin-bottom:34px;"></ul>
+
+      <span class="eyebrow">Execution Cadence</span>
+      <h2 style="font-size:1.85rem; margin-bottom:12px;">30 / 60 / 90-Day Sprint Roadmap</h2>
+      <div id="sd-sprint" style="display:grid; gap:14px;"></div>
+    </div>
+
+    <aside class="sticky-card">
+      <span class="eyebrow">Transparent Retainer</span>
+      <div id="sd-ret" style="font-family:'Plus Jakarta Sans',sans-serif; font-size:2.2rem; font-weight:800; color:var(--ink); margin-bottom:12px;">$2,800 / mo</div>
+      <p style="font-size:0.88rem; color:var(--slate); margin-bottom:18px;">Month-to-month after initial 90-day sprint. Direct Slack channel with your growth strategist and live Looker dashboard.</p>
+      <a href="audit.html" class="btn btn-cobalt" style="width:100%; margin-bottom:10px;">Request Free Audit &rarr;</a>
+      <a href="pricing.html" class="btn btn-outline" style="width:100%;">Compare Full Bundles</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="brand" style="color:#fff; margin-bottom:12px;"><span class="brand-dot">B</span>BrightPulse</div><p style="max-width:310px;">Modern light-mode SEO, Paid Media, and CRO performance agency helping ambitious brands scale profitable revenue.</p></div>
+      <div><h4>Services</h4><ul><li><a href="service-detail.html?id=seo-ai-search">Technical SEO &amp; GEO</a></li><li><a href="service-detail.html?id=paid-acquisition">Paid Search &amp; Social</a></li><li><a href="service-detail.html?id=cro-funnels">CRO &amp; Landing Pages</a></li><li><a href="service-detail.html?id=lifecycle-retention">Email &amp; Retention</a></li></ul></div>
+      <div><h4>Agency</h4><ul><li><a href="work.html">Client Case Studies</a></li><li><a href="pricing.html">Transparent Pricing</a></li><li><a href="services.html">All Playbooks</a></li><li><a href="audit.html">Free Growth Audit</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>548 Market St, Suite 610</li><li>San Francisco, CA 94104</li><li>+1 (415) 555-0192</li><li>hello@brightpulse.co</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div>&copy; 2026 BrightPulse Growth Agency. All Rights Reserved.</div><div>WordPress Block Theme by HiveClicks Press</div></div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  (function () {
+    const id = new URLSearchParams(window.location.search).get('id') || 'seo-ai-search';
+    const s = BP_SERVICES[id] || BP_SERVICES['seo-ai-search'];
+    document.title = s.title + ' — BrightPulse';
+    document.getElementById('sd-crumb').textContent = s.title;
+    document.getElementById('sd-tag').textContent = s.tag;
+    document.getElementById('sd-title').textContent = s.title;
+    document.getElementById('sd-sum').textContent = s.summary;
+    document.getElementById('sd-img').src = s.image;
+    document.getElementById('sd-hero').style.backgroundImage = `url('${s.image}')`;
+    document.getElementById('sd-ret').textContent = s.retainer;
+    document.getElementById('sd-deliv').innerHTML = s.deliverables.map(d => `<li>${d}</li>`).join('');
+    document.getElementById('sd-sprint').innerHTML = s.sprint.map(sp => `<div style="background:var(--ice); border:1px solid var(--border); border-left:4px solid var(--cobalt); border-radius:10px; padding:18px; font-size:0.92rem; font-weight:500;">${sp}</div>`).join('');
+  })();
+</script>
+</body>
+</html>
