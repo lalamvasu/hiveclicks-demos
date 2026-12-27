@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Consultation — Serene Haven MedSpa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">S</span><span class="brand-text"><span class="brand-main">Serene Haven</span><span class="brand-sub">MedSpa &amp; Longevity</span></span></a>
+    <nav class="nav">
+      <a href="index.html">Sanctuary</a>
+      <a href="treatments.html">Treatments</a>
+      <a href="specialists.html">Specialists</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="book.html" class="btn btn-forest">Book Consult</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/spa-hero.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Sanctuary</a> <span>/</span> <span>Book Consultation</span></div>
+    <h1>Reserve Your Private Consultation</h1>
+    <p>Every first visit includes a complimentary VISIA 3D Spectral Skin Scan ($150 value) and a personalized 45-minute clinical roadmap with our medical board.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div style="background:#fff; border:1px solid var(--border); border-radius:18px; padding:38px;">
+      <span class="eyebrow">Online Appointment Desk</span>
+      <h2 style="font-size:1.95rem; color:var(--forest); margin-bottom:20px;">Patient &amp; Treatment Preferences</h2>
+      <form id="sh-form">
+        <div class="grid-2" style="gap:18px;">
+          <div><label class="form-label" for="s-name">Full Name *</label><input id="s-name" type="text" class="form-control" placeholder="e.g., Lauren Mitchell" required></div>
+          <div><label class="form-label" for="s-phone">Mobile Phone *</label><input id="s-phone" type="tel" class="form-control" placeholder="(310) 555-0100" required></div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div><label class="form-label" for="s-email">Email Address *</label><input id="s-email" type="email" class="form-control" placeholder="lauren@example.com" required></div>
+          <div>
+            <label class="form-label" for="s-tr">Primary Interest</label>
+            <select id="s-tr" class="form-control">
+              <option value="regenerative-laser">Moxi + BBL HEROic Cellular Laser ($650)</option>
+              <option value="precision-injectables">Micro-Dose Biostimulators &amp; Balancing ($890)</option>
+              <option value="nad-longevity-iv">NAD+ Cellular Restoration IV ($480)</option>
+              <option value="sculpt-contouring">Sofwave Ultrasound Lift ($1,450)</option>
+              <option value="membership">Longevity &amp; Glow Club Membership</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="s-doc">Preferred Specialist</label>
+            <select id="s-doc" class="form-control">
+              <option>First Available Specialist</option>
+              <option>Dr. Henrik Lindholm, MD (Longevity)</option>
+              <option>Dr. Nadia Sterling, MD (Lasers &amp; Derm)</option>
+              <option>Elena Vance, NP-C (Injectables)</option>
+            </select>
+          </div>
+          <div><label class="form-label" for="s-date">Preferred Date</label><input id="s-date" type="date" class="form-control" value="2027-01-14"></div>
+        </div>
+        <label class="form-label" for="s-notes">Skin Goals or Upcoming Event Timeline</label>
+        <textarea id="s-notes" rows="3" class="form-control" placeholder="Share any upcoming wedding, travel dates, or sensitivity notes..."></textarea>
+        <button type="submit" class="btn btn-clay" style="width:100%;">Request Appointment &amp; Free 3D Scan &rarr;</button>
+      </form>
+      <div id="sh-confirm" style="display:none; margin-top:20px; padding:22px; background:var(--sage); border-radius:12px; border-left:4px solid var(--clay);">
+        <strong style="display:block; font-family:'Lora',serif; font-size:1.25rem; color:var(--forest); margin-bottom:6px;">Appointment Request Confirmed</strong>
+        <p style="font-size:0.9rem; color:var(--muted);">Our Patient Concierge will text and email your confirmed visit window within 2 business hours, including complimentary valet arrival details.</p>
+      </div>
+    </div>
+
+    <aside class="sticky-card">
+      <span class="eyebrow">Beverly Hills Sanctuary</span>
+      <h3 style="font-size:1.45rem; color:var(--forest); margin-bottom:12px;">240 S Beverly Dr, Suite 400</h3>
+      <p style="font-size:0.9rem; color:var(--muted); margin-bottom:18px;">Beverly Hills, CA 90212<br>Direct Desk: <strong style="color:var(--forest);">(310) 555-0148</strong></p>
+      <ul class="check-list" style="margin:0 0 20px;">
+        <li>Mon – Fri: 9:00 AM – 6:30 PM</li>
+        <li>Saturday: 9:30 AM – 4:00 PM</li>
+        <li>Complimentary Private Valet Parking</li>
+        <li>Discrete VIP Rear Entrance Available</li>
+      </ul>
+      <div style="background:var(--sage); border-radius:12px; padding:16px; font-size:0.84rem; color:var(--forest);">
+        <strong>HSA / FSA &amp; 0% APR Financing:</strong> Accepted for eligible longevity diagnostics and laser packages.
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-main" style="color:#fff; margin-bottom:10px;">Serene Haven</div>
+        <p style="max-width:320px;">Physician-led medical aesthetics, regenerative laser dermatology, and cellular longevity sanctuary.</p>
+      </div>
+      <div>
+        <h4>Protocols</h4>
+        <ul>
+          <li><a href="treatment-detail.html?id=regenerative-laser">Moxi + BBL Laser</a></li>
+          <li><a href="treatment-detail.html?id=precision-injectables">Facial Balancing</a></li>
+          <li><a href="treatment-detail.html?id=nad-longevity-iv">NAD+ Longevity IV</a></li>
+          <li><a href="treatment-detail.html?id=sculpt-contouring">Sofwave Lift</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sanctuary</h4>
+        <ul>
+          <li><a href="specialists.html">Medical Board</a></li>
+          <li><a href="memberships.html">Longevity Memberships</a></li>
+          <li><a href="treatments.html">All Treatments</a></li>
+          <li><a href="book.html">Book Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Clinic</h4>
+        <ul>
+          <li>240 S Beverly Dr, Suite 400</li>
+          <li>Beverly Hills, CA 90212</li>
+          <li>(310) 555-0148</li>
+          <li>concierge@serenehavenmed.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Serene Haven MedSpa &amp; Longevity. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  const pTr = new URLSearchParams(window.location.search).get('treatment');
+  if (pTr) { const el = document.getElementById('s-tr'); if (el) el.value = pTr; }
+  document.getElementById('sh-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('sh-confirm').style.display = 'block';
+  });
+</script>
+</body>
+</html>
