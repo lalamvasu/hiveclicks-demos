@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected Works — Maison Solène Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-name">Maison Solène</span><span class="brand-loc">Paris &bull; Zürich &bull; LA</span></a>
+    <nav class="nav">
+      <a href="index.html">Index</a>
+      <a href="projects.html" class="active">Selected Works</a>
+      <a href="studio.html">Studio</a>
+      <a href="process.html">Process</a>
+      <a href="materials.html">Materiality</a>
+      <a href="inquire.html" class="btn btn-ink">Commission</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/travertine-villa.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Index</a> <span>/</span> <span>Selected Works</span></div>
+    <h1>Architectural Monograph Archive</h1>
+    <p>Filter built commissions by typology below. Each project opens a dedicated monograph with spatial specs, material swatches, and program breakdown.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar" id="proj-filters">
+      <button class="filter-btn active" data-cat="all">All Works (04)</button>
+      <button class="filter-btn" data-cat="residences">Private Residences</button>
+      <button class="filter-btn" data-cat="hospitality">Retreats &amp; Pavilions</button>
+      <button class="filter-btn" data-cat="cultural">Cultural &amp; Gallery</button>
+    </div>
+
+    <div id="proj-list">
+      <article class="project-spread" data-cat="residences">
+        <div class="ps-media"><span class="ps-num">01 / Residence</span><img src="images/travertine-villa.webp" alt="Villa Verre"></div>
+        <div class="ps-body">
+          <div><span class="eyebrow">Lake Como, Italy &bull; 2026</span><h3>Villa Verre</h3><p>Cantilevered Roman travertine residence with recessed reflection courtyards and Passive House certification.</p></div>
+          <div><div class="ps-specs"><div><span>Gross Area</span>640 m²</div><div><span>Lead</span>Solène Moreau</div></div><a href="project-detail.html?id=villa-verre" class="btn btn-ink">Open Monograph &rarr;</a></div>
+        </div>
+      </article>
+
+      <article class="project-spread reverse" data-cat="residences">
+        <div class="ps-media"><span class="ps-num">02 / Heritage Loft</span><img src="images/minimalist-salon.webp" alt="Rue de Verneuil"></div>
+        <div class="ps-body">
+          <div><span class="eyebrow">Saint-Germain, Paris &bull; 2025</span><h3>Rue de Verneuil Loft</h3><p>18th-century Left Bank apartment restored with chalk lime plaster, Burgundy limestone, and bleached French oak.</p></div>
+          <div><div class="ps-specs"><div><span>Gross Area</span>310 m²</div><div><span>Lead</span>Henri Delacroix</div></div><a href="project-detail.html?id=rue-de-verneuil" class="btn btn-ink">Open Monograph &rarr;</a></div>
+        </div>
+      </article>
+
+      <article class="project-spread" data-cat="hospitality">
+        <div class="ps-media"><span class="ps-num">03 / Pavilion</span><img src="images/golden-pavilion.webp" alt="Casa Solis"></div>
+        <div class="ps-body">
+          <div><span class="eyebrow">Malibu Canyon, CA &bull; 2026</span><h3>Casa Solis Pavilion</h3><p>Net-zero coastal retreat in board-formed concrete and Western red cedar arranged around a sheltered canyon courtyard.</p></div>
+          <div><div class="ps-specs"><div><span>Gross Area</span>520 m²</div><div><span>Lead</span>Solène Moreau</div></div><a href="project-detail.html?id=casa-solis" class="btn btn-ink">Open Monograph &rarr;</a></div>
+        </div>
+      </article>
+
+      <article class="project-spread reverse" data-cat="cultural">
+        <div class="ps-media"><span class="ps-num">04 / Cultural Atelier</span><img src="images/monolith-kitchen.webp" alt="Galerie Nord"></div>
+        <div class="ps-body">
+          <div><span class="eyebrow">Zürich, Switzerland &bull; 2025</span><h3>Galerie Nord Atelier</h3><p>Collector’s culinary salon and design archive anchored by a 6-meter carved Taj Mahal quartzite monolith.</p></div>
+          <div><div class="ps-specs"><div><span>Gross Area</span>410 m²</div><div><span>Lead</span>Lukas Meyer</div></div><a href="project-detail.html?id=galerie-nord" class="btn btn-ink">Open Monograph &rarr;</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-name" style="color:#fff; margin-bottom:10px;">Maison Solène</div>
+        <p style="max-width:320px;">An international architecture, interior design, and bespoke materiality practice with ateliers in Paris, Zürich, and Los Angeles.</p>
+      </div>
+      <div>
+        <h4>Selected Works</h4>
+        <ul>
+          <li><a href="project-detail.html?id=villa-verre">Villa Verre, Lake Como</a></li>
+          <li><a href="project-detail.html?id=rue-de-verneuil">Rue de Verneuil, Paris</a></li>
+          <li><a href="project-detail.html?id=casa-solis">Casa Solis, Malibu</a></li>
+          <li><a href="project-detail.html?id=galerie-nord">Galerie Nord, Zürich</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Practice</h4>
+        <ul>
+          <li><a href="studio.html">Studio &amp; Leadership</a></li>
+          <li><a href="process.html">5-Phase Process</a></li>
+          <li><a href="materials.html">Material Archive</a></li>
+          <li><a href="inquire.html">Commission Brief</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Paris Atelier</h4>
+        <ul>
+          <li>14 Rue des Saints-Pères</li>
+          <li>75007 Paris, France</li>
+          <li>+33 1 42 55 01 90</li>
+          <li>atelier@maisonsolene.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Maison Solène Architecture SAS. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  document.querySelectorAll('#proj-filters .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#proj-filters .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      document.querySelectorAll('#proj-list .project-spread').forEach(el => {
+        el.style.display = (cat === 'all' || el.dataset.cat === cat) ? 'grid' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
