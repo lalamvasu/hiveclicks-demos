@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free 15-Min Growth Audit — Vanguard Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">VANGUARD<span>.</span></a>
+      <nav class="nav">
+        <a href="work.html">Case Studies</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Retainers</a>
+        <a href="audit.html" class="btn btn-dark">Free Growth Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow">FREE 15-MINUTE VIDEO TEARDOWN</span>
+      <h1>Request Your Growth Audit</h1>
+      <p>No hard pitch. Our senior strategist reviews your website, ad library, and SEO footprint and delivers a custom 90-day roadmap within 24 hours.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow">WHAT YOU RECEIVE FOR FREE</span>
+        <h2 style="font-size:2.2rem;margin-bottom:14px;">Actionable Insights You Can Execute Immediately.</h2>
+        <ul class="check-list">
+          <li><strong>Wasted Ad Spend Audit:</strong> Identify leaking keywords, broad-match bleed, and fatigued creatives.</li>
+          <li><strong>Landing Page CRO Teardown:</strong> 5 concrete UI &amp; offer fixes to lift conversion rate immediately.</li>
+          <li><strong>Competitor SEO Gap Map:</strong> High-intent keywords your competitors rank for that you are missing.</li>
+          <li><strong>90-Day Revenue Projection:</strong> Clear forecast of expected ROAS, CAC, and payback window.</li>
+        </ul>
+      </div>
+
+      <form class="box" style="padding:34px;" onsubmit="event.preventDefault();document.getElementById('audOk').style.display='block';this.reset();">
+        <h3 style="font-size:1.5rem;margin-bottom:18px;">Send Us Your Website</h3>
+        <input class="form-control" placeholder="Full Name *" required>
+        <input class="form-control" type="email" placeholder="Work Email *" required>
+        <input class="form-control" type="url" placeholder="Website URL (https://yourcompany.com) *" required>
+        <select class="form-control">
+          <option>Current Monthly Ad Spend: Under $10k/mo</option>
+          <option>Current Monthly Ad Spend: $10k – $50k/mo</option>
+          <option>Current Monthly Ad Spend: $50k – $150k/mo</option>
+          <option>Current Monthly Ad Spend: $150k+/mo</option>
+        </select>
+        <textarea class="form-control" rows="3" placeholder="What is your #1 revenue goal for the next 90 days?"></textarea>
+        <button type="submit" class="btn btn-accent" style="width:100%;">Request Free Growth Audit &rarr;</button>
+        <p id="audOk" style="display:none;margin-top:14px;color:var(--accent-deep);font-weight:700;text-align:center;">Audit request received! Your custom 15-minute Loom teardown will arrive within 24 hours.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="brand" style="color:#fff;margin-bottom:12px;">VANGUARD<span>.</span></div><p>Senior performance marketing, CRO design, and AI revenue automation for ambitious brands.</p></div>
+        <div><h4>Services</h4><ul><li><a href="service-detail.html?id=paid-media">Paid Media Scaling</a></li><li><a href="service-detail.html?id=seo">Technical SEO</a></li><li><a href="service-detail.html?id=cro">CRO &amp; Web Design</a></li><li><a href="service-detail.html?id=ai-ops">AI &amp; CRM Ops</a></li></ul></div>
+        <div><h4>Agency</h4><ul><li><a href="work.html">Case Studies</a></li><li><a href="services.html">All Services</a></li><li><a href="pricing.html">Retainer Pricing</a></li><li><a href="audit.html">Free Audit</a></li></ul></div>
+        <div><h4>New Business</h4><ul><li>growth@vanguardstudio.example</li><li>+1 (212) 555-0149</li><li>Response in &lt; 4 hrs</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vanguard Studio WordPress Theme by HiveClicks Press.</span>
+        <span>7 Full Agency Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
