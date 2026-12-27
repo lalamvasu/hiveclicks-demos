@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confidential Case Evaluation — Sterling &amp; Vance LLP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="container top-bar-in">
+    <div>New York &bull; London &bull; Washington, D.C. &bull; San Francisco</div>
+    <div>24/7 Crisis &amp; Trial Desk: <strong>+1 (212) 555-0190</strong></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-crest">SV</span>Sterling <span>&amp; Vance</span></a>
+    <nav class="nav">
+      <a href="index.html">Chambers</a>
+      <a href="practices.html">Practices</a>
+      <a href="attorneys.html">Attorneys</a>
+      <a href="results.html">Verdicts &amp; Deals</a>
+      <a href="consultation.html" class="btn btn-brass">Case Evaluation</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/law-library.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Chambers</a> <span>/</span> <span>Case Evaluation</span></div>
+    <h1>Confidential Case Evaluation</h1>
+    <p>Submit an initial conflict-check brief below. A senior practice chair reviews every inquiry directly and responds within 4 business hours.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div style="background:#fff; border:1px solid var(--border); padding:40px; border-top:3px solid var(--brass);">
+      <span class="eyebrow eyebrow-dark">Encrypted Intake Desk</span>
+      <h2 style="font-size:1.95rem; margin-bottom:22px;">Request Partner Consultation</h2>
+
+      <form id="sv-form">
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="fn">Full Name *</label>
+            <input id="fn" type="text" class="form-control" placeholder="e.g., Robert Caldwell" required>
+          </div>
+          <div>
+            <label class="form-label" for="org">Company / Family Office *</label>
+            <input id="org" type="text" class="form-control" placeholder="e.g., Meridian Holdings LLC" required>
+          </div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="em">Corporate Email *</label>
+            <input id="em" type="email" class="form-control" placeholder="name@company.com" required>
+          </div>
+          <div>
+            <label class="form-label" for="ph">Direct Phone *</label>
+            <input id="ph" type="tel" class="form-control" placeholder="+1 (212) 555-0100" required>
+          </div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="pr">Practice Group</label>
+            <select id="pr" class="form-control">
+              <option value="mergers-acquisitions">Mergers, Acquisitions &amp; Private Equity</option>
+              <option value="commercial-litigation">High-Stakes Commercial Litigation</option>
+              <option value="ip-technology">IP, Patent &amp; Technology Disputes</option>
+              <option value="private-wealth">Private Wealth, Trusts &amp; Family Office</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="urg">Matter Urgency</label>
+            <select id="urg" class="form-control">
+              <option>Standard Review (24 Hours)</option>
+              <option>Time-Sensitive Deal / Filing (4 Hours)</option>
+              <option>Emergency TRO / Regulatory Subpoena (Immediate)</option>
+            </select>
+          </div>
+        </div>
+        <label class="form-label" for="brief">High-Level Matter Summary (Do Not Include Sensitive Evidence Prior to Conflict Check)</label>
+        <textarea id="brief" rows="5" class="form-control" placeholder="Briefly describe the jurisdiction, opposing party (for conflict check), and timeline..."></textarea>
+
+        <button type="submit" class="btn btn-navy" style="width:100%;">Submit Confidential Intake &rarr;</button>
+      </form>
+
+      <div id="sv-confirm" style="display:none; margin-top:22px; padding:22px; background:var(--stone); border-left:4px solid var(--brass);">
+        <strong style="display:block; font-family:'Playfair Display',serif; font-size:1.2rem; margin-bottom:6px;">Confidential Brief Received</strong>
+        <p style="font-size:0.9rem; color:var(--muted);">Thank you. Our conflict-clearance desk has logged your inquiry and routed it to the appropriate Practice Chair. Expect a direct partner call within 4 business hours.</p>
+      </div>
+    </div>
+
+    <aside style="display:flex; flex-direction:column; gap:20px;">
+      <div style="background:var(--navy); color:#fff; padding:30px; border-top:3px solid var(--brass);">
+        <span class="eyebrow">Global Chambers</span>
+        <h3 style="font-size:1.4rem; margin-bottom:16px;">New York (Flagship)</h3>
+        <p style="font-size:0.88rem; color:rgba(255,255,255,0.78); margin-bottom:10px;">380 Park Avenue, Suite 2400<br>New York, NY 10022</p>
+        <p style="font-size:0.88rem; color:var(--brass); font-weight:600;">+1 (212) 555-0190</p>
+      </div>
+
+      <div style="background:#fff; border:1px solid var(--border); padding:26px;">
+        <h4 style="font-family:'Playfair Display',serif; font-size:1.15rem; margin-bottom:6px;">London Chambers</h4>
+        <p style="font-size:0.86rem; color:var(--muted);">22 Bishopsgate, Level 34, London EC2N 4BQ &bull; +44 20 7946 0190</p>
+      </div>
+
+      <div style="background:#fff; border:1px solid var(--border); padding:26px;">
+        <h4 style="font-family:'Playfair Display',serif; font-size:1.15rem; margin-bottom:6px;">Washington, D.C.</h4>
+        <p style="font-size:0.86rem; color:var(--muted);">1401 Pennsylvania Ave NW, Suite 900, Washington, DC 20004 &bull; +1 (202) 555-0144</p>
+      </div>
+
+      <div style="background:#fff; border:1px solid var(--border); padding:26px;">
+        <h4 style="font-family:'Playfair Display',serif; font-size:1.15rem; margin-bottom:6px;">San Francisco</h4>
+        <p style="font-size:0.86rem; color:var(--muted);">555 California Street, Suite 4200, San Francisco, CA 94104 &bull; +1 (415) 555-0188</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;"><span class="brand-crest">SV</span>Sterling <span>&amp; Vance</span></div>
+        <p style="max-width:320px; line-height:1.7;">An international trial, mergers &amp; acquisitions, and private wealth chambers serving public boards, private equity sponsors, and founders since 1991.</p>
+      </div>
+      <div>
+        <h4>Practice Groups</h4>
+        <ul>
+          <li><a href="practice-detail.html?id=mergers-acquisitions">M&amp;A &amp; Private Equity</a></li>
+          <li><a href="practice-detail.html?id=commercial-litigation">Commercial Litigation</a></li>
+          <li><a href="practice-detail.html?id=ip-technology">IP &amp; Technology</a></li>
+          <li><a href="practice-detail.html?id=private-wealth">Private Wealth &amp; Trusts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The Firm</h4>
+        <ul>
+          <li><a href="attorneys.html">Our Attorneys</a></li>
+          <li><a href="results.html">Verdicts &amp; Deals</a></li>
+          <li><a href="practices.html">Practice Overview</a></li>
+          <li><a href="consultation.html">Confidential Intake</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Chambers</h4>
+        <ul>
+          <li>380 Park Avenue, Suite 2400</li>
+          <li>New York, NY 10022</li>
+          <li>+1 (212) 555-0190</li>
+          <li>chambers@sterlingvance.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Sterling &amp; Vance LLP. Attorney Advertising. Prior results do not guarantee a similar outcome.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  const urlP = new URLSearchParams(window.location.search).get('practice');
+  if (urlP) { const sel = document.getElementById('pr'); if (sel) sel.value = urlP; }
+  document.getElementById('sv-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('sv-confirm').style.display = 'block';
+  });
+</script>
+</body>
+</html>
