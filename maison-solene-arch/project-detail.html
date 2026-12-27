@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Monograph — Maison Solène Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-name">Maison Solène</span><span class="brand-loc">Paris &bull; Zürich &bull; LA</span></a>
+    <nav class="nav">
+      <a href="index.html">Index</a>
+      <a href="projects.html" class="active">Selected Works</a>
+      <a href="studio.html">Studio</a>
+      <a href="process.html">Process</a>
+      <a href="materials.html">Materiality</a>
+      <a href="inquire.html" class="btn btn-ink">Commission</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" id="pm-hero" style="background-image: url('images/travertine-villa.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Index</a> <span>/</span> <a href="projects.html">Selected Works</a> <span>/</span> <span id="pm-crumb">Monograph</span></div>
+    <span class="eyebrow" id="pm-typ">Private Residence</span>
+    <h1 id="pm-title">Villa Verre</h1>
+    <p id="pm-sum"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div>
+      <div style="border:1px solid var(--border); overflow:hidden; margin-bottom:28px;">
+        <img id="pm-img" src="images/travertine-villa.webp" alt="Architectural Monograph" style="width:100%; max-height:460px; object-fit:cover;">
+      </div>
+
+      <span class="eyebrow">Architectural Narrative</span>
+      <h2 style="font-size:2rem; margin-bottom:14px;">Site, Proportion &amp; Light</h2>
+      <div id="pm-narr" style="color:var(--muted); display:flex; flex-direction:column; gap:14px; margin-bottom:36px;"></div>
+
+      <span class="eyebrow">Spatial Program</span>
+      <h2 style="font-size:1.8rem; margin-bottom:10px;">Floor &amp; Volume Distribution</h2>
+      <ul class="check-list" id="pm-prog" style="margin-bottom:36px;"></ul>
+
+      <span class="eyebrow">Material Specification</span>
+      <h2 style="font-size:1.8rem; margin-bottom:16px;">Tactile Palette &amp; Provenance</h2>
+      <div id="pm-mats" class="grid-2" style="gap:16px;"></div>
+    </div>
+
+    <aside class="sticky-box">
+      <span class="eyebrow">Technical Data Sheet</span>
+      <div style="display:flex; flex-direction:column; gap:12px; font-size:0.9rem; padding-bottom:20px; border-bottom:1px solid var(--border); margin-bottom:22px;">
+        <div><span style="display:block; font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--bronze);">Location</span><strong id="pm-loc"></strong></div>
+        <div><span style="display:block; font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--bronze);">Gross Area</span><strong id="pm-area"></strong></div>
+        <div><span style="display:block; font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--bronze);">Completion Year</span><strong id="pm-year"></strong></div>
+        <div><span style="display:block; font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--bronze);">Lead Architect</span><strong id="pm-lead"></strong></div>
+        <div><span style="display:block; font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--bronze);">Sustainability</span><strong id="pm-cert"></strong></div>
+      </div>
+      <a href="inquire.html" class="btn btn-ink" style="width:100%; margin-bottom:12px;">Commission Similar Work &rarr;</a>
+      <a href="projects.html" class="btn btn-outline" style="width:100%;">&larr; All Monographs</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-name" style="color:#fff; margin-bottom:10px;">Maison Solène</div>
+        <p style="max-width:320px;">An international architecture, interior design, and bespoke materiality practice with ateliers in Paris, Zürich, and Los Angeles.</p>
+      </div>
+      <div>
+        <h4>Selected Works</h4>
+        <ul>
+          <li><a href="project-detail.html?id=villa-verre">Villa Verre, Lake Como</a></li>
+          <li><a href="project-detail.html?id=rue-de-verneuil">Rue de Verneuil, Paris</a></li>
+          <li><a href="project-detail.html?id=casa-solis">Casa Solis, Malibu</a></li>
+          <li><a href="project-detail.html?id=galerie-nord">Galerie Nord, Zürich</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Practice</h4>
+        <ul>
+          <li><a href="studio.html">Studio &amp; Leadership</a></li>
+          <li><a href="process.html">5-Phase Process</a></li>
+          <li><a href="materials.html">Material Archive</a></li>
+          <li><a href="inquire.html">Commission Brief</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Paris Atelier</h4>
+        <ul>
+          <li>14 Rue des Saints-Pères</li>
+          <li>75007 Paris, France</li>
+          <li>+33 1 42 55 01 90</li>
+          <li>atelier@maisonsolene.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Maison Solène Architecture SAS. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  (function () {
+    const id = new URLSearchParams(window.location.search).get('id') || 'villa-verre';
+    const p = MS_PROJECTS[id] || MS_PROJECTS['villa-verre'];
+    document.title = p.title + ' — Maison Solène';
+    document.getElementById('pm-crumb').textContent = p.title;
+    document.getElementById('pm-typ').textContent = p.typology;
+    document.getElementById('pm-title').textContent = p.title;
+    document.getElementById('pm-sum').textContent = p.summary;
+    document.getElementById('pm-img').src = p.image;
+    document.getElementById('pm-hero').style.backgroundImage = `url('${p.image}')`;
+    document.getElementById('pm-loc').textContent = p.location;
+    document.getElementById('pm-area').textContent = p.area;
+    document.getElementById('pm-year').textContent = p.year;
+    document.getElementById('pm-lead').textContent = p.lead;
+    document.getElementById('pm-cert').textContent = p.cert;
+    document.getElementById('pm-narr').innerHTML = p.narrative.map(t => `<p>${t}</p>`).join('');
+    document.getElementById('pm-prog').innerHTML = p.program.map(t => `<li>${t}</li>`).join('');
+    document.getElementById('pm-mats').innerHTML = p.materials.map(m => `
+      <div style="background:#fff; border:1px solid var(--border); padding:20px;">
+        <strong style="display:block; margin-bottom:4px;">${m.name}</strong>
+        <span style="font-size:0.84rem; color:var(--muted);">${m.note}</span>
+      </div>
+    `).join('');
+  })();
+</script>
+</body>
+</html>
