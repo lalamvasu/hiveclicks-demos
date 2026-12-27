@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Specialist Profile — Serene Haven MedSpa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">S</span><span class="brand-text"><span class="brand-main">Serene Haven</span><span class="brand-sub">MedSpa &amp; Longevity</span></span></a>
+    <nav class="nav">
+      <a href="index.html">Sanctuary</a>
+      <a href="treatments.html">Treatments</a>
+      <a href="specialists.html" class="active">Specialists</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="book.html" class="btn btn-forest">Book Consult</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/spa-hero.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Sanctuary</a> <span>/</span> <a href="specialists.html">Specialists</a> <span>/</span> <span id="sp-crumb">Profile</span></div>
+    <span class="eyebrow" id="sp-role" style="color:#e8cbbd;">Medical Specialist</span>
+    <h1 id="sp-name">Dr. Henrik Lindholm, MD</h1>
+    <p id="sp-sub"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div>
+      <div style="border-radius:16px; overflow:hidden; margin-bottom:28px; border:1px solid var(--border); background:var(--forest);">
+        <img id="sp-img" src="images/md-director.webp" alt="Specialist Portrait" style="width:100%; max-height:460px; object-fit:cover; object-position:center 16%;">
+      </div>
+
+      <div style="background:var(--sage); border-left:4px solid var(--clay); padding:24px 28px; border-radius:0 12px 12px 0; font-family:'Lora',serif; font-size:1.18rem; font-style:italic; color:var(--forest); margin-bottom:32px;" id="sp-quote"></div>
+
+      <span class="eyebrow">Clinical Biography</span>
+      <h2 style="font-size:1.95rem; color:var(--forest); margin-bottom:14px;">Background &amp; Approach</h2>
+      <div id="sp-bio" style="color:var(--muted); display:flex; flex-direction:column; gap:14px; margin-bottom:34px;"></div>
+
+      <span class="eyebrow">Education &amp; Fellowships</span>
+      <h2 style="font-size:1.75rem; color:var(--forest); margin-bottom:10px;">Academic Credentials</h2>
+      <ul class="check-list" id="sp-train" style="margin-bottom:34px;"></ul>
+    </div>
+
+    <aside class="sticky-card">
+      <span class="eyebrow">Direct Consultation</span>
+      <h3 style="font-size:1.45rem; color:var(--forest); margin-bottom:12px;">Signature Clinical Specialties</h3>
+      <ul class="check-list" id="sp-specs" style="margin:0 0 22px;"></ul>
+      <a href="book.html" class="btn btn-clay" style="width:100%; margin-bottom:12px;">Book Consultation &rarr;</a>
+      <a href="specialists.html" class="btn btn-outline" style="width:100%;">&larr; All Specialists</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-main" style="color:#fff; margin-bottom:10px;">Serene Haven</div>
+        <p style="max-width:320px;">Physician-led medical aesthetics, regenerative laser dermatology, and cellular longevity sanctuary.</p>
+      </div>
+      <div>
+        <h4>Protocols</h4>
+        <ul>
+          <li><a href="treatment-detail.html?id=regenerative-laser">Moxi + BBL Laser</a></li>
+          <li><a href="treatment-detail.html?id=precision-injectables">Facial Balancing</a></li>
+          <li><a href="treatment-detail.html?id=nad-longevity-iv">NAD+ Longevity IV</a></li>
+          <li><a href="treatment-detail.html?id=sculpt-contouring">Sofwave Lift</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sanctuary</h4>
+        <ul>
+          <li><a href="specialists.html">Medical Board</a></li>
+          <li><a href="memberships.html">Longevity Memberships</a></li>
+          <li><a href="treatments.html">All Treatments</a></li>
+          <li><a href="book.html">Book Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Clinic</h4>
+        <ul>
+          <li>240 S Beverly Dr, Suite 400</li>
+          <li>Beverly Hills, CA 90212</li>
+          <li>(310) 555-0148</li>
+          <li>concierge@serenehavenmed.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Serene Haven MedSpa &amp; Longevity. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  (function () {
+    const id = new URLSearchParams(window.location.search).get('id') || 'dr-lindholm';
+    const s = SH_SPECIALISTS[id] || SH_SPECIALISTS['dr-lindholm'];
+    document.title = s.name + ' — Serene Haven';
+    document.getElementById('sp-crumb').textContent = s.name;
+    document.getElementById('sp-role').textContent = s.role;
+    document.getElementById('sp-name').textContent = s.name;
+    document.getElementById('sp-sub').textContent = `${s.creds}  •  ${s.exp}  •  ${s.edu}`;
+    document.getElementById('sp-img').src = s.image;
+    document.getElementById('sp-quote').textContent = '“' + s.quote + '”';
+    document.getElementById('sp-bio').innerHTML = s.bio.map(p => `<p>${p}</p>`).join('');
+    document.getElementById('sp-train').innerHTML = s.training.map(t => `<li>${t}</li>`).join('');
+    document.getElementById('sp-specs').innerHTML = s.specialties.map(sp => `<li>${sp}</li>`).join('');
+  })();
+</script>
+</body>
+</html>
