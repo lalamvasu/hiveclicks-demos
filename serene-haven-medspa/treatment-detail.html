@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treatment Protocol — Serene Haven MedSpa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">S</span><span class="brand-text"><span class="brand-main">Serene Haven</span><span class="brand-sub">MedSpa &amp; Longevity</span></span></a>
+    <nav class="nav">
+      <a href="index.html">Sanctuary</a>
+      <a href="treatments.html" class="active">Treatments</a>
+      <a href="specialists.html">Specialists</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="book.html" class="btn btn-forest">Book Consult</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" id="td-hero" style="background-image: url('images/spa-facial.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Sanctuary</a> <span>/</span> <a href="treatments.html">Treatments</a> <span>/</span> <span id="td-crumb">Protocol</span></div>
+    <span class="eyebrow" id="td-badge" style="color:#e8cbbd;">Clinical Protocol</span>
+    <h1 id="td-name">Moxi + BBL HEROic Cellular Laser</h1>
+    <p id="td-sum"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div>
+      <div style="border-radius:16px; overflow:hidden; margin-bottom:28px; border:1px solid var(--border);">
+        <img id="td-img" src="images/spa-facial.webp" alt="Clinical Protocol" style="width:100%; height:400px; object-fit:cover;">
+      </div>
+
+      <div class="grid-4" style="background:#fff; border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:34px;">
+        <div><div style="font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted);">Duration</div><strong id="td-dur" style="color:var(--forest);"></strong></div>
+        <div><div style="font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted);">Downtime</div><strong id="td-dt" style="color:var(--forest);"></strong></div>
+        <div><div style="font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted);">Cadence</div><strong id="td-ses" style="color:var(--forest);"></strong></div>
+        <div><div style="font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted);">Starting Fee</div><strong id="td-pr" style="color:var(--clay-deep);"></strong></div>
+      </div>
+
+      <span class="eyebrow">Clinical Science</span>
+      <h2 style="font-size:2rem; color:var(--forest); margin-bottom:14px;">How This Protocol Works</h2>
+      <div id="td-sci" style="color:var(--muted); display:flex; flex-direction:column; gap:14px; margin-bottom:34px;"></div>
+
+      <span class="eyebrow">Your Visit Experience</span>
+      <h2 style="font-size:1.75rem; color:var(--forest); margin-bottom:10px;">Step-by-Step Session Flow</h2>
+      <ul class="check-list" id="td-steps" style="margin-bottom:34px;"></ul>
+
+      <span class="eyebrow">Preparation &amp; Recovery</span>
+      <h2 style="font-size:1.75rem; color:var(--forest); margin-bottom:10px;">Pre- &amp; Post-Care Guidance</h2>
+      <ul class="check-list" id="td-care"></ul>
+    </div>
+
+    <aside class="sticky-card">
+      <span class="eyebrow">Transparent Clinical Fee</span>
+      <div style="display:flex; align-items:baseline; gap:8px; margin-bottom:14px;">
+        <span id="td-rate" style="font-family:'Lora',serif; font-size:2.3rem; font-weight:600; color:var(--forest);">$650</span>
+        <span style="color:var(--muted); font-size:0.86rem;">/ session &bull; 15% off for Members</span>
+      </div>
+      <ul class="check-list" style="margin:0 0 22px;">
+        <li>Includes VISIA 3D Skin Scan ($150 value)</li>
+        <li>Performed by Board-Certified MD or NP</li>
+        <li>0% APR Cherry / CareCredit available</li>
+      </ul>
+      <a id="td-book" href="book.html" class="btn btn-clay" style="width:100%; margin-bottom:12px;">Reserve This Protocol &rarr;</a>
+      <a href="memberships.html" class="btn btn-outline" style="width:100%;">Save 15% With Membership</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-main" style="color:#fff; margin-bottom:10px;">Serene Haven</div>
+        <p style="max-width:320px;">Physician-led medical aesthetics, regenerative laser dermatology, and cellular longevity sanctuary.</p>
+      </div>
+      <div>
+        <h4>Protocols</h4>
+        <ul>
+          <li><a href="treatment-detail.html?id=regenerative-laser">Moxi + BBL Laser</a></li>
+          <li><a href="treatment-detail.html?id=precision-injectables">Facial Balancing</a></li>
+          <li><a href="treatment-detail.html?id=nad-longevity-iv">NAD+ Longevity IV</a></li>
+          <li><a href="treatment-detail.html?id=sculpt-contouring">Sofwave Lift</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sanctuary</h4>
+        <ul>
+          <li><a href="specialists.html">Medical Board</a></li>
+          <li><a href="memberships.html">Longevity Memberships</a></li>
+          <li><a href="treatments.html">All Treatments</a></li>
+          <li><a href="book.html">Book Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Clinic</h4>
+        <ul>
+          <li>240 S Beverly Dr, Suite 400</li>
+          <li>Beverly Hills, CA 90212</li>
+          <li>(310) 555-0148</li>
+          <li>concierge@serenehavenmed.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Serene Haven MedSpa &amp; Longevity. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  (function () {
+    const id = new URLSearchParams(window.location.search).get('id') || 'regenerative-laser';
+    const t = SH_TREATMENTS[id] || SH_TREATMENTS['regenerative-laser'];
+    document.title = t.name + ' — Serene Haven';
+    document.getElementById('td-crumb').textContent = t.name;
+    document.getElementById('td-badge').textContent = t.badge;
+    document.getElementById('td-name').textContent = t.name;
+    document.getElementById('td-sum').textContent = t.summary;
+    document.getElementById('td-img').src = t.image;
+    document.getElementById('td-hero').style.backgroundImage = `url('${t.image}')`;
+    document.getElementById('td-dur').textContent = t.duration;
+    document.getElementById('td-dt').textContent = t.downtime;
+    document.getElementById('td-ses').textContent = t.sessions;
+    document.getElementById('td-pr').textContent = t.price;
+    document.getElementById('td-rate').textContent = t.price;
+    document.getElementById('td-sci').innerHTML = t.science.map(p => `<p>${p}</p>`).join('');
+    document.getElementById('td-steps').innerHTML = t.steps.map(s => `<li>${s}</li>`).join('');
+    document.getElementById('td-care').innerHTML = t.care.map(c => `<li>${c}</li>`).join('');
+    document.getElementById('td-book').href = 'book.html?treatment=' + t.id;
+  })();
+</script>
+</body>
+</html>
