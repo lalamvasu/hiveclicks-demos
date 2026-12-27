@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commission Brief — Maison Solène Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-name">Maison Solène</span><span class="brand-loc">Paris &bull; Zürich &bull; LA</span></a>
+    <nav class="nav">
+      <a href="index.html">Index</a>
+      <a href="projects.html">Selected Works</a>
+      <a href="studio.html">Studio</a>
+      <a href="process.html">Process</a>
+      <a href="materials.html">Materiality</a>
+      <a href="inquire.html" class="btn btn-ink">Commission</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/travertine-villa.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Index</a> <span>/</span> <span>Commission Inquiry</span></div>
+    <h1>Initiate a Private Commission Brief</h1>
+    <p>Share your site location, target area, and architectural ambitions below. Our Founding Partners review every new commission inquiry personally within 48 hours.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div style="background:#fff; border:1px solid var(--border); padding:40px; border-top:3px solid var(--bronze);">
+      <span class="eyebrow">2027 Studio Intake</span>
+      <h2 style="font-size:1.95rem; margin-bottom:20px;">Project Specifications</h2>
+      <form id="ms-form">
+        <div class="grid-2" style="gap:18px;">
+          <div><label class="form-label" for="m-name">Client / Representative Name *</label><input id="m-name" type="text" class="form-control" placeholder="e.g., Claire Beaumont" required></div>
+          <div><label class="form-label" for="m-email">Email Address *</label><input id="m-email" type="email" class="form-control" placeholder="name@domain.com" required></div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div>
+            <label class="form-label" for="m-type">Commission Typology</label>
+            <select id="m-type" class="form-control">
+              <option value="groundup">Ground-Up Private Residence</option>
+              <option value="heritage">Historic Renovation &amp; Interiors</option>
+              <option value="hospitality">Boutique Hotel / Retreat</option>
+              <option value="cultural">Gallery / Private Atelier</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="m-budget">Estimated Construction Budget</label>
+            <select id="m-budget" class="form-control">
+              <option value="1.5M – $3M">$1.5M – $3M</option>
+              <option value="3M – $6M" selected>$3M – $6M</option>
+              <option value="6M – $12M">$6M – $12M</option>
+              <option value="12M+">$12M+</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-2" style="gap:18px;">
+          <div><label class="form-label" for="m-loc">Site City / Region *</label><input id="m-loc" type="text" class="form-control" placeholder="e.g., Lake Como / Paris / Malibu" required></div>
+          <div><label class="form-label" for="m-area">Approximate Gross Area (m² or sq ft)</label><input id="m-area" type="text" class="form-control" placeholder="e.g., 550 m²"></div>
+        </div>
+        <label class="form-label" for="m-brief">Architectural Vision &amp; Site Context</label>
+        <textarea id="m-brief" rows="4" class="form-control" placeholder="Describe site status (owned / under evaluation), desired timeline, and architectural references..."></textarea>
+        <button type="submit" class="btn btn-ink" style="width:100%;">Submit Commission Brief &rarr;</button>
+      </form>
+      <div id="ms-confirm" style="display:none; margin-top:20px; padding:22px; background:var(--travertine); border-left:4px solid var(--bronze);">
+        <strong style="display:block; font-family:'DM Serif Display',serif; font-size:1.25rem; margin-bottom:6px;">Commission Brief Received</strong>
+        <p style="font-size:0.9rem; color:var(--muted);">Thank you. Solène Moreau and our Studio Director will review your site parameters and respond within 48 hours to schedule a private introductory call.</p>
+      </div>
+    </div>
+
+    <aside class="sticky-box">
+      <span class="eyebrow">Estimated Timeline &amp; Scope</span>
+      <h3 id="ms-est-title" style="font-size:1.45rem; margin-bottom:14px;">Ground-Up Private Residence</h3>
+      <div style="display:flex; flex-direction:column; gap:12px; font-size:0.9rem; padding-bottom:18px; border-bottom:1px solid var(--border); margin-bottom:20px;">
+        <div style="display:flex; justify-content:space-between;"><span>Design &amp; Permitting</span><strong id="ms-est-des">8 – 11 Months</strong></div>
+        <div style="display:flex; justify-content:space-between;"><span>Construction Window</span><strong id="ms-est-con">14 – 20 Months</strong></div>
+        <div style="display:flex; justify-content:space-between;"><span>Lead Oversight</span><strong>Founding Partner</strong></div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px; font-size:0.86rem; color:var(--muted);">
+        <div><strong style="color:var(--ink); display:block;">Paris Atelier</strong>14 Rue des Saints-Pères, 75007 Paris</div>
+        <div><strong style="color:var(--ink); display:block;">Zürich Studio</strong>Talstrasse 82, 8001 Zürich</div>
+        <div><strong style="color:var(--ink); display:block;">Los Angeles</strong>8440 Melrose Pl, West Hollywood, CA</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-name" style="color:#fff; margin-bottom:10px;">Maison Solène</div>
+        <p style="max-width:320px;">An international architecture, interior design, and bespoke materiality practice with ateliers in Paris, Zürich, and Los Angeles.</p>
+      </div>
+      <div>
+        <h4>Selected Works</h4>
+        <ul>
+          <li><a href="project-detail.html?id=villa-verre">Villa Verre, Lake Como</a></li>
+          <li><a href="project-detail.html?id=rue-de-verneuil">Rue de Verneuil, Paris</a></li>
+          <li><a href="project-detail.html?id=casa-solis">Casa Solis, Malibu</a></li>
+          <li><a href="project-detail.html?id=galerie-nord">Galerie Nord, Zürich</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Practice</h4>
+        <ul>
+          <li><a href="studio.html">Studio &amp; Leadership</a></li>
+          <li><a href="process.html">5-Phase Process</a></li>
+          <li><a href="materials.html">Material Archive</a></li>
+          <li><a href="inquire.html">Commission Brief</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Paris Atelier</h4>
+        <ul>
+          <li>14 Rue des Saints-Pères</li>
+          <li>75007 Paris, France</li>
+          <li>+33 1 42 55 01 90</li>
+          <li>atelier@maisonsolene.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Maison Solène Architecture SAS. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  const EST = {
+    groundup: { t: 'Ground-Up Private Residence', d: '8 – 11 Months', c: '14 – 20 Months' },
+    heritage: { t: 'Historic Renovation & Interiors', d: '4 – 6 Months', c: '8 – 12 Months' },
+    hospitality: { t: 'Boutique Hotel / Retreat', d: '9 – 14 Months', c: '18 – 26 Months' },
+    cultural: { t: 'Gallery / Private Atelier', d: '5 – 7 Months', c: '8 – 14 Months' }
+  };
+  document.getElementById('m-type').addEventListener('change', function () {
+    const v = EST[this.value] || EST.groundup;
+    document.getElementById('ms-est-title').textContent = v.t;
+    document.getElementById('ms-est-des').textContent = v.d;
+    document.getElementById('ms-est-con').textContent = v.c;
+  });
+  document.getElementById('ms-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('ms-confirm').style.display = 'block';
+  });
+</script>
+</body>
+</html>
