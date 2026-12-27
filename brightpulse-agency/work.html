@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Wins — BrightPulse Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-dot">B</span>BrightPulse</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="work.html" class="active">Client Wins</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="audit.html" class="btn btn-cobalt">Free Growth Audit</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/agency-team.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Client Wins</span></div>
+    <h1>Verified Client Case Studies</h1>
+    <p>Filter our attributed revenue results by growth channel. Every case study details the starting bottleneck, execution sprint, and verified ROI.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar" id="wk-filters">
+      <button class="filter-btn active" data-cat="all">All Wins (3)</button>
+      <button class="filter-btn" data-cat="seo">SEO &amp; GEO</button>
+      <button class="filter-btn" data-cat="paid">Paid Media</button>
+      <button class="filter-btn" data-cat="cro">CRO &amp; Funnels</button>
+    </div>
+
+    <div class="grid-3" id="wk-grid">
+      <article class="card" data-cat="seo">
+        <div class="card-media"><img src="images/agency-analytics.webp" alt="CloudMetric"></div>
+        <div class="card-body">
+          <div class="card-stat">+312% Pipeline</div>
+          <h3>CloudMetric SaaS</h3>
+          <p>Rebuilt technical taxonomy and launched 28 high-intent comparison hubs to capture AI Overviews and cut CAC by 44%.</p>
+          <a href="case-study.html?id=cloudmetric" class="btn btn-cobalt" style="margin-top:auto;">Open Full Case Study &rarr;</a>
+        </div>
+      </article>
+      <article class="card" data-cat="paid">
+        <div class="card-media"><img src="images/agency-team.webp" alt="Verve Home Goods"></div>
+        <div class="card-body">
+          <div class="card-stat">4.8x ROAS</div>
+          <h3>Verve Home Goods</h3>
+          <p>Scaled from $140K to $410K/mo in 120 days via server-side Meta CAPI, margin-tiered Shopping feeds, and weekly creative sprints.</p>
+          <a href="case-study.html?id=verve-home" class="btn btn-cobalt" style="margin-top:auto;">Open Full Case Study &rarr;</a>
+        </div>
+      </article>
+      <article class="card" data-cat="cro">
+        <div class="card-media"><img src="images/agency-studio.webp" alt="NorthStar Clinics"></div>
+        <div class="card-body">
+          <div class="card-stat">+64% Bookings</div>
+          <h3>NorthStar Clinics</h3>
+          <p>Replaced an 11-field legacy form with a 3-step interactive booking flow and 9 rapid CRO tests adding $840K in patient revenue.</p>
+          <a href="case-study.html?id=northstar-health" class="btn btn-cobalt" style="margin-top:auto;">Open Full Case Study &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="brand" style="color:#fff; margin-bottom:12px;"><span class="brand-dot">B</span>BrightPulse</div><p style="max-width:310px;">Modern light-mode SEO, Paid Media, and CRO performance agency helping ambitious brands scale profitable revenue.</p></div>
+      <div><h4>Services</h4><ul><li><a href="service-detail.html?id=seo-ai-search">Technical SEO &amp; GEO</a></li><li><a href="service-detail.html?id=paid-acquisition">Paid Search &amp; Social</a></li><li><a href="service-detail.html?id=cro-funnels">CRO &amp; Landing Pages</a></li><li><a href="service-detail.html?id=lifecycle-retention">Email &amp; Retention</a></li></ul></div>
+      <div><h4>Agency</h4><ul><li><a href="work.html">Client Case Studies</a></li><li><a href="pricing.html">Transparent Pricing</a></li><li><a href="services.html">All Playbooks</a></li><li><a href="audit.html">Free Growth Audit</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>548 Market St, Suite 610</li><li>San Francisco, CA 94104</li><li>+1 (415) 555-0192</li><li>hello@brightpulse.co</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div>&copy; 2026 BrightPulse Growth Agency. All Rights Reserved.</div><div>WordPress Block Theme by HiveClicks Press</div></div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  document.querySelectorAll('#wk-filters .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#wk-filters .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      document.querySelectorAll('#wk-grid .card').forEach(c => { c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none'; });
+    });
+  });
+</script>
+</body>
+</html>
