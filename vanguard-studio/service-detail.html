@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Deep-Dive — Vanguard Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">VANGUARD<span>.</span></a>
+      <nav class="nav">
+        <a href="work.html">Case Studies</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="pricing.html">Retainers</a>
+        <a href="audit.html" class="btn btn-dark">Free Growth Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <a href="services.html" style="color:var(--accent);font-size:0.8rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;display:inline-block;margin-bottom:14px;">&larr; Back to All Services</a>
+      <span class="eyebrow" id="svBadge">GROWTH POD SERVICE</span>
+      <h1 id="svTitle">Paid Media Scaling</h1>
+      <p id="svSub">Predictable multi-channel customer acquisition across Google Search, Meta, and LinkedIn.</p>
+    </div>
+  </section>
+
+  <section class="metrics-bar">
+    <div class="container grid-4" id="svMetrics"></div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="display:grid;grid-template-columns:1.55fr 1fr;gap:44px;align-items:start;">
+      <div>
+        <div class="hero-media" style="margin-bottom:32px;"><img id="svImg" src="images/studio-dusk.webp" alt="Service Showcase" style="height:380px;"></div>
+
+        <span class="eyebrow">MONTHLY EXECUTION &amp; DELIVERABLES</span>
+        <h2 style="font-size:2rem;margin-bottom:12px;">What Our Senior Pod Ships Every Month</h2>
+        <p id="svDesc" style="color:var(--muted);margin-bottom:18px;"></p>
+        <ul class="check-list" id="svList" style="margin-bottom:36px;"></ul>
+
+        <span class="eyebrow">EXECUTION TIMELINE</span>
+        <h2 style="font-size:2rem;margin-bottom:18px;">Your 30 / 60 / 90-Day Roadmap</h2>
+        <div class="grid-3" id="svRoad" style="gap:16px;margin-bottom:36px;"></div>
+
+        <span class="eyebrow">TOOLS &amp; STACK</span>
+        <div id="svTools" style="display:flex;flex-wrap:wrap;gap:10px;"></div>
+      </div>
+
+      <!-- Sticky Service Proposal Sidebar -->
+      <aside class="box-dark" style="position:sticky;top:96px;">
+        <span class="eyebrow">SERVICE SNAPSHOT</span>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.1);font-size:0.9rem;"><span style="color:rgba(255,255,255,0.68);">Starting Retainer</span><strong id="svPrice" style="color:var(--accent);">$3,500 / mo</strong></div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.1);font-size:0.9rem;"><span style="color:rgba(255,255,255,0.68);">Contract Term</span><strong>Month-to-Month</strong></div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.1);font-size:0.9rem;margin-bottom:22px;"><span style="color:rgba(255,255,255,0.68);">Launch Speed</span><strong>14 Days</strong></div>
+
+        <h3 style="font-size:1.35rem;margin-bottom:8px;">Request a Custom Proposal</h3>
+        <p style="color:rgba(255,255,255,0.72);font-size:0.86rem;margin-bottom:18px;">Get a tailored 90-day forecast and pricing breakdown for this service.</p>
+        <form onsubmit="event.preventDefault();document.getElementById('svOk').style.display='block';this.reset();">
+          <input class="form-control" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#fff;" placeholder="Full Name *" required>
+          <input class="form-control" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#fff;" type="email" placeholder="Work Email *" required>
+          <input class="form-control" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#fff;" placeholder="Company Website URL *" required>
+          <button type="submit" class="btn btn-accent" style="width:100%;">Get Service Proposal &rarr;</button>
+          <p id="svOk" style="display:none;margin-top:12px;color:var(--accent);font-size:0.86rem;font-weight:700;text-align:center;">Proposal request received! Expect our custom video deck within 24 hours.</p>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="brand" style="color:#fff;margin-bottom:12px;">VANGUARD<span>.</span></div><p>Senior performance marketing, CRO design, and AI revenue automation for ambitious brands.</p></div>
+        <div><h4>Services</h4><ul><li><a href="service-detail.html?id=paid-media">Paid Media Scaling</a></li><li><a href="service-detail.html?id=seo">Technical SEO</a></li><li><a href="service-detail.html?id=cro">CRO &amp; Web Design</a></li><li><a href="service-detail.html?id=ai-ops">AI &amp; CRM Ops</a></li></ul></div>
+        <div><h4>Agency</h4><ul><li><a href="work.html">Case Studies</a></li><li><a href="services.html">All Services</a></li><li><a href="pricing.html">Retainer Pricing</a></li><li><a href="audit.html">Free Audit</a></li></ul></div>
+        <div><h4>New Business</h4><ul><li>growth@vanguardstudio.example</li><li>+1 (212) 555-0149</li><li>Response in &lt; 4 hrs</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vanguard Studio WordPress Theme by HiveClicks Press.</span>
+        <span>7 Full Agency Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    const SERVICES = {
+      'paid-media': {
+        badge:'01 • PERFORMANCE ACQUISITION', title:'Paid Media Scaling', price:'$3,500 / mo', img:'images/studio-dusk.webp',
+        sub:'High-velocity Google Search, Meta, and LinkedIn Ads engineered around closed CRM revenue — not vanity clicks.',
+        desc:'Our senior media buyers take full ownership of your ad accounts, creative production pipeline, and server-side conversion tracking so every dollar scales predictably.',
+        metrics:[['4.8x','Avg Blended ROAS'],['20+/mo','Fresh Ad Creatives'],['-38%','Avg CAC Reduction'],['14 Days','To Live Scale']],
+        list:['Full ad account audit & high-intent campaign restructure','Server-side Meta CAPI, Google Enhanced Conversions & GA4 setup','16–24 fresh static, motion & UGC video ad variations every month','Daily bid pacing, negative keyword hygiene & audience pruning','Dedicated Slack channel + real-time Looker Studio ROAS board'],
+        road:[['Day 1–30','Audit, CAPI tracking fix, creative sprint & launch'],['Day 31–60','Cut underperformers, expand winning hooks & scale budgets'],['Day 61–90','Multi-channel retargeting & CRM offline conversion bidding']],
+        tools:['Google Ads','Meta Business','LinkedIn ABM','Server CAPI','Looker Studio','Motion Analytics']
+      },
+      'seo': {
+        badge:'02 • ORGANIC AUTHORITY', title:'Technical SEO & Content', price:'$3,200 / mo', img:'images/agency-floor.webp',
+        sub:'Turn organic search into a compounding acquisition moat with buyer-intent pages and Core Web Vitals engineering.',
+        desc:'Instead of publishing generic AI blog fluff, we build high-converting solution pages, competitor comparison hubs, and authoritative backlink profiles that rank for ready-to-buy keywords.',
+        metrics:[['+240%','Organic Pipeline'],['95+','Core Web Vitals'],['Top 3','Buyer Keywords'],['100%','White-Hat PR']],
+        list:['Deep technical crawl audit, internal linking & structured schema','Bottom-of-funnel competitor comparison & solution landing pages','Programmatic local or industry-specific SEO page architecture','High-DR digital PR & editorial authority backlink outreach','Monthly keyword-to-revenue pipeline attribution reporting'],
+        road:[['Day 1–30','Technical fixes, speed optimization & buyer keyword map'],['Day 31–60','Publish core solution pages & digital PR link sprints'],['Day 61–90','Scale comparison hubs & optimize top-10 pages to #1']],
+        tools:['Ahrefs','Semrush','Screaming Frog','Google Search Console','WordPress / Webflow','Schema.org']
+      },
+      'cro': {
+        badge:'03 • CONVERSION ENGINEERING', title:'CRO & High-Speed Web Design', price:'$3,800 / mo', img:'images/strategy-desk.webp',
+        sub:'Double qualified demos and checkouts from the traffic you already pay for through structured A/B experimentation.',
+        desc:'Every pixel, headline, and form field is engineered for persuasion and sub-1.5s mobile load speed — verified by heatmaps, session replays, and statistically valid split tests.',
+        metrics:[['+38%','Avg CVR Lift'],['< 1.4s','Mobile Load Speed'],['4 / mo','Live A/B Tests'],['100%','Custom Design']],
+        list:['Full funnel drop-off analysis with Hotjar/Clarity session replays','2–4 bespoke high-converting landing pages designed & coded monthly','Structured A/B testing on headlines, social proof, pricing & forms','Mobile-first checkout & lead form friction elimination','Continuous speed & WebP media performance optimization'],
+        road:[['Day 1–30','Heatmap diagnostics, copy teardown & first 2 hero pages'],['Day 31–60','Run 4 live A/B split tests & lock in winning variants'],['Day 61–90','Full funnel & pricing page optimization across all channels']],
+        tools:['Figma','WordPress FSE','Webflow','VWO / Optimizely','Microsoft Clarity','GA4 Funnels']
+      },
+      'ai-ops': {
+        badge:'04 • AUTOMATION & ATTRIBUTION', title:'AI Workflows & CRM Ops', price:'$4,000 / mo', img:'images/studio-dusk.webp',
+        sub:'Respond to every inbound lead in under 45 seconds and connect closed revenue back to every ad click.',
+        desc:'We eliminate slow manual follow-ups and messy spreadsheets by wiring your CRM, calendar booking, and AI SMS/email assistants into one seamless revenue machine.',
+        metrics:[['< 45s','Lead Response Time'],['2.1x','Show-Up Rate'],['100%','CRM Attribution'],['24/7','AI Qualification']],
+        list:['HubSpot or Salesforce pipeline architecture & lead scoring','Instant 45-second AI SMS & email lead qualification & booking','Automated enrichment (company size, role, LinkedIn) on every form','Closed-loop offline conversion sync back to Google & Meta Ads','Automated reactivation sequences for stalled pipeline leads'],
+        road:[['Day 1–30','CRM cleanup, webhook wiring & attribution tracking'],['Day 31–60','Launch 24/7 AI SMS booking & lead enrichment flows'],['Day 61–90','Executive revenue dashboards & reactivation automations']],
+        tools:['HubSpot','Salesforce','Make / n8n','Twilio SMS','Looker Studio','Webhook APIs']
+      }
+    };
+
+    const s = SERVICES[new URLSearchParams(location.search).get('id')] || SERVICES['paid-media'];
+    document.title = s.title + ' — Vanguard Studio';
+    document.getElementById('svBadge').textContent = s.badge;
+    document.getElementById('svTitle').textContent = s.title;
+    document.getElementById('svSub').textContent = s.sub;
+    document.getElementById('svImg').src = s.img;
+    document.getElementById('svDesc').textContent = s.desc;
+    document.getElementById('svPrice').textContent = s.price;
+    document.getElementById('svMetrics').innerHTML = s.metrics.map(([v,l]) => `<div><div class="metric-num">${v}</div><div class="metric-lbl">${l}</div></div>`).join('');
+    document.getElementById('svList').innerHTML = s.list.map(x => `<li>${x}</li>`).join('');
+    document.getElementById('svRoad').innerHTML = s.road.map(([d,t]) => `<div class="box" style="padding:18px;"><span class="eyebrow">${d}</span><p style="font-size:0.88rem;color:var(--muted);">${t}</p></div>`).join('');
+    document.getElementById('svTools').innerHTML = s.tools.map(t => `<span style="background:#fff;border:1px solid var(--border);padding:7px 14px;border-radius:6px;font-size:0.82rem;font-weight:700;">${t}</span>`).join('');
+  </script>
+</body>
+</html>
