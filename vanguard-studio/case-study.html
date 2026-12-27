@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study Breakdown — Vanguard Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">VANGUARD<span>.</span></a>
+      <nav class="nav">
+        <a href="work.html" class="active">Case Studies</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Retainers</a>
+        <a href="audit.html" class="btn btn-dark">Free Growth Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <a href="work.html" style="color:var(--accent);font-size:0.8rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;display:inline-block;margin-bottom:14px;">&larr; Back to All Case Studies</a>
+      <span class="eyebrow" id="csTag">B2B SAAS CASE STUDY</span>
+      <h1 id="csTitle">Kinetix Cloud</h1>
+      <p id="csSub">How we generated $4.2M in qualified enterprise pipeline and cut CAC by 41% in 90 days.</p>
+    </div>
+  </section>
+
+  <section class="metrics-bar">
+    <div class="container grid-4" id="csMetrics"></div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow">01 &bull; THE CHALLENGE</span>
+        <h2 style="font-size:2rem;margin-bottom:12px;">Where Growth Was Stalling</h2>
+        <p id="csChal" style="color:var(--muted);margin-bottom:28px;"></p>
+
+        <span class="eyebrow">02 &bull; OUR GROWTH EXECUTION</span>
+        <h2 style="font-size:2rem;margin-bottom:12px;">What Our Pod Built &amp; Shipped</h2>
+        <ul class="check-list" id="csDeliv"></ul>
+
+        <div class="box" style="margin-top:28px;border-left:4px solid var(--accent);">
+          <p id="csQuote" style="font-size:1.02rem;font-weight:500;margin-bottom:10px;"></p>
+          <strong id="csAuthor" style="font-size:0.88rem;"></strong>
+        </div>
+      </div>
+      <div>
+        <div class="hero-media" style="margin-bottom:24px;"><img id="csImg" src="images/studio-dusk.webp" alt="Case Study" style="height:340px;"></div>
+        <div class="box-dark">
+          <span class="eyebrow">WANT RESULTS LIKE THIS?</span>
+          <h3 style="font-size:1.6rem;margin-bottom:10px;">Book Your Free 15-Min Growth Audit</h3>
+          <p style="color:rgba(255,255,255,0.74);font-size:0.9rem;margin-bottom:20px;">We'll audit your ad accounts, landing pages, and funnel tracking and send a custom 90-day roadmap.</p>
+          <a href="audit.html" class="btn btn-accent" style="width:100%;">Request My Free Audit &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="brand" style="color:#fff;margin-bottom:12px;">VANGUARD<span>.</span></div><p>Senior performance marketing, CRO design, and AI revenue automation for ambitious brands.</p></div>
+        <div><h4>Services</h4><ul><li><a href="service-detail.html?id=paid-media">Paid Media Scaling</a></li><li><a href="service-detail.html?id=seo">Technical SEO</a></li><li><a href="service-detail.html?id=cro">CRO &amp; Web Design</a></li><li><a href="service-detail.html?id=ai-ops">AI &amp; CRM Ops</a></li></ul></div>
+        <div><h4>Agency</h4><ul><li><a href="work.html">Case Studies</a></li><li><a href="services.html">All Services</a></li><li><a href="pricing.html">Retainer Pricing</a></li><li><a href="audit.html">Free Audit</a></li></ul></div>
+        <div><h4>New Business</h4><ul><li>growth@vanguardstudio.example</li><li>+1 (212) 555-0149</li><li>Response in &lt; 4 hrs</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vanguard Studio WordPress Theme by HiveClicks Press.</span>
+        <span>7 Full Agency Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    const CS = {
+      kinetix: {
+        tag:'B2B SAAS • PAID MEDIA & CRO', title:'Kinetix Cloud', sub:'Generated $4.2M in qualified enterprise pipeline and cut CAC by 41% in 90 days.',
+        img:'images/studio-dusk.webp',
+        m:[['$4.2M','Qualified Pipeline'],['+312%','Demo Velocity'],['-41%','Customer Acq. Cost'],['90 Days','Time to Scale']],
+        chal:'Kinetix was spending $48,000/month across broad Google and LinkedIn campaigns with disconnected landing pages and zero CRM revenue attribution. Cost per qualified demo had climbed past $680.',
+        deliv:['Re-architected Google Search around high-intent competitor & category keywords','Launched 6 tailored industry landing pages with interactive ROI calculators','Integrated HubSpot offline conversions directly into Google & LinkedIn bidding','Shipped weekly creative refresh sprints targeting CTO and VP Eng personas'],
+        quote:'"Vanguard gave us the first transparent pipeline attribution we ever had — and tripled our qualified enterprise demos in one quarter."',
+        author:'Elena Rostova — CMO, Kinetix Cloud'
+      },
+      aether: {
+        tag:'E-COMMERCE • PAID SOCIAL & CREATIVE', title:'Aether Home', sub:'Scaled profitable Meta Ads spend from $30k/mo to $220k/mo at a 5.4x blended ROAS.',
+        img:'images/agency-floor.webp',
+        m:[['5.4x','Blended ROAS'],['$220k','Monthly Ad Spend'],['+184%','New Customer Rev'],['24/mo','Ad Creatives Shipped']],
+        chal:'Aether Home hit a scaling wall at $30k/mo due to creative fatigue, slow mobile product pages, and iOS attribution blind spots.',
+        deliv:['Deployed server-side Meta CAPI + GA4 enhanced e-commerce tracking','Produced 24 thumb-stopping UGC & studio video hooks every month','Redesigned mobile PDP + sticky bundle upsell drawer (+26% AOV)','Built automated Klaviyo post-purchase & abandoned-cart flows'],
+        quote:'"Their creative testing cadence completely unlocked Meta for us. We scaled 7x while actually improving our contribution margin."',
+        author:'Marcus Lin — Founder, Aether Home'
+      },
+      solis: {
+        tag:'MULTI-LOCATION CLINICS • LOCAL SEO & AI OPS', title:'Solis Aesthetics', sub:'Booked 1,140 high-value consultations across 6 cities while cutting lead cost by 54%.',
+        img:'images/strategy-desk.webp',
+        m:[['1,140','Booked Consults'],['-54%','Cost Per Lead'],['< 45s','AI SMS Response'],['6 Cities','Top-3 Local Pack']],
+        chal:'Solis Aesthetics was losing 60% of paid leads because front-desk staff took 6+ hours to call back new inquiries.',
+        deliv:['Built dedicated high-converting treatment & doctor profile landing pages','Ranked all 6 clinic locations into the Google Maps Top 3 pack','Deployed an instant AI SMS booking assistant responding in under 45 seconds','Implemented call-tracking attribution tied to booked clinic revenue'],
+        quote:'"The instant AI follow-up alone doubled our show-up rate. Every dollar of ad spend now maps straight to booked patients."',
+        author:'Dr. Priya Shah — Managing Director, Solis Clinics'
+      }
+    };
+    const c = CS[new URLSearchParams(location.search).get('id')] || CS.kinetix;
+    document.title = c.title + ' Case Study — Vanguard Studio';
+    document.getElementById('csTag').textContent = c.tag;
+    document.getElementById('csTitle').textContent = c.title;
+    document.getElementById('csSub').textContent = c.sub;
+    document.getElementById('csImg').src = c.img;
+    document.getElementById('csChal').textContent = c.chal;
+    document.getElementById('csQuote').textContent = c.quote;
+    document.getElementById('csAuthor').textContent = c.author;
+    document.getElementById('csMetrics').innerHTML = c.m.map(([v,l]) => `<div><div class="metric-num">${v}</div><div class="metric-lbl">${l}</div></div>`).join('');
+    document.getElementById('csDeliv').innerHTML = c.deliv.map(x => `<li>${x}</li>`).join('');
+  </script>
+</body>
+</html>
