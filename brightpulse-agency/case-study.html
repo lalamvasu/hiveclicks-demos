@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study — BrightPulse Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-dot">B</span>BrightPulse</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="work.html" class="active">Client Wins</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="audit.html" class="btn btn-cobalt">Free Growth Audit</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" id="cs-hero" style="background-image: url('images/agency-analytics.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="work.html">Client Wins</a> <span>/</span> <span id="cs-crumb">Case Study</span></div>
+    <span class="eyebrow" id="cs-sub" style="color:#93c5fd;">Verified Result</span>
+    <h1 id="cs-title">CloudMetric SaaS</h1>
+    <p id="cs-metric" style="font-size:1.35rem; font-weight:700; color:#6ee7b7;"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-grid">
+    <div>
+      <div style="border-radius:16px; overflow:hidden; margin-bottom:28px; border:1px solid var(--border);">
+        <img id="cs-img" src="images/agency-analytics.webp" alt="Case Study" style="width:100%; height:360px; object-fit:cover;">
+      </div>
+      <span class="eyebrow">01 &bull; The Bottleneck</span>
+      <h2 style="font-size:1.8rem; margin-bottom:10px;">Starting Challenge</h2>
+      <p id="cs-ch" style="color:var(--slate); margin-bottom:28px;"></p>
+
+      <span class="eyebrow">02 &bull; The Growth Sprint</span>
+      <h2 style="font-size:1.8rem; margin-bottom:10px;">What BrightPulse Shipped</h2>
+      <p id="cs-sol" style="color:var(--slate); margin-bottom:28px;"></p>
+
+      <span class="eyebrow">03 &bull; Verified Outcomes</span>
+      <h2 style="font-size:1.8rem; margin-bottom:10px;">Attributed Revenue Impact</h2>
+      <ul class="check-list" id="cs-res"></ul>
+    </div>
+
+    <aside class="sticky-card">
+      <span class="eyebrow">Want Similar Results?</span>
+      <h3 style="font-size:1.4rem; margin-bottom:10px;">Get a Free 15-Min Growth Audit</h3>
+      <p style="font-size:0.88rem; color:var(--slate); margin-bottom:20px;">We’ll inspect your current funnel, ad tracking, and search visibility and send a custom Loom action plan within 24 hours.</p>
+      <a href="audit.html" class="btn btn-cobalt" style="width:100%; margin-bottom:10px;">Request My Audit &rarr;</a>
+      <a href="work.html" class="btn btn-outline" style="width:100%;">&larr; All Case Studies</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="brand" style="color:#fff; margin-bottom:12px;"><span class="brand-dot">B</span>BrightPulse</div><p style="max-width:310px;">Modern light-mode SEO, Paid Media, and CRO performance agency helping ambitious brands scale profitable revenue.</p></div>
+      <div><h4>Services</h4><ul><li><a href="service-detail.html?id=seo-ai-search">Technical SEO &amp; GEO</a></li><li><a href="service-detail.html?id=paid-acquisition">Paid Search &amp; Social</a></li><li><a href="service-detail.html?id=cro-funnels">CRO &amp; Landing Pages</a></li><li><a href="service-detail.html?id=lifecycle-retention">Email &amp; Retention</a></li></ul></div>
+      <div><h4>Agency</h4><ul><li><a href="work.html">Client Case Studies</a></li><li><a href="pricing.html">Transparent Pricing</a></li><li><a href="services.html">All Playbooks</a></li><li><a href="audit.html">Free Growth Audit</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>548 Market St, Suite 610</li><li>San Francisco, CA 94104</li><li>+1 (415) 555-0192</li><li>hello@brightpulse.co</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div>&copy; 2026 BrightPulse Growth Agency. All Rights Reserved.</div><div>WordPress Block Theme by HiveClicks Press</div></div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  (function () {
+    const id = new URLSearchParams(window.location.search).get('id') || 'cloudmetric';
+    const c = BP_CASES[id] || BP_CASES['cloudmetric'];
+    document.title = c.client + ' Case Study — BrightPulse';
+    document.getElementById('cs-crumb').textContent = c.client;
+    document.getElementById('cs-sub').textContent = c.sub;
+    document.getElementById('cs-title').textContent = c.client;
+    document.getElementById('cs-metric').textContent = c.metric;
+    document.getElementById('cs-img').src = c.image;
+    document.getElementById('cs-hero').style.backgroundImage = `url('${c.image}')`;
+    document.getElementById('cs-ch').textContent = c.challenge;
+    document.getElementById('cs-sol').textContent = c.solution;
+    document.getElementById('cs-res').innerHTML = c.results.map(r => `<li>${r}</li>`).join('');
+  })();
+</script>
+</body>
+</html>
