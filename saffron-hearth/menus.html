@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seasonal Menus — Saffron &amp; Hearth</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="nav-group"><a href="menus.html" class="active">Menus</a><a href="private-dining.html">Private Dining</a><a href="story.html">Our Story</a></nav>
+      <a href="index.html" class="brand-center">SAFFRON <span>&amp;</span> HEARTH</a>
+      <nav class="nav-group right"><a href="cellar.html">Wine Cellar</a><a href="reserve.html" class="btn btn-copper">Reserve a Table</a></nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow">SEASONAL GASTRONOMY</span>
+      <h1>Evening <span class="italic">Menus</span></h1>
+      <p>Filter by dietary preference or switch between our 7-Course Tasting Menu, Dinner À La Carte, and Hearth Desserts.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="menu-tabs" id="dietTabs">
+        <button class="m-tab active" data-d="all">All Dishes</button>
+        <button class="m-tab" data-d="sig">Chef's Signature</button>
+        <button class="m-tab" data-d="gf">Gluten-Free</button>
+        <button class="m-tab" data-d="veg">Vegetarian</button>
+      </div>
+
+      <div class="menu-board">
+        <span class="eyebrow eyebrow-dark">FIRST COURSES &amp; CRUSTACEANS</span>
+        <div class="menu-two-col" id="startersList" style="margin-bottom:44px;"></div>
+        <span class="eyebrow eyebrow-dark">WOOD-FIRED MAINS &amp; PASTA</span>
+        <div class="menu-two-col" id="mainsList" style="margin-bottom:44px;"></div>
+        <span class="eyebrow eyebrow-dark">DESSERTS &amp; DIGESTIFS</span>
+        <div class="menu-two-col" id="dessertsList"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-center" style="text-align:left;font-size:1.45rem;margin-bottom:12px;">SAFFRON <span>&amp;</span> HEARTH</div>
+          <p>Intimate wood-fired seasonal gastronomy, naturally leavened bakery, and 480-label Old World wine cellar.</p>
+        </div>
+        <div><h4>Dining</h4><ul><li><a href="menus.html">Seasonal Menus</a></li><li><a href="cellar.html">Wine Cellar</a></li><li><a href="private-dining.html">Private Dining</a></li><li><a href="story.html">Our Story &amp; Farms</a></li></ul></div>
+        <div><h4>Hours</h4><ul><li>Tue – Thu: 5:30 PM – 10:00 PM</li><li>Fri – Sat: 5:00 PM – 11:00 PM</li><li>Sunday: 5:00 PM – 9:30 PM</li><li>Monday: Closed</li></ul></div>
+        <div><h4>Location</h4><ul><li>418 Mercer Courtyard</li><li>San Francisco, CA 94111</li><li>(415) 555-0192</li><li>concierge@saffronhearth.example</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Saffron &amp; Hearth WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Culinary Pages &bull; 4 One-Click Brand Palettes &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    const DISHES = {
+      starters: [
+        { n:'Hokkaido Scallop Crudo', p:'$29', img:'images/hero-hearth.webp', d:'Saffron citrus brodo, crispy shallots, sea fennel', tags:['sig','gf'] },
+        { n:'Burrata & Charred Persimmon', p:'$24', img:'images/courtyard-dining.webp', d:'Toasted Bronte pistachio, 12-year Saba, wild rocket', tags:['gf','veg'] },
+        { n:'Hearth-Fired Octopus', p:'$28', img:'images/hero-hearth.webp', d:'Smoked chickpea puree, Calabrian chili oil, capers', tags:['sig','gf'] },
+        { n:'Heirloom Beet & Goat Curd Tart', p:'$22', img:'images/pastry-craft.webp', d:'Buckwheat pastry, thyme honey, pickled walnut', tags:['veg'] }
+      ],
+      mains: [
+        { n:'Saffron & Black Truffle Risotto', p:'$42', img:'images/courtyard-dining.webp', d:'36-month Parmigiano, shaved black winter truffle', tags:['sig','gf','veg'] },
+        { n:'45-Day Dry-Aged Hearth Ribeye', p:'$78', img:'images/hero-hearth.webp', d:'White-oak seared, charred maitake, black garlic jus', tags:['sig','gf'] },
+        { n:'Line-Caught Black Cod', p:'$48', img:'images/courtyard-dining.webp', d:'Braised leeks, fennel pollen, champagne beurre blanc', tags:['gf'] },
+        { n:'Dungeness Crab Tagliolini', p:'$39', img:'images/pastry-craft.webp', d:'Saffron butter emulsion, preserved Meyer lemon', tags:['sig'] }
+      ],
+      desserts: [
+        { n:'Smoked Honey & Roasted Fig Tart', p:'$21', img:'images/pastry-craft.webp', d:'Brown butter crust, creme fraiche gelato', tags:['sig','veg'] },
+        { n:'Valrhona 70% Chocolate Souffle', p:'$22', img:'images/pastry-craft.webp', d:'Espresso anglaise, flaky sea salt', tags:['veg','gf'] }
+      ]
+    };
+    function drawSection(elId, arr, f) {
+      const list = f === 'all' ? arr : arr.filter(x => x.tags.includes(f));
+      document.getElementById(elId).innerHTML = list.length ? list.map(x => `<div class="dish-row"><img class="dish-thumb" src="${x.img}" alt="${x.n}"><div><div class="dish-top"><span class="dish-name">${x.n}${x.tags.includes('gf')?'<span class="diet-tag">GF</span>':''}${x.tags.includes('veg')?'<span class="diet-tag">V</span>':''}</span><span class="dish-price">${x.p}</span></div><div class="dish-desc">${x.d}</div></div></div>`).join('') : '<p style="color:var(--muted);">Seasonal selection available upon request.</p>';
+    }
+    function drawAll(f) { drawSection('startersList', DISHES.starters, f); drawSection('mainsList', DISHES.mains, f); drawSection('dessertsList', DISHES.desserts, f); }
+    drawAll('all');
+    document.querySelectorAll('#dietTabs .m-tab').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#dietTabs .m-tab').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); drawAll(b.dataset.d);
+    });
+  </script>
+</body>
+</html>
