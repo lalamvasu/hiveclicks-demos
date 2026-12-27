@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Consultation — Lumiere Dental</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> Lumiere Dental</a>
+      <nav class="nav">
+        <a href="treatments.html">Treatments</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="technology.html">Technology</a>
+        <a href="patients.html">Insurance &amp; Fees</a>
+        <a href="book.html" class="btn btn-primary">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow" style="color:var(--accent);">ONLINE APPOINTMENT DESK</span>
+      <h1>Book Your 3D Smile Consultation</h1>
+      <p>Request your preferred day and specialist below — our concierge confirms within 2 business hours.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split" style="align-items:start;">
+      <form class="step-card" style="padding:34px;" onsubmit="event.preventDefault();document.getElementById('bkOk').style.display='block';this.reset();">
+        <h2 style="font-size:1.75rem;margin-bottom:18px;">Patient Appointment Request</h2>
+        <div class="grid-2" style="gap:12px;">
+          <input class="form-control" placeholder="First Name *" required>
+          <input class="form-control" placeholder="Last Name *" required>
+        </div>
+        <div class="grid-2" style="gap:12px;">
+          <input class="form-control" type="email" placeholder="Email Address *" required>
+          <input class="form-control" type="tel" placeholder="Mobile Phone *" required>
+        </div>
+        <select class="form-control">
+          <option>Patient Type: New Patient</option>
+          <option>Patient Type: Returning Patient</option>
+        </select>
+        <select class="form-control">
+          <option>Treatment Interest: 3D Smile / Veneer Consult</option>
+          <option>Treatment Interest: 3D Clear Aligners</option>
+          <option>Treatment Interest: Zirconia Ceramic Implants</option>
+          <option>Treatment Interest: Laser Whitening</option>
+        </select>
+        <select class="form-control">
+          <option>Preferred Time: Morning (8:30 AM – 12:00 PM)</option>
+          <option>Preferred Time: Afternoon (12:00 PM – 4:30 PM)</option>
+          <option>Preferred Time: Evening (4:30 PM – 6:30 PM)</option>
+        </select>
+        <textarea class="form-control" rows="3" placeholder="Any dental anxiety, PPO insurance provider, or questions?"></textarea>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Request Appointment</button>
+        <p id="bkOk" style="display:none;margin-top:14px;color:var(--clinical);font-weight:700;text-align:center;">Request received! Our patient coordinator will call or text shortly to confirm your suite time.</p>
+      </form>
+
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <div class="step-card">
+          <span class="eyebrow">BEVERLY HILLS FLAGSHIP</span>
+          <h3 style="margin-bottom:8px;">436 N Bedford Dr, Suite 300</h3>
+          <p style="color:var(--muted);font-size:0.9rem;">Beverly Hills, CA 90210<br>Direct Desk: (310) 555-0184<br>Mon–Fri: 8:30 AM – 6:00 PM &bull; Sat: 9:00 AM – 2:00 PM</p>
+        </div>
+        <div class="step-card">
+          <span class="eyebrow">SANTA MONICA CLINIC</span>
+          <h3 style="margin-bottom:8px;">1240 Montana Ave, Suite 210</h3>
+          <p style="color:var(--muted);font-size:0.9rem;">Santa Monica, CA 90403<br>Direct Desk: (310) 555-0199<br>Complimentary underground validated parking</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color:#fff;margin-bottom:12px;"><span class="brand-dot"></span> Lumiere Dental</div>
+          <p>Precision cosmetic dentistry, ceramic implantology, and clear orthodontics in a calm clinical sanctuary.</p>
+        </div>
+        <div><h4>Treatments</h4><ul><li><a href="treatments.html">Porcelain Veneers</a></li><li><a href="treatments.html">3D Clear Aligners</a></li><li><a href="treatments.html">Ceramic Implants</a></li><li><a href="treatments.html">Laser Whitening</a></li></ul></div>
+        <div><h4>Practice</h4><ul><li><a href="doctors.html">Our Doctors</a></li><li><a href="technology.html">3D Technology</a></li><li><a href="patients.html">Insurance &amp; Financing</a></li><li><a href="book.html">Book Appointment</a></li></ul></div>
+        <div><h4>Clinic Desk</h4><ul><li>436 N Bedford Dr, Suite 300</li><li>Beverly Hills, CA 90210</li><li>(310) 555-0184</li><li>care@lumieredental.example</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumiere Dental WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Clinical Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
