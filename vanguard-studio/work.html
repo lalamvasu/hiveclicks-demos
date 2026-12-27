@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Case Studies — Vanguard Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">VANGUARD<span>.</span></a>
+      <nav class="nav">
+        <a href="work.html" class="active">Case Studies</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Retainers</a>
+        <a href="audit.html" class="btn btn-dark">Free Growth Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow">VERIFIED CLIENT RESULTS</span>
+      <h1>Case Studies</h1>
+      <p>Filter by growth channel and click any project to read the full Before/After breakdown, deliverables, and revenue impact.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-row" id="wkFilters" style="margin-bottom:34px;">
+        <button class="f-btn active" data-c="All">All Work</button>
+        <button class="f-btn" data-c="Paid Media">Paid Media</button>
+        <button class="f-btn" data-c="SEO">SEO &amp; Content</button>
+        <button class="f-btn" data-c="AI Ops">AI &amp; CRO</button>
+      </div>
+      <div class="grid-3" id="wkGrid"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="brand" style="color:#fff;margin-bottom:12px;">VANGUARD<span>.</span></div><p>Senior performance marketing, CRO design, and AI revenue automation for ambitious brands.</p></div>
+        <div><h4>Services</h4><ul><li><a href="service-detail.html?id=paid-media">Paid Media Scaling</a></li><li><a href="service-detail.html?id=seo">Technical SEO</a></li><li><a href="service-detail.html?id=cro">CRO &amp; Web Design</a></li><li><a href="service-detail.html?id=ai-ops">AI &amp; CRM Ops</a></li></ul></div>
+        <div><h4>Agency</h4><ul><li><a href="work.html">Case Studies</a></li><li><a href="services.html">All Services</a></li><li><a href="pricing.html">Retainer Pricing</a></li><li><a href="audit.html">Free Audit</a></li></ul></div>
+        <div><h4>New Business</h4><ul><li>growth@vanguardstudio.example</li><li>+1 (212) 555-0149</li><li>Response in &lt; 4 hrs</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vanguard Studio WordPress Theme by HiveClicks Press.</span>
+        <span>7 Full Agency Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    const CASES = [
+      { id:'kinetix', t:'Kinetix Cloud — $4.2M Pipeline in 90 Days', c:'Paid Media', stat:'+312% Pipeline', img:'images/studio-dusk.webp', d:'Rebuilt Google Search, LinkedIn ABM, and enterprise demo funnels to slash CAC by 41%.' },
+      { id:'aether', t:'Aether Home — Scaled to $220k/mo Meta Spend', c:'Paid Media', stat:'5.4x ROAS', img:'images/agency-floor.webp', d:'Performance creative sprints + server-side CAPI attribution unlocking profitable scale.' },
+      { id:'solis', t:'Solis Clinics — 1,140 Booked Consultations', c:'AI Ops', stat:'-54% Lead Cost', img:'images/strategy-desk.webp', d:'Local SEO domination paired with 60-second AI SMS lead qualification across 6 clinics.' },
+      { id:'kinetix', t:'Stratos FinTech — 4.1x Organic Demo Signups', c:'SEO', stat:'+280% Traffic', img:'images/agency-floor.webp', d:'Programmatic comparison hubs and technical Core Web Vitals overhaul in 120 days.' },
+      { id:'aether', t:'Veloce Gear — Checkout Conversion +38%', c:'AI Ops', stat:'+38% CVR', img:'images/studio-dusk.webp', d:'16 structured A/B experiments across product pages, cart drawers, and offer bundles.' },
+      { id:'solis', t:'Apex Legal Group — #1 Local Pack in 4 Metros', c:'SEO', stat:'3.6x Calls', img:'images/strategy-desk.webp', d:'High-authority digital PR backlinks and localized practice-area landing page architecture.' }
+    ];
+    function drawW(cat) {
+      const l = cat === 'All' ? CASES : CASES.filter(x => x.c === cat);
+      document.getElementById('wkGrid').innerHTML = l.map(x => `<div class="case-card"><div class="case-media"><img src="${x.img}" alt="${x.t}"><span class="case-tag">${x.c}</span><span class="case-stat">${x.stat}</span></div><div class="case-body"><h3>${x.t}</h3><p>${x.d}</p><a href="case-study.html?id=${x.id}" class="btn btn-dark" style="margin-top:auto;">Read Full Case Study &rarr;</a></div></div>`).join('');
+    }
+    drawW('All');
+    document.querySelectorAll('#wkFilters .f-btn').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#wkFilters .f-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); drawW(b.dataset.c);
+    });
+  </script>
+</body>
+</html>
