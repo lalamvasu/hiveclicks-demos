@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table — Saffron &amp; Hearth</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="nav-group"><a href="menus.html">Menus</a><a href="private-dining.html">Private Dining</a><a href="story.html">Our Story</a></nav>
+      <a href="index.html" class="brand-center">SAFFRON <span>&amp;</span> HEARTH</a>
+      <nav class="nav-group right"><a href="cellar.html">Wine Cellar</a><a href="reserve.html" class="btn btn-copper">Reserve a Table</a></nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow">TABLE RESERVATIONS</span>
+      <h1>Join Us for <span class="italic">Dinner</span></h1>
+      <p>Select your preferred date, seating area, and evening time slot below.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split" style="align-items:start;">
+      <form class="menu-board" style="padding:36px;" onsubmit="event.preventDefault();document.getElementById('resOk').style.display='block';">
+        <span class="eyebrow eyebrow-dark">INSTANT TABLE REQUEST</span>
+        <h2 style="font-size:2.1rem;margin-bottom:20px;">Book Your Seating</h2>
+        <div class="grid-2" style="gap:12px;">
+          <select class="form-control"><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>6 Guests</option></select>
+          <input class="form-control" type="date" value="2026-12-27" required>
+        </div>
+        <select class="form-control">
+          <option>Seating: Main Dining Room</option>
+          <option>Seating: Chef's Open Hearth Counter</option>
+          <option>Seating: Heated Limestone Courtyard</option>
+          <option>Seating: Copper Wine Bar</option>
+        </select>
+        <div style="font-size:0.74rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);">Select Available Time</div>
+        <div class="time-grid" id="timeSlots">
+          <button type="button" class="time-btn">5:30 PM</button>
+          <button type="button" class="time-btn">6:15 PM</button>
+          <button type="button" class="time-btn active">7:00 PM</button>
+          <button type="button" class="time-btn">7:45 PM</button>
+          <button type="button" class="time-btn">8:30 PM</button>
+          <button type="button" class="time-btn">9:15 PM</button>
+        </div>
+        <div class="grid-2" style="gap:12px;">
+          <input class="form-control" placeholder="Full Name *" required>
+          <input class="form-control" type="tel" placeholder="Mobile Phone *" required>
+        </div>
+        <input class="form-control" placeholder="Allergies, celebrations, or wine pairing requests (optional)">
+        <button type="submit" class="btn btn-copper" style="width:100%;">Confirm Table Reservation</button>
+        <p id="resOk" style="display:none;margin-top:14px;color:var(--copper-deep);font-weight:600;text-align:center;">Reservation confirmed! We look forward to welcoming you to Saffron &amp; Hearth.</p>
+      </form>
+
+      <div style="display:flex;flex-direction:column;gap:22px;">
+        <div class="menu-board" style="padding:30px;">
+          <span class="eyebrow eyebrow-dark">HOURS &amp; LOCATION</span>
+          <h3 style="font-size:1.7rem;margin-bottom:10px;">418 Mercer Courtyard</h3>
+          <p style="color:var(--muted);margin-bottom:12px;">San Francisco, CA 94111<br>Direct Concierge: (415) 555-0192</p>
+          <p style="color:var(--muted);font-size:0.9rem;"><strong>Tue – Thu:</strong> 5:30 PM – 10:00 PM<br><strong>Fri – Sat:</strong> 5:00 PM – 11:00 PM<br><strong>Sunday:</strong> 5:00 PM – 9:30 PM<br><strong>Monday:</strong> Closed</p>
+        </div>
+        <div class="menu-board" style="padding:30px;">
+          <span class="eyebrow eyebrow-dark">GUEST NOTES</span>
+          <h3 style="font-size:1.6rem;margin-bottom:8px;">Dress Code &amp; Valet</h3>
+          <p style="color:var(--muted);font-size:0.9rem;">Smart evening attire is requested. Complimentary valet parking is available nightly at the Mercer Courtyard entrance beginning at 5:00 PM. With 48 hours' notice, our kitchen happily accommodates vegetarian, pescatarian, and gluten-free tasting menus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-center" style="text-align:left;font-size:1.45rem;margin-bottom:12px;">SAFFRON <span>&amp;</span> HEARTH</div>
+          <p>Intimate wood-fired seasonal gastronomy, naturally leavened bakery, and 480-label Old World wine cellar.</p>
+        </div>
+        <div><h4>Dining</h4><ul><li><a href="menus.html">Seasonal Menus</a></li><li><a href="cellar.html">Wine Cellar</a></li><li><a href="private-dining.html">Private Dining</a></li><li><a href="story.html">Our Story &amp; Farms</a></li></ul></div>
+        <div><h4>Hours</h4><ul><li>Tue – Thu: 5:30 PM – 10:00 PM</li><li>Fri – Sat: 5:00 PM – 11:00 PM</li><li>Sunday: 5:00 PM – 9:30 PM</li><li>Monday: Closed</li></ul></div>
+        <div><h4>Location</h4><ul><li>418 Mercer Courtyard</li><li>San Francisco, CA 94111</li><li>(415) 555-0192</li><li>concierge@saffronhearth.example</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Saffron &amp; Hearth WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Culinary Pages &bull; 4 One-Click Brand Palettes &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    document.querySelectorAll('#timeSlots .time-btn').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#timeSlots .time-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+    });
+  </script>
+</body>
+</html>
