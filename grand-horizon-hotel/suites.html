@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suites &amp; Private Villas — Grand Horizon Boutique Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand"><span class="brand-main">Grand Horizon</span><span class="brand-sub">Coastal Sanctuary &amp; Villas</span></a>
+    <nav class="nav">
+      <a href="index.html">Sanctuary</a>
+      <a href="suites.html" class="active">Suites &amp; Villas</a>
+      <a href="dining.html">Dining</a>
+      <a href="wellness.html">Thermal Spa</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="reserve.html" class="btn btn-teal">Book Direct</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner" style="background-image: url('images/suite-villa.webp');">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Sanctuary</a> <span>/</span> <span>Suites &amp; Villas</span></div>
+    <h1>Private Suites &amp; Cliffside Villas</h1>
+    <p>Filter by residence tier below. Click any accommodation to inspect its full floorplan, private butler inclusions, and live stay rate estimator.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar" id="suite-filters">
+      <button class="filter-btn active" data-cat="all">All Residences (3)</button>
+      <button class="filter-btn" data-cat="villas">Cliffside Pool Villas</button>
+      <button class="filter-btn" data-cat="suites">Oceanfront Suites</button>
+      <button class="filter-btn" data-cat="penthouse">Two-Bedroom Penthouse</button>
+    </div>
+
+    <div id="suite-list">
+      <div class="suite-row" data-cat="villas">
+        <div class="suite-media">
+          <img src="images/suite-villa.webp" alt="Aegean Horizon Pool Villa">
+          <span class="suite-rate-pill">$1,280 / night</span>
+        </div>
+        <div class="suite-body">
+          <span class="eyebrow">Cliffside Villa &bull; Private Plunge Pool</span>
+          <h3>Aegean Horizon Pool Villa</h3>
+          <p>Carved into coastal limestone with a 28-foot cantilevered infinity plunge pool, disappearing glass walls, and 24-hour dedicated villa host.</p>
+          <div class="suite-specs">
+            <span class="spec-chip">1,450 sq ft</span>
+            <span class="spec-chip">270° Sea View</span>
+            <span class="spec-chip">Up to 3 Guests</span>
+            <span class="spec-chip">Free Airport Transfer</span>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="suite-detail.html?id=aegean-pool-villa" class="btn btn-teal">Explore Suite &amp; Floorplan &rarr;</a>
+            <a href="reserve.html?suite=aegean-pool-villa" class="btn btn-outline">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="suite-row reverse" data-cat="suites">
+        <div class="suite-media">
+          <img src="images/resort-hero.webp" alt="Cliffside Sunset Terrace Suite">
+          <span class="suite-rate-pill">$840 / night</span>
+        </div>
+        <div class="suite-body">
+          <span class="eyebrow">Oceanfront Suite &bull; Panoramic Terrace</span>
+          <h3>Cliffside Sunset Terrace Suite</h3>
+          <p>Sun-drenched travertine interiors opening onto a 310-square-foot shaded pergola terrace with direct private pathway to the horizon infinity pool.</p>
+          <div class="suite-specs">
+            <span class="spec-chip">920 sq ft</span>
+            <span class="spec-chip">King Bed</span>
+            <span class="spec-chip">Up to 2 Guests</span>
+            <span class="spec-chip">Thermal Spa Access</span>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="suite-detail.html?id=cliffside-terrace-suite" class="btn btn-teal">Explore Suite &amp; Floorplan &rarr;</a>
+            <a href="reserve.html?suite=cliffside-terrace-suite" class="btn btn-outline">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="suite-row" data-cat="penthouse">
+        <div class="suite-media">
+          <img src="images/resort-dining.webp" alt="The Grand Horizon Penthouse">
+          <span class="suite-rate-pill">$2,450 / night</span>
+        </div>
+        <div class="suite-body">
+          <span class="eyebrow">Two-Bedroom Penthouse &bull; Private Yacht Credit</span>
+          <h3>The Grand Horizon Penthouse</h3>
+          <p>Our crowning cliffside residence with a 45-foot private lap pool, rooftop firepit dining pavilion, infrared sauna, and complimentary half-day Riva yacht charter.</p>
+          <div class="suite-specs">
+            <span class="spec-chip">2,800 sq ft</span>
+            <span class="spec-chip">2 King Bedrooms</span>
+            <span class="spec-chip">Up to 5 Guests</span>
+            <span class="spec-chip">Private Chef Dinner</span>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="suite-detail.html?id=grand-penthouse-residence" class="btn btn-teal">Explore Suite &amp; Floorplan &rarr;</a>
+            <a href="reserve.html?suite=grand-penthouse-residence" class="btn btn-outline">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;">
+          <span class="brand-main" style="color:#fff;">Grand Horizon</span>
+          <span class="brand-sub" style="color:#f4c6a8;">Coastal Sanctuary &amp; Villas</span>
+        </div>
+        <p style="max-width:320px;">An intimate five-star limestone cliffside boutique hotel, private villa enclave, and thalassotherapy spa overlooking the Mediterranean.</p>
+      </div>
+      <div>
+        <h4>Accommodations</h4>
+        <ul>
+          <li><a href="suite-detail.html?id=aegean-pool-villa">Aegean Pool Villa</a></li>
+          <li><a href="suite-detail.html?id=cliffside-terrace-suite">Cliffside Terrace Suite</a></li>
+          <li><a href="suite-detail.html?id=grand-penthouse-residence">Grand Penthouse</a></li>
+          <li><a href="suites.html">Compare All Suites</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resort Life</h4>
+        <ul>
+          <li><a href="dining.html">Olea Cliffside Dining</a></li>
+          <li><a href="wellness.html">Thalassa Thermal Spa</a></li>
+          <li><a href="experiences.html">Yacht &amp; Coastal Excursions</a></li>
+          <li><a href="reserve.html">Direct Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Concierge Desk</h4>
+        <ul>
+          <li>Via Panoramica 42, Amalfi Coast</li>
+          <li>+39 089 555 0194</li>
+          <li>concierge@grandhorizonresort.com</li>
+          <li>Helipad Coordinates: 40°38'N 14°36'E</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Grand Horizon Sanctuary &amp; Villas. All Rights Reserved.</div>
+      <div>WordPress Block Theme by HiveClicks Press</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  document.querySelectorAll('#suite-filters .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#suite-filters .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      document.querySelectorAll('#suite-list .suite-row').forEach(row => {
+        row.style.display = (cat === 'all' || row.dataset.cat === cat) ? 'grid' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
