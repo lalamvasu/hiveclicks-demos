@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insurance, Fees &amp; 0% Financing — Lumiere Dental</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> Lumiere Dental</a>
+      <nav class="nav">
+        <a href="treatments.html">Treatments</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="technology.html">Technology</a>
+        <a href="patients.html" class="active">Insurance &amp; Fees</a>
+        <a href="book.html" class="btn btn-primary">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sub-banner">
+    <div class="container">
+      <span class="eyebrow" style="color:var(--accent);">PATIENT FINANCING &amp; PPO BENEFITS</span>
+      <h1>Transparent Financing, Insurance &amp; Memberships</h1>
+      <p>Zero surprise bills. Calculate your 0% APR monthly payment, check accepted PPO insurance carriers, or join our in-house Smile Membership Plan.</p>
+    </div>
+  </section>
+
+  <!-- 1. Interactive 0% APR Payment Estimator -->
+  <section class="section">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">0% APR MONTHLY PAYMENT ESTIMATOR</span>
+        <h2 style="font-size:2.3rem;margin-bottom:14px;">Calculate Your Monthly Smile Plan</h2>
+        <p style="color:var(--muted);margin-bottom:24px;">Soft credit check only — zero impact on your credit score and instant approval in 60 seconds through CareCredit, Cherry, or LendingClub.</p>
+        <label style="font-size:0.8rem;font-weight:700;display:block;margin-bottom:6px;">Select Treatment Estimate</label>
+        <select id="finTreat" class="form-control">
+          <option value="3700">2 Porcelain Veneers ($3,700)</option>
+          <option value="4200">Full 3D Clear Aligner Therapy ($4,200)</option>
+          <option value="3600">Zirconia Ceramic Implant ($3,600)</option>
+          <option value="11100">6-Tooth Porcelain Smile Design ($11,100)</option>
+          <option value="18500">Full 10-Tooth Veneer Makeover ($18,500)</option>
+        </select>
+        <label style="font-size:0.8rem;font-weight:700;display:block;margin-bottom:6px;">Financing Term (0% APR)</label>
+        <select id="finTerm" class="form-control">
+          <option value="12">12 Months (0% APR)</option>
+          <option value="18">18 Months (0% APR)</option>
+          <option value="24" selected>24 Months (0% APR)</option>
+        </select>
+      </div>
+      <div class="step-card" style="background:var(--ink);color:#fff;padding:38px;text-align:center;">
+        <span class="eyebrow" style="color:var(--accent);">ESTIMATED MONTHLY PAYMENT</span>
+        <div class="display" id="finMonthly" style="font-size:3.5rem;margin:10px 0;">$154 / mo</div>
+        <p style="color:rgba(255,255,255,0.72);margin-bottom:24px;">0% interest when paid within term &bull; HSA / FSA cards accepted</p>
+        <a href="book.html" class="btn btn-accent" style="width:100%;">Book Consultation &amp; Verify Benefits</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Accepted PPO Insurance Carriers Grid -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">PPO DENTAL INSURANCE</span>
+        <h2>We File All Major PPO Claims For You</h2>
+        <p>Before your appointment, our benefits coordinator calculates your exact insurance reimbursement in writing — zero paperwork for you.</p>
+      </div>
+      <div class="grid-4" style="margin-bottom:28px;">
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>Delta Dental PPO</strong><div style="font-size:0.78rem;color:var(--muted);">Premier &amp; PPO</div></div>
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>Cigna DPPO</strong><div style="font-size:0.78rem;color:var(--muted);">Radius &amp; Total</div></div>
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>Aetna PPO</strong><div style="font-size:0.78rem;color:var(--muted);">Extend &amp; PPO II</div></div>
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>MetLife PDP Plus</strong><div style="font-size:0.78rem;color:var(--muted);">All PPO Tiers</div></div>
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>BlueCross BlueShield</strong><div style="font-size:0.78rem;color:var(--muted);">Anthem &amp; Federal</div></div>
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>Guardian</strong><div style="font-size:0.78rem;color:var(--muted);">DentalGuard PPO</div></div>
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>UnitedHealthcare</strong><div style="font-size:0.78rem;color:var(--muted);">Options PPO 30</div></div>
+        <div class="step-card" style="text-align:center;padding:20px;"><strong>HSA / FSA Cards</strong><div style="font-size:0.78rem;color:var(--muted);">Tax-Free Eligible</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. In-House Smile Membership Plans (No Insurance Needed!) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">NO INSURANCE? NO PROBLEM</span>
+        <h2>Lumiere In-House Smile Memberships</h2>
+        <p>Simple annual or monthly wellness plans with zero waiting periods, zero deductibles, and immediate savings on cosmetic care.</p>
+      </div>
+      <div class="grid-2" style="max-width:920px;margin:0 auto;">
+        <div class="step-card" style="padding:32px;display:flex;flex-direction:column;">
+          <span class="eyebrow">ESSENTIAL WELLNESS</span>
+          <h3 style="font-size:1.5rem;">Preventive Care Membership</h3>
+          <div class="display" style="font-size:2.4rem;margin:12px 0;color:var(--clinical);">$39 <span style="font-size:0.95rem;color:var(--muted);font-weight:500;">/ month</span></div>
+          <p style="font-size:0.9rem;color:var(--muted);margin-bottom:20px;">Includes 2 gentle cleanings/yr, 2 doctor exams, annual 3D iTero scan, digital X-rays, and <strong>15% off all restorative &amp; cosmetic treatments</strong>.</p>
+          <a href="book.html" class="btn btn-outline" style="margin-top:auto;">Enroll in Preventive Plan</a>
+        </div>
+        <div class="step-card" style="padding:32px;border:2px solid var(--accent);display:flex;flex-direction:column;">
+          <span class="eyebrow" style="color:var(--accent-deep);">MOST POPULAR</span>
+          <h3 style="font-size:1.5rem;">Aesthetic &amp; Whitening Club</h3>
+          <div class="display" style="font-size:2.4rem;margin:12px 0;color:var(--ink);">$69 <span style="font-size:0.95rem;color:var(--muted);font-weight:500;">/ month</span></div>
+          <p style="font-size:0.9rem;color:var(--muted);margin-bottom:20px;">Everything in Preventive PLUS 1 annual Enamel-Safe Laser Whitening session ($690 value), priority booking, and <strong>20% off veneers &amp; clear aligners</strong>.</p>
+          <a href="book.html" class="btn btn-primary" style="margin-top:auto;">Join Aesthetic Club &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Insurance & Billing FAQ -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-head center"><span class="eyebrow">BILLING &amp; BENEFITS FAQ</span><h2>Insurance &amp; Payment Questions</h2></div>
+      <div class="faq-list">
+        <div class="faq-item open"><button class="faq-q">Will I know my exact out-of-pocket cost before any procedure? <span>−</span></button><div class="faq-a">Always. Before any treatment begins, you receive a clear, itemized written plan showing insurance estimates, membership discounts, and 0% monthly payment options.</div></div>
+        <div class="faq-item"><button class="faq-q">Can I use my HSA or FSA card for veneers, aligners, or implants? <span>+</span></button><div class="faq-a">Yes — clear aligners, ceramic implants, crowns, and restorative treatments qualify for tax-free HSA and FSA spending.</div></div>
+        <div class="faq-item"><button class="faq-q">Do you offer family discounts for multiple household members? <span>+</span></button><div class="faq-a">Yes, additional household members receive 10% off our In-House Smile Memberships and combined family scheduling.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color:#fff;margin-bottom:12px;"><span class="brand-dot"></span> Lumiere Dental</div>
+          <p>Precision cosmetic dentistry, ceramic implantology, and clear orthodontics in a calm clinical sanctuary.</p>
+        </div>
+        <div><h4>Treatments</h4><ul><li><a href="treatments.html">Porcelain Veneers</a></li><li><a href="treatments.html">3D Clear Aligners</a></li><li><a href="treatments.html">Ceramic Implants</a></li><li><a href="treatments.html">Laser Whitening</a></li></ul></div>
+        <div><h4>Practice</h4><ul><li><a href="doctors.html">Our Doctors</a></li><li><a href="technology.html">3D Technology</a></li><li><a href="patients.html">Insurance &amp; Financing</a></li><li><a href="book.html">Book Appointment</a></li></ul></div>
+        <div><h4>Clinic Desk</h4><ul><li>436 N Bedford Dr, Suite 300</li><li>Beverly Hills, CA 90210</li><li>(310) 555-0184</li><li>care@lumieredental.example</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumiere Dental WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Clinical Pages &bull; 100% WebP Images &bull; WordPress FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    function calcFin() {
+      const amt = +document.getElementById('finTreat').value;
+      const term = +document.getElementById('finTerm').value;
+      document.getElementById('finMonthly').textContent = '$' + Math.round(amt / term) + ' / mo';
+    }
+    document.getElementById('finTreat').onchange = calcFin;
+    document.getElementById('finTerm').onchange = calcFin;
+    calcFin();
+  </script>
+</body>
+</html>
