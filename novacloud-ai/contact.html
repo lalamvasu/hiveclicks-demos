@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Enterprise Demo — NovaCloud AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">N</span> NovaCloud <span style="color:var(--accent);">AI</span></a>
+      <nav class="nav">
+        <a href="platform.html">Platform</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="security.html">Security</a>
+        <a href="contact.html" class="active">Book Demo</a>
+      </nav>
+      <div class="header-actions"><a href="pricing.html" class="btn btn-ghost btn-sm">View Pricing</a></div>
+    </div>
+  </header>
+
+  <section class="hero-bg-grid" style="padding:84px 0;">
+    <div class="container grid-2" style="align-items:start;">
+      <div>
+        <span class="eyebrow">BOOK A LIVE ARCHITECTURE DEMO</span>
+        <h1 style="font-size:clamp(2.3rem,4.2vw,3.4rem);margin-bottom:16px;">See NovaCloud AI Running on <span class="grad-text">Your Stack</span> in 20 Minutes.</h1>
+        <p style="color:var(--muted);margin-bottom:26px;">No generic slide decks. Meet directly with a solutions engineer to walk through live workflow orchestration, VPC security, and custom pricing.</p>
+        <ul class="check-list">
+          <li>Live walkthrough of Visual Canvas + TypeScript SDK</li>
+          <li>Custom zero-retention AI Model Router &amp; PII redaction demo</li>
+          <li>Architecture review of your current Zapier / Airflow / Lambda jobs</li>
+          <li>Instant 14-day Growth sandbox provisioned for your team</li>
+        </ul>
+        <div class="bento-card" style="padding:20px;margin-top:24px;">
+          <p style="font-size:0.9rem;margin-bottom:10px;">"The single fastest enterprise security &amp; architecture evaluation we ran all year."</p>
+          <strong style="font-size:0.85rem;">Daniel Keller</strong> <span style="color:var(--muted);font-size:0.82rem;">— CTO, QuantCore Financial</span>
+        </div>
+      </div>
+
+      <div class="bento-card" style="background:var(--bg-elev);padding:34px;border-color:rgba(6,182,212,0.35);">
+        <h2 style="font-size:1.7rem;margin-bottom:6px;">Request Your Demo</h2>
+        <p style="color:var(--muted);font-size:0.88rem;margin-bottom:22px;">Average engineering response time: under 2 business hours.</p>
+        <form onsubmit="event.preventDefault();document.getElementById('demoOk').style.display='block';this.reset();">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <input class="form-control" placeholder="First Name *" required>
+            <input class="form-control" placeholder="Last Name *" required>
+          </div>
+          <input class="form-control" type="email" placeholder="Work Email (name@company.com) *" required>
+          <input class="form-control" placeholder="Company Name *" required>
+          <select class="form-control">
+            <option>Company Size: 10 – 50 employees</option>
+            <option>Company Size: 51 – 250 employees</option>
+            <option>Company Size: 251 – 1,000 employees</option>
+            <option>Company Size: 1,000+ Enterprise</option>
+          </select>
+          <select class="form-control">
+            <option>Primary Focus: Engineering &amp; AI Workflows</option>
+            <option>Primary Focus: RevOps &amp; CRM Automation</option>
+            <option>Primary Focus: Private VPC &amp; Enterprise Security</option>
+          </select>
+          <textarea class="form-control" rows="3" placeholder="Tell us about the workflows or stack you want to automate..."></textarea>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Book Live Demo &rarr;</button>
+          <p id="demoOk" style="display:none;margin-top:14px;color:var(--success);font-size:0.88rem;font-weight:600;">Demo request confirmed! Check your inbox for a calendar invite from our solutions team.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Support Hubs -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center"><span class="eyebrow">GLOBAL ENGINEERING HUBS</span><h2>24/7 Follow-the-Sun Support</h2></div>
+      <div class="grid-3">
+        <div class="bento-card"><span class="eyebrow">AMERICAS HQ</span><h3>San Francisco</h3><p>548 Market Street, Suite 4200<br>San Francisco, CA 94104<br>us-support@novacloud.example</p></div>
+        <div class="bento-card"><span class="eyebrow">EMEA HUB</span><h3>London</h3><p>20 Primrose Street, Level 8<br>London EC2A 2EW, UK<br>eu-support@novacloud.example</p></div>
+        <div class="bento-card"><span class="eyebrow">APAC HUB</span><h3>Singapore</h3><p>18 Robinson Road, #14-02<br>Singapore 048547<br>apac-support@novacloud.example</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:14px;"><span class="brand-mark">N</span> NovaCloud <span style="color:var(--accent);">AI</span></a>
+          <p style="color:var(--muted);font-size:0.86rem;">Autonomous workflow orchestration &amp; zero-retention AI infrastructure for modern software teams.</p>
+        </div>
+        <div><h4>Product</h4><ul><li><a href="platform.html">Platform</a></li><li><a href="platform.html#integrations">Integrations</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="security.html#changelog">Changelog</a></li></ul></div>
+        <div><h4>Solutions</h4><ul><li><a href="solutions.html">Engineering</a></li><li><a href="solutions.html">RevOps</a></li><li><a href="solutions.html">Case Studies</a></li><li><a href="solutions.html#roi">ROI Calculator</a></li></ul></div>
+        <div><h4>Trust</h4><ul><li><a href="security.html">Security Overview</a></li><li><a href="security.html">SOC 2 Type II</a></li><li><a href="security.html">99.99% Uptime</a></li><li><a href="security.html">Private VPC</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="contact.html">Book Demo</a></li><li><a href="contact.html">Global Support</a></li><li><a href="contact.html">Start Trial</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NovaCloud AI WordPress Theme by HiveClicks Press.</span>
+        <span>6 Full Pages &bull; 4 One-Click Brand Palettes &bull; WordPress 6.4–6.7 FSE</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
